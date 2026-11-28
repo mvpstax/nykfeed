@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ready",
-  "generated_at": "2026-11-28T13:41:10.996Z",
+  "generated_at": "2026-11-28T21:09:40.074Z",
   "source": "ESPN; Highlightly when reported",
   "game": {
     "id": "espn:401910056",
@@ -37,29 +37,29 @@
       "color": "#c8102e",
       "stats": {
         "games": 18,
-        "boxes": 16,
+        "boxes": 18,
         "wins": 12,
         "losses": 6,
         "points": 115.05555555555556,
         "allowed": 112.05555555555556,
-        "fg": null,
-        "three": null,
-        "rebounds": null,
-        "assists": null,
-        "turnovers": null,
+        "fg": 44.483362521891415,
+        "three": 33.67477592829706,
+        "rebounds": 45.22222222222222,
+        "assists": 29.77777777777778,
+        "turnovers": 15.055555555555555,
         "factors": {
-          "efg": null,
-          "tov": null,
-          "orb": null,
-          "ftr": null,
-          "three_rate": null,
-          "fta_rate": null,
+          "efg": 52.159953298307066,
+          "tov": 12.626027320673137,
+          "orb": 28.522336769759452,
+          "ftr": 16.579100992410975,
+          "three_rate": 45.59252772913018,
+          "fta_rate": 21.541155866900176,
           "games": 18,
           "samples": {
-            "efg": 16,
-            "tov": 16,
-            "orb": 16,
-            "ftr": 16
+            "efg": 18,
+            "tov": 18,
+            "orb": 18,
+            "ftr": 18
           },
           "definition_version": 1
         }
@@ -225,29 +225,29 @@
       "color": "#1d428a",
       "stats": {
         "games": 19,
-        "boxes": 18,
+        "boxes": 19,
         "wins": 12,
         "losses": 7,
         "points": 109.36842105263158,
         "allowed": 103.42105263157895,
-        "fg": null,
-        "three": null,
-        "rebounds": null,
-        "assists": null,
-        "turnovers": null,
+        "fg": 44.62462462462462,
+        "three": 36.83510638297872,
+        "rebounds": 46.421052631578945,
+        "assists": 27.157894736842106,
+        "turnovers": 14.736842105263158,
         "factors": {
-          "efg": null,
-          "tov": null,
-          "orb": null,
-          "ftr": null,
-          "three_rate": null,
-          "fta_rate": null,
+          "efg": 52.94294294294294,
+          "tov": 13.21777223890179,
+          "orb": 29.304029304029303,
+          "ftr": 18.91891891891892,
+          "three_rate": 45.16516516516516,
+          "fta_rate": 23.663663663663662,
           "games": 19,
           "samples": {
-            "efg": 18,
-            "tov": 18,
-            "orb": 18,
-            "ftr": 18
+            "efg": 19,
+            "tov": 19,
+            "orb": 19,
+            "ftr": 19
           },
           "definition_version": 1
         }
@@ -255,8 +255,16 @@
       "lineup": {
         "status": "estimated",
         "source": "Estimate from ESPN game logs",
-        "method": "Estimated from starts and minutes in 2 recent games. Out and doubtful players excluded. Not a reported lineup.",
+        "method": "Estimated from starts and minutes in 3 recent games. Out and doubtful players excluded. Not a reported lineup.",
         "players": [
+          {
+            "id": "3934672",
+            "name": "Jalen Brunson",
+            "position": "G",
+            "jersey": "11",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3934672.png",
+            "availability": null
+          },
           {
             "id": "3062679",
             "name": "Josh Hart",
@@ -274,11 +282,11 @@
             "availability": null
           },
           {
-            "id": "3934672",
-            "name": "Jalen Brunson",
+            "id": "3914044",
+            "name": "Landry Shamet",
             "position": "G",
-            "jersey": "11",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3934672.png",
+            "jersey": "44",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3914044.png",
             "availability": null
           },
           {
@@ -287,14 +295,6 @@
             "position": "C",
             "jersey": "32",
             "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3136195.png",
-            "availability": null
-          },
-          {
-            "id": "3914044",
-            "name": "Landry Shamet",
-            "position": "G",
-            "jersey": "44",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3914044.png",
             "availability": null
           }
         ]
