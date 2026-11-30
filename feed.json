@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T19:30:45.336Z",
+  "generated_at": "2026-11-30T19:45:28.349Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 118,
+    "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 3851,
+    "refresh_duration_ms": 4646,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,9 +28,8 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": false,
-        "items": 0,
-        "error": "HTTP 403"
+        "ok": true,
+        "items": 20
       },
       {
         "source_key": "hoops_rumors",
@@ -45,7 +44,7 @@
       {
         "source_key": "espn",
         "ok": true,
-        "items": 39
+        "items": 40
       },
       {
         "source_key": "yahoo_sports_nba",
@@ -92,30 +91,69 @@
       }
     ],
     "images": {
-      "available": 101,
-      "missing": 15,
-      "article_pages_checked": 0
+      "available": 104,
+      "missing": 16,
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-11-30T19:30:45.336Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "0370376fb44f5ce7ef28",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "Defending champ Knicks won't visit White House, sources say",
+      "summary": "The NBA champion Knicks do not plan to visit the White House, sources told ESPN, confirming a report by The Athletic.",
+      "author": "Vincent Goodwill",
+      "published_at": "2026-11-30T19:39:54.000Z",
+      "url": "https://www.espn.com/nba/story/_/id/50646922/defending-champ-knicks-visit-white-house-sources-say",
+      "image_url": "https://a.espncdn.com/photo/2026/0614/r1672791_1296x729_16-9.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.espn.com/nba/story/_/id/50646922/defending-champ-knicks-visit-white-house-sources-say"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "a4a958e0ecc9b4146e93",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:lqwd62ocgqcrkgwrwcmxif72/app.bsky.feed.post/3n3khwpapvs22",
+      "author": "Des B",
+      "handle": "desmoney.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:lqwd62ocgqcrkgwrwcmxif72/bafkreifpz7kwnqxzufuylmpels77gyiozqgrt2qfhk5qdnawwbyk5wqglm",
+      "text": "James Dolan continues to be an absolute loser. Any of my fellow Knicks fans who thought he was turning a corner, I'm sorry but that was just hope and naive optimism. \n\nAll Dolan had to do post-championship was be quiet and not be openly MAGA and he would've managed to rehab his image. Nope, can't.",
+      "published_at": "2026-11-30T19:32:44.379Z",
+      "url": "https://bsky.app/profile/did:plc:lqwd62ocgqcrkgwrwcmxif72/post/3n3khwpapvs22",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 1
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:lqwd62ocgqcrkgwrwcmxif72/post/3n3khwpapvs22",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
     {
       "id": "04f24b20f49d56a271ea",
       "type": "social",
@@ -136,9 +174,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 0,
+        "replies": 1,
         "reposts": 0,
-        "likes": 0
+        "likes": 11
       },
       "team": "NYK",
       "presentation": {
@@ -172,7 +210,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 1
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -204,9 +242,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
+        "replies": 1,
+        "reposts": 1,
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -239,8 +277,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 0,
-        "reposts": 0,
-        "likes": 0
+        "reposts": 1,
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -274,8 +312,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 0,
-        "reposts": 0,
-        "likes": 0
+        "reposts": 1,
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -288,22 +326,22 @@
       "image_status": "not_provided"
     },
     {
-      "id": "0fb5b99f3a5dd74ef261",
+      "id": "925af17b3faf2e64bf9b",
       "type": "article",
       "source": "Yahoo Sports",
       "source_key": "yahoo_sports_nba",
-      "title": "Report: Knicks won't visit Donald Trump's White House to celebrate 2026 NBA title",
+      "title": "Knicks reportedly won't visit Donald Trump's White House to celebrate 2026 NBA title",
       "summary": "Knicks owner James L. Dolan had previously said the team would accept the president's invitation.",
       "author": "Dan Devine",
       "published_at": "2026-11-30T19:16:53.000Z",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/report-knicks-wont-visit-donald-trumps-white-house-to-celebrate-2026-nba-title-191653366.html",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/knicks-reportedly-wont-visit-donald-trumps-white-house-to-celebrate-2026-nba-title-193121127.html",
       "image_url": "https://d29szjachogqwa.cloudfront.net/images/2026-11/8870a51b-db93-41bc-a6f5-7032227bf41a",
       "team": "NYK",
       "presentation": {
         "open_mode": "drawer",
         "embed_attempt": true,
         "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/breaking-news/article/report-knicks-wont-visit-donald-trumps-white-house-to-celebrate-2026-nba-title-191653366.html"
+        "url": "https://sports.yahoo.com/nba/breaking-news/article/knicks-reportedly-wont-visit-donald-trumps-white-house-to-celebrate-2026-nba-title-193121127.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -420,7 +458,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -649,8 +687,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 0,
-        "reposts": 0,
-        "likes": 1
+        "reposts": 1,
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -751,8 +789,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 31,
-        "reposts": 92,
-        "likes": 742
+        "reposts": 95,
+        "likes": 799
       },
       "team": "NYK",
       "presentation": {
@@ -799,6 +837,27 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n3kegxnr6z27",
         "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "51d59bc440d9ed4f3875",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Live Knicks Talk with Jonathan Macri & Henry Abott of True Hoop!",
+      "summary": "A recording from Jonathan Macri's live video",
+      "author": "Jonathan Macri",
+      "published_at": "2026-11-30T17:49:24.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/live-knicks-talk-with-jonathan-macri",
+      "image_url": "https://substack-video.s3.amazonaws.com/video_upload/post/227215511/4daac759-a7c3-4cd6-b0d2-0d04e0eac27e/transcoded-1796060611.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/live-knicks-talk-with-jonathan-macri"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1289,6 +1348,27 @@
       "image_status": "not_provided"
     },
     {
+      "id": "b8d67b58edad9a827ce3",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Payback",
+      "summary": "One good ass-kicking deserves another.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-11-30T10:02:44.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/payback",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!Ll7d!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2127235210945167360.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/payback"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "d206509a1214556bdf86",
       "type": "social",
       "source": "Bluesky",
@@ -1443,41 +1523,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-11-30T03:30:23.084Z"
-    },
-    {
-      "id": "b8f955656b077f12fb4e",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:4kxaujevio7kizmcshgxvseq/app.bsky.feed.post/3n3io6hhybk26",
-      "author": "KingFitch Channel 1🤴🏿🏀💙🗽🌁🇺🇸🦺",
-      "handle": "kingfitch1990.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:4kxaujevio7kizmcshgxvseq/bafkreif7v7xxd37oe7n64khb7gcmtwn2ftlbu2jqtbn6ilsd6enht4hism",
-      "text": "Ugly L for my Knicks...",
-      "published_at": "2026-11-30T02:19:07.635Z",
-      "url": "https://bsky.app/profile/did:plc:4kxaujevio7kizmcshgxvseq/post/3n3io6hhybk26",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:4kxaujevio7kizmcshgxvseq/bafkreidl2rwzzko3xah22ycwntxe3jtitsdenqf7jzasyyhwi3qtityehe",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 6
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:4kxaujevio7kizmcshgxvseq/post/3n3io6hhybk26",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "f35aa4a70245bae6453c",
@@ -2233,6 +2278,27 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n3eutqeehn25",
         "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "bafb1471e2771480a7a1",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "The Almost Comeback",
+      "summary": "The Knicks took the lead after going down by 23, but couldn’t make enough plays down the stretch to seal a win over the Heat.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-11-28T10:01:32.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/the-almost-comeback",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!JtlW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2126516023511678976.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/the-almost-comeback"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -3066,9 +3132,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/11/nba-cup-clinching-scenarios-for-fridays-games.html"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-11-30T19:45:28.295Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-11-29T19:30:23.899Z"
+      "image_status": "available"
     },
     {
       "id": "c3ab229a408220c9fa75",
@@ -3241,6 +3307,27 @@
       "image_checked_at": "2026-11-30T11:00:23.248Z"
     },
     {
+      "id": "6514338c27314270fab1",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Giving Thanks",
+      "summary": "The Knicks have me filled with gratitude on this Thanksgiving Day.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-11-26T10:01:30.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/giving-thanks-2c4",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!NgV5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5a8f6280-2cbf-4603-a989-b43804d0bf79_1198x920.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/giving-thanks-2c4"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "e4e59ef0766c7aa55ccc",
       "type": "article",
       "source": "Sports Illustrated",
@@ -3349,6 +3436,27 @@
       "image_source": "source_feed"
     },
     {
+      "id": "769d2c01b6911d7b22da",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Thanksgiving Eve Chat",
+      "summary": "Plus a Cavs game injury update.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-11-25T10:03:05.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/thanksgiving-eve-chat",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/thanksgiving-eve-chat"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "e040d28534c15afd2f3c",
       "type": "article",
       "source": "Hoops Rumors",
@@ -3433,91 +3541,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "85c29a47dfb95a2ceec0",
-      "type": "article",
-      "source": "Hoops Rumors",
-      "source_key": "hoops_rumors",
-      "title": "Josh Hart Playing Through Shoulder Injury",
-      "summary": "Knicks forward Josh Hart, who spoke last week about trying to “get right” physically, has dealt with calf and ankle problems this fall and is also playing through a finger issue that will likely require joint replacement surgery once his playing career is over. On top of all that, Hart acknowledged to Stefan Bondy of […]",
-      "author": "Luke Adams",
-      "published_at": "2026-11-24T05:04:34.000Z",
-      "url": "https://www.hoopsrumors.com/2026/11/josh-hart-playing-through-shoulder-injury.html",
-      "image_url": "https://cdn.hoopsrumors.com/files/2026/10/Josh-Hart-900x600.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.hoopsrumors.com/2026/11/josh-hart-playing-through-shoulder-injury.html"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-11-30T06:00:26.662Z"
-    },
-    {
-      "id": "fcf1a9076b4c37a73124",
-      "type": "article",
-      "source": "ESPN",
-      "source_key": "espn",
-      "title": "Mikal Bridges shakes off slump, hits buzzer-beater to save Knicks vs. Blazers",
-      "summary": "Mired in a shooting slump, Mikal Bridges delivered a buzzer-beating 3-pointer to lift the Knicks past the Trail Blazers after they squandered a 26-point lead.",
-      "author": "Vincent Goodwill",
-      "published_at": "2026-11-23T19:59:26.000Z",
-      "url": "https://www.espn.com/nba/story/_/id/50559927/knicks-mikal-bridges-shakes-slump-3-buzzer-tops-blazers",
-      "image_url": "https://a.espncdn.com/photo/2026/1122/r1749469_600x400_3-2.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.espn.com/nba/story/_/id/50559927/knicks-mikal-bridges-shakes-slump-3-buzzer-tops-blazers"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "daaadbfad0f5c46b9a16",
-      "type": "article",
-      "source": "SNY",
-      "source_key": "sny_ian_begley",
-      "title": "Knicks' Mike Brown conscious of player fatigue, unwilling to jeopardize long postseason run early in season",
-      "summary": "Josh Hart: 'It’s an interesting, tough, little conundrum that we have'",
-      "author": "Ian Begley",
-      "published_at": "2026-11-05T06:53:37.000Z",
-      "url": "https://sny.tv/articles/knicks-mike-brown-conscious-player-fatigue-jeopardize-postseason-run",
-      "image_url": "https://images.contentstack.io/v3/assets/bltf7a82b39b0908da4/blta30b813fcba3ee13/6adebf3f629a08df3cb2a7c0/2026-10-25T234823Z_551977277_MT1USATODAY30187641_RTRMADP_3_NBA-ORLANDO-MAGIC-AT-NEW-YORK-KNICKS.JPG",
-      "image_status": "available",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://sny.tv/articles/knicks-mike-brown-conscious-player-fatigue-jeopardize-postseason-run",
-        "render_mode": "article_preview"
-      }
-    },
-    {
-      "id": "1572089095f3951df37d",
-      "type": "article",
-      "source": "SNY",
-      "source_key": "sny_ian_begley",
-      "title": "Knicks Notes: Mike Brown not hesitating to sit Mikal Bridges; Jordan Clarkson providing spark",
-      "summary": "Bridges played just 16 minutes in New York's 103-90 win over Nets",
-      "author": "Ian Begley",
-      "published_at": "2026-11-03T06:28:16.000Z",
-      "url": "https://sny.tv/articles/knicks-notes-mikal-bridges-jordan-clarkson-11-3-26",
-      "image_url": "https://images.contentstack.io/v3/assets/bltf7a82b39b0908da4/bltb253b2cead3959f8/6ae96984aaf3519e792da76b/MikalTraore.JPG",
-      "image_status": "available",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://sny.tv/articles/knicks-notes-mikal-bridges-jordan-clarkson-11-3-26",
-        "render_mode": "article_preview"
-      }
     }
   ],
   "clusters": [
