@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-01T14:01:26.556Z",
+  "generated_at": "2026-12-01T14:15:21.137Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,19 +17,20 @@
     ]
   },
   "meta": {
-    "item_count": 122,
+    "item_count": 114,
     "game_count": 0,
-    "refresh_duration_ms": 28779,
+    "refresh_duration_ms": 6003,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
         "ok": true,
-        "items": 14
+        "items": 13
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -58,9 +59,8 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": false,
-        "items": 0,
-        "error": "This operation was aborted"
+        "ok": true,
+        "items": 0
       },
       {
         "source_key": "official_knicks_articles",
@@ -71,7 +71,7 @@
       {
         "source_key": "bluesky_knicks_feed",
         "ok": true,
-        "items": 30
+        "items": 29
       },
       {
         "source_key": "bluesky_courtside_knicks",
@@ -92,30 +92,84 @@
       }
     ],
     "images": {
-      "available": 109,
-      "missing": 11,
+      "available": 104,
+      "missing": 10,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-01T14:01:26.556Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "4a937fa5d5ea39c5ad0b",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:zboiz63swilxlltwv3i6yyro/app.bsky.feed.post/3n3mgifsyrc2n",
+      "author": "Posting and Toasting",
+      "handle": "postingandtoasting.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:zboiz63swilxlltwv3i6yyro/bafkreieyhtesn35kzprlelnytk23ujr5d3qlww2fjxif37yu2t6d4wiv2a",
+      "text": "Knicks try to get back on winning ways in Chicago against the Bulls.\n\nwww.postingandtoasting.com/knicks-game-...",
+      "published_at": "2026-12-01T14:12:10.464Z",
+      "url": "https://bsky.app/profile/did:plc:zboiz63swilxlltwv3i6yyro/post/3n3mgifsyrc2n",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zboiz63swilxlltwv3i6yyro/bafkreicqgjb5x5azeo7nacgaelazviyfavn63jckyg3dqg77hpygglj6ia",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:zboiz63swilxlltwv3i6yyro/post/3n3mgifsyrc2n",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "aca686f1d31bb4b12d62",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_courtside_knicks",
+      "source_feed": "Bluesky · Courtside Knicks",
+      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n3mfytzwdz2y",
+      "author": "Courtside Knicks",
+      "handle": "courtsideknicks.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
+      "text": "The Post’s 225 icons: Knicks captured most meaningful title in NYC’s history (via New York Post)",
+      "published_at": "2026-12-01T14:03:28.459Z",
+      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n3mfytzwdz2y",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreiel4evbhs4uuidanj5oyabu2f3z2laayowmpu5csjn3fanfy22iju",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n3mfytzwdz2y",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "c2bd2268def6617bd505",
       "type": "social",
@@ -335,8 +389,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 5,
-        "reposts": 10,
-        "likes": 95
+        "reposts": 11,
+        "likes": 104
       },
       "team": "NYK",
       "presentation": {
@@ -345,27 +399,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:b2kutgxqlltwc6lhs724cfwr/post/3n3m2vzu4bq2v",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "18bcc657da85cbc1b323",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "The Impossible Transformation of Jordan Clarkson",
-      "summary": "Tom Piccolo dives deep into the unlikeliest late-career transformation in NBA history.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-01T10:00:36.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/the-impossible-transformation-of",
-      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/0bb0eda2-78af-4a1a-8166-28316312ddc9_1236x934.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/the-impossible-transformation-of"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1177,8 +1210,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 2,
-        "reposts": 1,
-        "likes": 15
+        "reposts": 2,
+        "likes": 20
       },
       "team": "NYK",
       "presentation": {
@@ -1604,75 +1637,6 @@
       "image_status": "not_provided"
     },
     {
-      "id": "ea72c5c420c2e9b63ec8",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:j4spygbxn74y4dx2qejadwvk/app.bsky.feed.post/3n3khcic2kk2f",
-      "author": "Adam Zagoria",
-      "handle": "adamzagoria.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:j4spygbxn74y4dx2qejadwvk/bafkreihphjbhoytwx4l4nqhz5xg32puaysk7grujsxk4ryscwxv3lqmqoq",
-      "text": "Knicks don’t plan to visit Trump White House: Report\n\nwww.nj.com/knicks/2026/...",
-      "published_at": "2026-11-30T19:21:25.994Z",
-      "url": "https://bsky.app/profile/did:plc:j4spygbxn74y4dx2qejadwvk/post/3n3khcic2kk2f",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:j4spygbxn74y4dx2qejadwvk/bafkreidb4mfrgzi44qgj75idecresjvm3x7a6436oeqx57wqxdepialtki",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 2,
-        "likes": 4
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:j4spygbxn74y4dx2qejadwvk/post/3n3khcic2kk2f",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "1fd83de1c60effb448ce",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:vq76kvbhxplwtmmbi5om6p3v/app.bsky.feed.post/3n3khbcohvs2n",
-      "author": "Matt 🎙️🏀💙🧡",
-      "handle": "mattraytalk.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:vq76kvbhxplwtmmbi5om6p3v/bafkreifmzp37nn7mzdipc7c3aj2uqto7pzvgdqa4fpt47hzagx2rikdmom",
-      "text": "The Knicks won’t go to the White House, proving they are better champions than the Dodgers.",
-      "published_at": "2026-11-30T19:20:46.553Z",
-      "url": "https://bsky.app/profile/did:plc:vq76kvbhxplwtmmbi5om6p3v/post/3n3khbcohvs2n",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 1,
-        "likes": 10
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:vq76kvbhxplwtmmbi5om6p3v/post/3n3khbcohvs2n",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
       "id": "e5758d51c3567a193d2c",
       "type": "article",
       "source": "RealGM",
@@ -1748,27 +1712,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n3kgiakrye2x",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "51d59bc440d9ed4f3875",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Live Knicks Talk with Jonathan Macri & Henry Abott of True Hoop!",
-      "summary": "A recording from Jonathan Macri's live video",
-      "author": "Jonathan Macri",
-      "published_at": "2026-11-30T17:49:24.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/live-knicks-talk-with-jonathan-macri",
-      "image_url": "https://substack-video.s3.amazonaws.com/video_upload/post/227215511/4daac759-a7c3-4cd6-b0d2-0d04e0eac27e/transcoded-1796060611.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/live-knicks-talk-with-jonathan-macri"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1964,27 +1907,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n3jvnbuewv2g",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "b8d67b58edad9a827ce3",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Payback",
-      "summary": "One good ass-kicking deserves another.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-11-30T10:02:44.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/payback",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!Ll7d!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2127235210945167360.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/payback"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -2769,27 +2691,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "bafb1471e2771480a7a1",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "The Almost Comeback",
-      "summary": "The Knicks took the lead after going down by 23, but couldn’t make enough plays down the stretch to seal a win over the Heat.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-11-28T10:01:32.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/the-almost-comeback",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!JtlW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2126516023511678976.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/the-almost-comeback"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "93b44f9faa129e60a799",
       "type": "article",
       "source": "Hoops Rumors",
@@ -3128,44 +3029,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "02de7e7b8376db046951",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_courtside_knicks",
-      "source_feed": "Bluesky · Courtside Knicks",
-      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n3d75jojsh2o",
-      "author": "Courtside Knicks",
-      "handle": "courtsideknicks.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
-      "text": "Rob Dillingham Punched By Captial City Go-Go Big Man Felix Okpara (via r/NYKnicks)",
-      "published_at": "2026-11-27T22:06:51.369Z",
-      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n3d75jojsh2o",
-      "image_url": "https://video.bsky.app/watch/did%3Aplc%3A5dhabks5abpuso4lvjddyzmt/bafkreie6im2jjo4nth2gunxj2jjdalikxb6kfvz5e3zbwcyd2nc645nalu/thumbnail.jpg",
-      "video_url": "https://video.bsky.app/watch/did%3Aplc%3A5dhabks5abpuso4lvjddyzmt/bafkreie6im2jjo4nth2gunxj2jjdalikxb6kfvz5e3zbwcyd2nc645nalu/playlist.m3u8",
-      "video_type": "application/vnd.apple.mpegurl",
-      "video_poster_url": "https://video.bsky.app/watch/did%3Aplc%3A5dhabks5abpuso4lvjddyzmt/bafkreie6im2jjo4nth2gunxj2jjdalikxb6kfvz5e3zbwcyd2nc645nalu/thumbnail.jpg",
-      "video_alt": null,
-      "video_aspect_ratio": {
-        "height": 608,
-        "width": 1080
-      },
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n3d75jojsh2o",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "07c030cc7ff4c26b007e",
       "type": "article",
       "source": "Sports Illustrated",
@@ -3390,29 +3253,6 @@
       "image_checked_at": "2026-11-30T17:30:25.822Z"
     },
     {
-      "id": "ae5a65d3e5297433f9ed",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "6 Reasons Knicks Have to Be Thankful So Far in 2026-27 Season",
-      "summary": "From Karl-Anthony Towns' MVP-level season to Landry Shamet's breakout and Mike Brown's evolving rotations, here are six things the Knicks should be thankful for.",
-      "author": "Kento Kato",
-      "published_at": "2026-11-26T15:00:00.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/6-reasons-knicks-have-be-thankful-so-far-2026-27-season-01m8a14c7jj0",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_51,w_5050,h_2840/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m8a5ddnta8s2y1hvsb.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/6-reasons-knicks-have-be-thankful-so-far-2026-27-season-01m8a14c7jj0",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-11-30T15:15:20.317Z"
-    },
-    {
       "id": "293369c2229e2831ab37",
       "type": "article",
       "source": "ESPN",
@@ -3429,27 +3269,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.espn.com/nba/story/_/id/50600508/knicks-assistant-coach-chris-jent-returns-team"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "6514338c27314270fab1",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Giving Thanks",
-      "summary": "The Knicks have me filled with gratitude on this Thanksgiving Day.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-11-26T10:01:30.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/giving-thanks-2c4",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!NgV5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5a8f6280-2cbf-4603-a989-b43804d0bf79_1198x920.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/giving-thanks-2c4"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -3540,27 +3359,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "769d2c01b6911d7b22da",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Thanksgiving Eve Chat",
-      "summary": "Plus a Cavs game injury update.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-11-25T10:03:05.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/thanksgiving-eve-chat",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/thanksgiving-eve-chat"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "e040d28534c15afd2f3c",
       "type": "article",
       "source": "Hoops Rumors",
@@ -3605,46 +3403,46 @@
       "image_checked_at": "2026-12-01T12:15:19.898Z"
     },
     {
-      "id": "daaadbfad0f5c46b9a16",
+      "id": "e0ff46a061d59706f608",
       "type": "article",
-      "source": "SNY",
-      "source_key": "sny_ian_begley",
-      "title": "Knicks' Mike Brown conscious of player fatigue, unwilling to jeopardize long postseason run early in season",
-      "summary": "Josh Hart: 'It’s an interesting, tough, little conundrum that we have'",
-      "author": "Ian Begley",
-      "published_at": "2026-11-05T06:53:37.000Z",
-      "url": "https://sny.tv/articles/knicks-mike-brown-conscious-player-fatigue-jeopardize-postseason-run",
-      "image_url": "https://images.contentstack.io/v3/assets/bltf7a82b39b0908da4/blta30b813fcba3ee13/6adebf3f629a08df3cb2a7c0/2026-10-25T234823Z_551977277_MT1USATODAY30187641_RTRMADP_3_NBA-ORLANDO-MAGIC-AT-NEW-YORK-KNICKS.JPG",
-      "image_status": "available",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "Tracy Morgan reveals how he kept Knicks' title celebration ticking",
+      "summary": "Morgan also discussed in an appearance on \"Live with Kelly and Mark\" his experience traveling to Knicks road playoff games -- seven private jets and all.",
+      "author": "J.J. Post",
+      "published_at": "2026-11-24T22:56:18.000Z",
+      "url": "https://www.espn.com/nba/story/_/id/50585929/tracy-morgan-new-york-knicks-rolexes",
+      "image_url": "https://a.espncdn.com/photo/2026/1124/r1750781_608x342_16-9.jpg",
       "team": "NYK",
       "presentation": {
         "open_mode": "drawer",
-        "embed_attempt": false,
+        "embed_attempt": true,
         "fallback": "external_browser",
-        "url": "https://sny.tv/articles/knicks-mike-brown-conscious-player-fatigue-jeopardize-postseason-run",
-        "render_mode": "article_preview"
-      }
+        "url": "https://www.espn.com/nba/story/_/id/50585929/tracy-morgan-new-york-knicks-rolexes"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     },
     {
-      "id": "1572089095f3951df37d",
+      "id": "f44a964466a318e87a2d",
       "type": "article",
-      "source": "SNY",
-      "source_key": "sny_ian_begley",
-      "title": "Knicks Notes: Mike Brown not hesitating to sit Mikal Bridges; Jordan Clarkson providing spark",
-      "summary": "Bridges played just 16 minutes in New York's 103-90 win over Nets",
-      "author": "Ian Begley",
-      "published_at": "2026-11-03T06:28:16.000Z",
-      "url": "https://sny.tv/articles/knicks-notes-mikal-bridges-jordan-clarkson-11-3-26",
-      "image_url": "https://images.contentstack.io/v3/assets/bltf7a82b39b0908da4/bltb253b2cead3959f8/6ae96984aaf3519e792da76b/MikalTraore.JPG",
-      "image_status": "available",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Kerr, Spoelstra, Lue Remain Atop List Of NBA’s Highest-Paid Coaches",
+      "summary": "When Warriors head coach Steve Kerr signed a new two-year contract with the team in May, reporting indicated that he would remain the NBA’s highest-paid coach as a result of the deal. Kurt Badenhausen of Sportico confirms as much, writing that Kerr’s latest contract is in the same salary range as his previous one, at […]",
+      "author": "Luke Adams",
+      "published_at": "2026-11-24T15:05:57.000Z",
+      "url": "https://www.hoopsrumors.com/2026/11/kerr-spoelstra-lue-remain-atop-list-of-nbas-highest-paid-coaches.html",
+      "image_url": "https://www.hoopsrumors.com/files/2026/04/Steve-Kerr-vert-e1777519554788-199x300.jpg",
       "team": "NYK",
       "presentation": {
         "open_mode": "drawer",
-        "embed_attempt": false,
+        "embed_attempt": true,
         "fallback": "external_browser",
-        "url": "https://sny.tv/articles/knicks-notes-mikal-bridges-jordan-clarkson-11-3-26",
-        "render_mode": "article_preview"
-      }
+        "url": "https://www.hoopsrumors.com/2026/11/kerr-spoelstra-lue-remain-atop-list-of-nbas-highest-paid-coaches.html"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     }
   ],
   "clusters": []
