@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-01T14:15:45.928Z",
+  "generated_at": "2026-12-01T14:30:50.638Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 116,
+    "item_count": 110,
     "game_count": 0,
-    "refresh_duration_ms": 6003,
+    "refresh_duration_ms": 31857,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -40,7 +40,7 @@
       {
         "source_key": "realgm",
         "ok": true,
-        "items": 6
+        "items": 2
       },
       {
         "source_key": "espn",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 0
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,27 +93,11 @@
       }
     ],
     "images": {
-      "available": 104,
+      "available": 100,
       "missing": 10,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-01T14:15:45.928Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -404,9 +389,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 5,
-        "reposts": 11,
-        "likes": 104
+        "replies": 6,
+        "reposts": 13,
+        "likes": 114
       },
       "team": "NYK",
       "presentation": {
@@ -1653,27 +1638,6 @@
       "image_status": "not_provided"
     },
     {
-      "id": "e5758d51c3567a193d2c",
-      "type": "article",
-      "source": "RealGM",
-      "source_key": "realgm",
-      "title": "LeagueShares Files For 30 NBA Team Stats-Based ETFs Using Real Team Names",
-      "summary": "LeagueShares has filed with the SEC for 30 exchange-traded funds tied to individual NBA teams, this time using actual team names. The proposed lineup includes Knicks, Lakers and Celtics funds under the tickers KNIX, LALK and CELT. The filing cannot take effect for 75 days, so the funds could launch as early as February. Hockey and baseball team funds are also in development. \"First-ever basketball ETFs with the actual NBA team names just got filed from LeagueShares,\" said Bloomberg Intelligence's Eric Balchunas on X. The same morning, FutureSports signed an exclusive deal with the NBA for its official stats. FutureSports will use them to build team indexes, and CME Group plans to list futures on those indexes, pending regulatory review. The ETFs would hold those futures, not ownership in the teams. Each index starts the season at 7,500, rising with points, assists and wins and falling with points allowed, turnovers and losses. It resets after the NBA Finals. The filing shows how last season would have played out. The champion New York Knicks' index rose 78 percent, while the Brooklyn Nets' fell 76 percent. Wins did not explain everything as the Knicks and Los Angeles Lakers both went 53-29, but the Lakers' index rose only 17 percent. FutureSports has since changed its scoring method for this season. Because most stats are scored against the opponent, the indexes are zero-sum. Combined, all 30 finished last season within 1 percent of where they started. Only eight of last season's 1,322 games overlapped stock market hours. The prospectus warns of \"large gaps at the open.\" Vanguard CEO Salim Ramji recently told Yahoo Finance that people are blurring the lines between investing and gambling.",
-      "author": null,
-      "published_at": "2026-11-30T19:18:44.000Z",
-      "url": "https://basketball.realgm.com/wiretap/288288/LeagueShares-Files-For-30-NBA-Team-Stats-Based-ETFs-Using-Real-Team-Names",
-      "image_url": "https://basketball.realgm.com/images/nba/4.2/wiretap/photos/2006/Brunson_Jalen_nyk_260523.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://basketball.realgm.com/wiretap/288288/LeagueShares-Files-For-30-NBA-Team-Stats-Based-ETFs-Using-Real-Team-Names"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "05fb43c269c319aa3d69",
       "type": "article",
       "source": "CBS Sports",
@@ -1728,27 +1692,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n3kgiakrye2x",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "94af83495215f7592c43",
-      "type": "article",
-      "source": "RealGM",
-      "source_key": "realgm",
-      "title": "NBA Net Rating (Week 6): Raptors Jump Five Spots To No. 12",
-      "summary": "The San Antonio Spurs (+11.5) and Minnesota Timberwolves (+10.0) remain the NBA's only +10 teams in Net Rating , with the Houston Rockets (+9.9) right behind them after climbing from fifth to third. The Toronto Raptors made the week's biggest jump, rising from -0.1 to +1.9 and moving up five spots despite playing without Kawhi Leonard and RJ Barrett. The Boston Celtics had the steepest drop, sliding from +9.6 to +7.7 and falling out of the top three. The bottom five held steady, with the Sacramento Kings (-13.3) still ranking last. NBA Net Rating (Week 6): 1. Spurs: 11.5 2. Wolves: 10.0 3. Rockets: 9.9 4. Grizzlies: 8.5 5. Celtics: 7.7 6. Blazers: 7.1 7. Lakers: 6.3 8. Pistons: 5. 9. Knicks: 4.7 10. Hawks: 4.0 11. Thunder: 2.1 12. Raptors: 1.9 13. 76ers: 1.3 14. Mavericks: 1.2 15. Heat: 1.1 16. Nuggets: 0.5 17. Cavaliers: 0.1 18. Warriors: -0.8 19. Suns: -1.7 20. Magic: -2.8 21. Pacers: -4.2 22. Bulls: -5.7 23. Wizards: -6.6 24. Clippers: -6.9 25. Jazz: -7.1 26. Pelicans: -7.2 27. Nets: -8.6 28. Hornets: -9.8 29. Bucks: -10.5 30. Kings: -13.3",
-      "author": null,
-      "published_at": "2026-11-30T17:13:59.000Z",
-      "url": "https://basketball.realgm.com/wiretap/288287/NBA-Net-Rating-Week-6-Raptors-Jump-Five-Spots-To-No-12",
-      "image_url": "https://basketball.realgm.com/images/nba/4.2/wiretap/photos/2006/Rajakovic_Darko_tor_231106.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://basketball.realgm.com/wiretap/288287/NBA-Net-Rating-Week-6-Raptors-Jump-Five-Spots-To-No-12"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1829,27 +1772,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n3k4l4tqxp2m",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "f86912e8a09b644a8ded",
-      "type": "article",
-      "source": "RealGM",
-      "source_key": "realgm",
-      "title": "NBA PER (Week 6): Scottie Barnes Moves Up To No. 12, Nikola Jokic Slips Two Spots",
-      "summary": "The top-4 leaders in the NBA in Player Efficiency Rating remains unchanged from Week 5, but Shai Gilgeous-Alexander and Alperen Sengun each moved ahead of Nikola Jokic. Jokic's PER dropped from 26.8 to 25.6, while Ty Jerome dropped from 22.6 to 21.4 and slide five spots. Anthony Davis moved up one spot to No. 8 as he's had a strong start to the season for the otherwise struggling Washington Wizards. Scottie Barnes moved into the top-20 as he has a 27.9 PER in his past five games. NBA PER (Week 6) 1. Victor Wembanyama: 36.9 2. Stephen Curry: 33.3 3. Giannis Antetokounmpo: 29.6 4. Luka Doncic: 27.8 5. Shai Gilgeous-Alexander: 26.1 6. Alperen Sengun: 25.9 7. Nikola Jokic: 25.6 8. Anthony Davis: 24.9 9. Karl-Anthony Towns: 24.4 10. Cooper Flagg: 24.3 11. Jamal Murray: 22.8 12. Scottie Barnes: 22.7 13. Deni Avdija: 22.5 14. Zion Williamson: 22.4 15. Jayson Tatum: 22.2 16. Bam Adebayo: 21.8 17. Cade Cunningham: 21.6 18. Ty Jerome: 21.4 19. Cam Spencer: 21.2 20. Donovan Mitchell: 21.1",
-      "author": null,
-      "published_at": "2026-11-30T16:03:25.000Z",
-      "url": "https://basketball.realgm.com/wiretap/288285/NBA-PER-Week-6-Scottie-Barnes-Moves-Up-To-No-12-Nikola-Jokic-Slips-Two-Spots",
-      "image_url": "https://basketball.realgm.com/images/nba/4.2/wiretap/photos/2006/Barnes_Scottie_tor_211020.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://basketball.realgm.com/wiretap/288285/NBA-PER-Week-6-Scottie-Barnes-Moves-Up-To-No-12-Nikola-Jokic-Slips-Two-Spots"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -2009,27 +1931,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "http://www.espn.com/nba/recap?gameId=401910056"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "c3f197b9609810db1726",
-      "type": "article",
-      "source": "RealGM",
-      "source_key": "realgm",
-      "title": "Wizards Unlikely To Pursue Tom Thibodeau This Season",
-      "summary": "The Washington Wizards are unlikely to pursue Tom Thibodeau as their next head coach this season. Washington named Adam Caporn as their interim head coach for the remainder of the season after firing Brian Keefe on Saturday night. Thibodeau was fired by the New York Knicks after the 2024-25 season. In 13 seasons as the coach of the Chicago Bulls, Minnesota Timberwolves and Knicks, Thibodeau amassed a 578-420 record in the regular season. Thibodeau also led his teams to a 48-55 record in the playoffs. The Wizards are excited to move forward with Caporn as their head coach for at least the remainder of this season. \"Adam's blend of coaching experience, institutional knowledge and history in player development make him the right person to take over as interim head coach,\" Washington president Michael Winger said. \"Adam has the full support of our organization, and we look forward to seeing him lead the team for the remainder of the season.\"",
-      "author": null,
-      "published_at": "2026-11-29T17:31:47.000Z",
-      "url": "https://basketball.realgm.com/wiretap/288276/Wizards-Unlikely-To-Pursue-Tom-Thibodeau-This-Season",
-      "image_url": "https://basketball.realgm.com/images/nba/4.2/wiretap/photos/2006/Thibodeau_Tom_nyk_230502.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://basketball.realgm.com/wiretap/288276/Wizards-Unlikely-To-Pursue-Tom-Thibodeau-This-Season"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -3459,48 +3360,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "daaadbfad0f5c46b9a16",
-      "type": "article",
-      "source": "SNY",
-      "source_key": "sny_ian_begley",
-      "title": "Knicks' Mike Brown conscious of player fatigue, unwilling to jeopardize long postseason run early in season",
-      "summary": "Josh Hart: 'It’s an interesting, tough, little conundrum that we have'",
-      "author": "Ian Begley",
-      "published_at": "2026-11-05T06:53:37.000Z",
-      "url": "https://sny.tv/articles/knicks-mike-brown-conscious-player-fatigue-jeopardize-postseason-run",
-      "image_url": "https://images.contentstack.io/v3/assets/bltf7a82b39b0908da4/blta30b813fcba3ee13/6adebf3f629a08df3cb2a7c0/2026-10-25T234823Z_551977277_MT1USATODAY30187641_RTRMADP_3_NBA-ORLANDO-MAGIC-AT-NEW-YORK-KNICKS.JPG",
-      "image_status": "available",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://sny.tv/articles/knicks-mike-brown-conscious-player-fatigue-jeopardize-postseason-run",
-        "render_mode": "article_preview"
-      }
-    },
-    {
-      "id": "1572089095f3951df37d",
-      "type": "article",
-      "source": "SNY",
-      "source_key": "sny_ian_begley",
-      "title": "Knicks Notes: Mike Brown not hesitating to sit Mikal Bridges; Jordan Clarkson providing spark",
-      "summary": "Bridges played just 16 minutes in New York's 103-90 win over Nets",
-      "author": "Ian Begley",
-      "published_at": "2026-11-03T06:28:16.000Z",
-      "url": "https://sny.tv/articles/knicks-notes-mikal-bridges-jordan-clarkson-11-3-26",
-      "image_url": "https://images.contentstack.io/v3/assets/bltf7a82b39b0908da4/bltb253b2cead3959f8/6ae96984aaf3519e792da76b/MikalTraore.JPG",
-      "image_status": "available",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://sny.tv/articles/knicks-notes-mikal-bridges-jordan-clarkson-11-3-26",
-        "render_mode": "article_preview"
-      }
     }
   ],
   "clusters": []
