@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
   "status": "ready",
-  "generated_at": "2026-12-02T10:45:13.238Z",
+  "generated_at": "2026-12-02T10:59:08.347Z",
   "source": "ESPN; Highlightly when reported",
   "game": {
-    "id": "espn:401910071",
-    "date": "2026-12-02T01:00Z",
+    "id": "espn:401910080",
+    "date": "2026-12-03T01:00Z",
     "status": "Scheduled",
     "phase": "Regular season",
     "home": {
-      "name": "Chicago Bulls",
-      "abbreviation": "CHI",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
+      "name": "Milwaukee Bucks",
+      "abbreviation": "MIL",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
       "score": null
     },
     "away": {
@@ -22,12 +22,14 @@
     },
     "period": null,
     "clock": null,
-    "espn_id": "401910071"
+    "espn_id": "401910080"
   },
   "season": "2026–27",
   "phase": "Regular season",
-  "venue": "United Center",
-  "broadcasts": [],
+  "venue": "Fiserv Forum",
+  "broadcasts": [
+    "Bucks App"
+  ],
   "teams": {
     "away": {
       "id": "18",
@@ -36,53 +38,45 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
       "color": "#1d428a",
       "stats": {
-        "games": 20,
-        "boxes": 20,
+        "games": 21,
+        "boxes": 21,
         "wins": 12,
-        "losses": 8,
-        "points": 109.3,
-        "allowed": 104.85,
-        "fg": 44.53924914675768,
-        "three": 36.40960809102402,
-        "rebounds": 45.95,
-        "assists": 26.95,
-        "turnovers": 14.65,
+        "losses": 9,
+        "points": 109.66666666666667,
+        "allowed": 105.71428571428571,
+        "fg": 45.09485094850948,
+        "three": 36.507936507936506,
+        "rebounds": 45.57142857142857,
+        "assists": 27.19047619047619,
+        "turnovers": 14.571428571428571,
         "factors": {
-          "efg": 52.73037542662116,
-          "tov": 13.112670509469766,
-          "orb": 29.11392405063291,
-          "ftr": 18.88509670079636,
-          "three_rate": 44.99431171786121,
-          "fta_rate": 23.72013651877133,
-          "games": 20,
+          "efg": 53.19783197831978,
+          "tov": 13.085646841484065,
+          "orb": 28.444444444444443,
+          "ftr": 18.428184281842817,
+          "three_rate": 44.390243902439025,
+          "fta_rate": 23.089430894308943,
+          "games": 21,
           "samples": {
-            "efg": 20,
-            "tov": 20,
-            "orb": 20,
-            "ftr": 20
+            "efg": 21,
+            "tov": 21,
+            "orb": 21,
+            "ftr": 21
           },
           "definition_version": 1
         }
       },
       "lineup": {
-        "status": "reported",
-        "source": "ESPN",
-        "method": "Starters marked by the data provider. Check availability for late changes.",
+        "status": "estimated",
+        "source": "Estimate from ESPN game logs",
+        "method": "Estimated from starts and minutes in 3 recent games. Out and doubtful players excluded. Not a reported lineup.",
         "players": [
           {
-            "id": "3934719",
-            "name": "OG Anunoby",
-            "position": "F",
-            "jersey": "8",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3934719.png",
-            "availability": null
-          },
-          {
-            "id": "3136195",
-            "name": "Karl-Anthony Towns",
-            "position": "C",
-            "jersey": "32",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3136195.png",
+            "id": "3934672",
+            "name": "Jalen Brunson",
+            "position": "G",
+            "jersey": "11",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3934672.png",
             "availability": null
           },
           {
@@ -94,6 +88,14 @@
             "availability": null
           },
           {
+            "id": "3136195",
+            "name": "Karl-Anthony Towns",
+            "position": "C",
+            "jersey": "32",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3136195.png",
+            "availability": null
+          },
+          {
             "id": "3914044",
             "name": "Landry Shamet",
             "position": "G",
@@ -102,11 +104,11 @@
             "availability": null
           },
           {
-            "id": "3934672",
-            "name": "Jalen Brunson",
-            "position": "G",
-            "jersey": "11",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3934672.png",
+            "id": "3934719",
+            "name": "OG Anunoby",
+            "position": "F",
+            "jersey": "8",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3934719.png",
             "availability": null
           }
         ]
@@ -146,8 +148,17 @@
           }
         ]
       },
-      "rest_days": 1,
+      "rest_days": 0,
       "recent": [
+        {
+          "id": "401910071",
+          "date": "2026-12-02T01:00Z",
+          "points": 117,
+          "allowed": 123,
+          "home": false,
+          "opponent": "CHI",
+          "result": "L"
+        },
         {
           "id": "401910056",
           "date": "2026-11-29T23:00Z",
@@ -183,98 +194,89 @@
           "home": true,
           "opponent": "IND",
           "result": "W"
-        },
-        {
-          "id": "401910024",
-          "date": "2026-11-22T00:30Z",
-          "points": 97,
-          "allowed": 96,
-          "home": true,
-          "opponent": "POR",
-          "result": "W"
         }
       ],
       "home_record": "7–5",
-      "away_record": "5–3"
+      "away_record": "5–4"
     },
     "home": {
-      "id": "4",
-      "name": "Chicago Bulls",
-      "abbreviation": "CHI",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
-      "color": "#ce1141",
+      "id": "15",
+      "name": "Milwaukee Bucks",
+      "abbreviation": "MIL",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
+      "color": "#00471b",
       "stats": {
-        "games": 19,
-        "boxes": 19,
-        "wins": 7,
-        "losses": 12,
-        "points": 115.94736842105263,
-        "allowed": 121.73684210526316,
-        "fg": 45.81136496777973,
-        "three": 33.71647509578544,
-        "rebounds": 43.10526315789474,
-        "assists": 28.210526315789473,
-        "turnovers": 16.263157894736842,
+        "games": 22,
+        "boxes": 22,
+        "wins": 4,
+        "losses": 18,
+        "points": 110.04545454545455,
+        "allowed": 119.68181818181819,
+        "fg": 44.285714285714285,
+        "three": 35.07462686567165,
+        "rebounds": 45.68181818181818,
+        "assists": 25.363636363636363,
+        "turnovers": 16.181818181818183,
         "factors": {
-          "efg": 53.54422964264792,
-          "tov": 13.865704593182922,
-          "orb": 27.218934911242602,
-          "ftr": 21.968365553602812,
-          "three_rate": 45.86994727592267,
-          "fta_rate": 28.29525483304042,
-          "games": 19,
+          "efg": 52.67857142857143,
+          "tov": 14.096553471870248,
+          "orb": 28.058252427184467,
+          "ftr": 18.163265306122447,
+          "three_rate": 47.857142857142854,
+          "fta_rate": 24.285714285714285,
+          "games": 22,
           "samples": {
-            "efg": 19,
-            "tov": 19,
-            "orb": 19,
-            "ftr": 19
+            "efg": 22,
+            "tov": 22,
+            "orb": 22,
+            "ftr": 22
           },
           "definition_version": 1
         }
       },
       "lineup": {
-        "status": "reported",
-        "source": "ESPN",
-        "method": "Starters marked by the data provider. Check availability for late changes.",
+        "status": "estimated",
+        "source": "Estimate from ESPN game logs",
+        "method": "Estimated from starts and minutes in 3 recent games. Out and doubtful players excluded. Not a reported lineup.",
         "players": [
           {
-            "id": "4397189",
-            "name": "Jalen Smith",
-            "position": "F",
-            "jersey": "25",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4397189.png",
-            "availability": null
-          },
-          {
-            "id": "4432822",
-            "name": "Isaac Okoro",
-            "position": "F",
-            "jersey": "35",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4432822.png",
-            "availability": null
-          },
-          {
-            "id": "4711294",
-            "name": "Matas Buzelis",
-            "position": "F",
-            "jersey": "14",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4711294.png",
-            "availability": null
-          },
-          {
-            "id": "2990984",
-            "name": "Buddy Hield",
+            "id": "4591725",
+            "name": "Ryan Rollins",
             "position": "G",
-            "jersey": "7",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/2990984.png",
+            "jersey": "13",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4591725.png",
             "availability": null
           },
           {
-            "id": "4871145",
-            "name": "Josh Giddey",
+            "id": "5164559",
+            "name": "Nate Ament",
+            "position": "F",
+            "jersey": "15",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/5164559.png",
+            "availability": null
+          },
+          {
+            "id": "4395725",
+            "name": "Tyler Herro",
             "position": "G",
-            "jersey": "3",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4871145.png",
+            "jersey": "11",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4395725.png",
+            "availability": null
+          },
+          {
+            "id": "3134907",
+            "name": "Kyle Kuzma",
+            "position": "F",
+            "jersey": "18",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3134907.png",
+            "availability": null
+          },
+          {
+            "id": "5105623",
+            "name": "Kel'el Ware",
+            "position": "C",
+            "jersey": "9",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/5105623.png",
             "availability": null
           }
         ]
@@ -283,87 +285,87 @@
         "reported": true,
         "players": [
           {
-            "id": "5044385",
-            "name": "Leonard Miller",
-            "position": "F",
-            "jersey": "11",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/5044385.png",
-            "status": "Out",
-            "detail": "Hamstring · Leg",
-            "reported_at": "2026-12-01T23:18Z"
-          },
-          {
-            "id": "2595516",
-            "name": "Norman Powell",
+            "id": "5214640",
+            "name": "Kasparas Jakucionis",
             "position": "G",
-            "jersey": "24",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/2595516.png",
+            "jersey": "25",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/5214640.png",
             "status": "Out",
-            "detail": "Hamstring · Leg",
-            "reported_at": "2026-11-30T20:39Z"
+            "detail": "Ankle · Leg",
+            "reported_at": "2026-12-02T00:00Z"
           },
           {
-            "id": "5095151",
-            "name": "Caleb Wilson",
+            "id": "4432848",
+            "name": "Jaime Jaquez Jr.",
             "position": "F",
-            "jersey": "8",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/5095151.png",
+            "jersey": "24",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4432848.png",
+            "status": "Day-To-Day",
+            "detail": "Ankle · Leg",
+            "reported_at": "2026-12-01T23:17Z"
+          },
+          {
+            "id": "3133628",
+            "name": "Myles Turner",
+            "position": "C",
+            "jersey": "3",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3133628.png",
             "status": "Out",
-            "detail": "Hand · Arm",
-            "reported_at": "2026-11-12T21:35Z"
+            "detail": "Knee · Leg",
+            "reported_at": "2026-11-30T19:18Z"
           }
         ]
       },
-      "rest_days": 2,
+      "rest_days": 1,
       "recent": [
         {
-          "id": "401910048",
+          "id": "401910066",
+          "date": "2026-12-01T01:00Z",
+          "points": 132,
+          "allowed": 125,
+          "home": true,
+          "opponent": "SA",
+          "result": "W"
+        },
+        {
+          "id": "401910049",
           "date": "2026-11-29T01:00Z",
-          "points": 108,
-          "allowed": 107,
+          "points": 119,
+          "allowed": 111,
           "home": true,
-          "opponent": "IND",
+          "opponent": "OKC",
           "result": "W"
         },
         {
-          "id": "401909318",
-          "date": "2026-11-26T00:00Z",
-          "points": 107,
-          "allowed": 105,
+          "id": "401909327",
+          "date": "2026-11-28T00:30Z",
+          "points": 98,
+          "allowed": 113,
           "home": false,
-          "opponent": "CHA",
-          "result": "W"
-        },
-        {
-          "id": "401910041",
-          "date": "2026-11-24T01:00Z",
-          "points": 122,
-          "allowed": 108,
-          "home": true,
-          "opponent": "CLE",
-          "result": "W"
-        },
-        {
-          "id": "401910032",
-          "date": "2026-11-23T00:00Z",
-          "points": 145,
-          "allowed": 151,
-          "home": true,
-          "opponent": "DEN",
+          "opponent": "DET",
           "result": "L"
         },
         {
-          "id": "401909309",
-          "date": "2026-11-21T01:00Z",
-          "points": 94,
-          "allowed": 98,
+          "id": "401909322",
+          "date": "2026-11-26T01:00Z",
+          "points": 97,
+          "allowed": 104,
           "home": true,
-          "opponent": "WSH",
+          "opponent": "BKN",
           "result": "L"
+        },
+        {
+          "id": "401910039",
+          "date": "2026-11-24T00:30Z",
+          "points": 116,
+          "allowed": 111,
+          "home": false,
+          "opponent": "TOR",
+          "result": "W"
         }
       ],
-      "home_record": "3–6",
-      "away_record": "4–6"
+      "home_record": "3–9",
+      "away_record": "1–9"
     }
   },
   "meta": {
