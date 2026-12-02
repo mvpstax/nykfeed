@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-02T16:42:03.460Z",
+  "generated_at": "2026-12-02T16:45:33.547Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 111,
     "game_count": 0,
-    "refresh_duration_ms": 22072,
+    "refresh_duration_ms": 4940,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,9 +28,8 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": false,
-        "items": 0,
-        "error": "HTTP 403"
+        "ok": true,
+        "items": 20
       },
       {
         "source_key": "hoops_rumors",
@@ -50,7 +49,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 9
+        "items": 5
       },
       {
         "source_key": "cbs_sports_nba",
@@ -92,27 +91,11 @@
       }
     ],
     "images": {
-      "available": 99,
+      "available": 101,
       "missing": 10,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-02T16:42:03.460Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -138,7 +121,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -249,7 +232,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 2
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -374,9 +357,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 2,
+        "replies": 3,
         "reposts": 0,
-        "likes": 2
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -499,6 +482,27 @@
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
+    },
+    {
+      "id": "418f1c1b1185dd5ba74e",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "On A Trifle",
+      "summary": "We’re not having fun anymore.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-02T10:01:53.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/on-a-trifle",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!xXiX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHYgn-VdWcAAAhMD.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/on-a-trifle"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     },
     {
       "id": "cee6de0662ac351f49b9",
@@ -958,27 +962,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "cb37af91dfb1982d70a3",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Knicks blow 17-point lead to Bulls in ugly loss as losing streak hits three",
-      "summary": "The Knicks had a 17-point third-quarter lead and should have been able to take full control the rest of the way. But they let that lead melt away and fell 123-117 at the United Center.",
-      "author": null,
-      "published_at": "2026-12-02T04:05:14.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-blow-17-point-lead-040514512.html",
-      "image_url": "https://media.zenfs.com/en/ny_post_sports_articles_389/27b3d3edbe92a8dbfe6641ecd53e5019.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/knicks-blow-17-point-lead-040514512.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "03ecb000a044ba827c7a",
       "type": "social",
       "source": "Bluesky",
@@ -1422,48 +1405,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "ad4f63c60d3de4e68e6d",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Game Discussion Thread: Knicks at Bulls, December 1, 2026",
-      "summary": "The Knicks look to get back on track in the Windy City and sweep the Bulls.",
-      "author": null,
-      "published_at": "2026-12-02T00:30:00.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/game-discussion-thread-knicks-bulls-003000919.html",
-      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/3975f75093bec05774c45d585f7a14be.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/game-discussion-thread-knicks-bulls-003000919.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "f9a956d33727f50d00c9",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Knicks’ penchant for comebacks comes with an ugly truth",
-      "summary": "It would help the Comeback Kings if they needed fewer comebacks.",
-      "author": null,
-      "published_at": "2026-12-02T00:27:28.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-penchant-comebacks-comes-ugly-002728296.html",
-      "image_url": "https://media.zenfs.com/en/ny_post_sports_articles_389/16363b5cc329ce8e8e2d97c4865a5919.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/knicks-penchant-comebacks-comes-ugly-002728296.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "aa8ca5632e8325b763d0",
       "type": "social",
       "source": "Bluesky",
@@ -1494,27 +1435,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n3nhlxzbco2j",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "3d32ea3838d50386bdb7",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Betr Promo Code YAHOOBONUS: Up to $200 Back in Betr Bucks + a Free Pick for Knicks vs. Bulls",
-      "summary": "The Betr promo code YAHOOBONUS offers eligible new players four No Sweat Tokens covering up to $200 in losing entry fees with Betr Bucks, plus a free $10 pick. Below are three Knicks vs. Bulls player picks as Chicago seeks its fourth straight win.",
-      "author": "Richard Janvrin",
-      "published_at": "2026-12-02T00:00:00.000Z",
-      "url": "https://sports.yahoo.com/betting/promos/article/betr-promo-code-yahoobonus-up-to-200-back-in-betr-bucks--a-free-pick-for-knicks-vs-bulls-000000160.html",
-      "image_url": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/betr-picks-banner-cta_6640.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/betting/promos/article/betr-promo-code-yahoobonus-up-to-200-back-in-betr-bucks--a-free-pick-for-knicks-vs-bulls-000000160.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1983,6 +1903,27 @@
       "image_source": "source_feed"
     },
     {
+      "id": "18bcc657da85cbc1b323",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "The Impossible Transformation of Jordan Clarkson",
+      "summary": "Tom Piccolo dives deep into the unlikeliest late-career transformation in NBA history.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-01T10:00:36.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/the-impossible-transformation-of",
+      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/0bb0eda2-78af-4a1a-8166-28316312ddc9_1236x934.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/the-impossible-transformation-of"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "d2275463035b24c2035c",
       "type": "social",
       "source": "Bluesky",
@@ -2424,6 +2365,27 @@
       "image_source": "source_feed"
     },
     {
+      "id": "51d59bc440d9ed4f3875",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Live Knicks Talk with Jonathan Macri & Henry Abott of True Hoop!",
+      "summary": "A recording from Jonathan Macri's live video",
+      "author": "Jonathan Macri",
+      "published_at": "2026-11-30T17:49:24.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/live-knicks-talk-with-jonathan-macri",
+      "image_url": "https://substack-video.s3.amazonaws.com/video_upload/post/227215511/4daac759-a7c3-4cd6-b0d2-0d04e0eac27e/transcoded-1796060611.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/live-knicks-talk-with-jonathan-macri"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "1e82bcd902647f2ad62a",
       "type": "article",
       "source": "Hoops Rumors",
@@ -2572,6 +2534,27 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n3jvnbuewv2g",
         "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "b8d67b58edad9a827ce3",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Payback",
+      "summary": "One good ass-kicking deserves another.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-11-30T10:02:44.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/payback",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!Ll7d!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2127235210945167360.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/payback"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -3010,6 +2993,27 @@
       "image_checked_at": "2026-12-02T15:00:41.711Z"
     },
     {
+      "id": "bafb1471e2771480a7a1",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "The Almost Comeback",
+      "summary": "The Knicks took the lead after going down by 23, but couldn’t make enough plays down the stretch to seal a win over the Heat.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-11-28T10:01:32.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/the-almost-comeback",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!JtlW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2126516023511678976.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/the-almost-comeback"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "93b44f9faa129e60a799",
       "type": "article",
       "source": "Hoops Rumors",
@@ -3227,6 +3231,27 @@
       "image_source": "source_feed"
     },
     {
+      "id": "6514338c27314270fab1",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Giving Thanks",
+      "summary": "The Knicks have me filled with gratitude on this Thanksgiving Day.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-11-26T10:01:30.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/giving-thanks-2c4",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!NgV5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5a8f6280-2cbf-4603-a989-b43804d0bf79_1198x920.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/giving-thanks-2c4"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "3bf7c1b7eb2422ffdb8d",
       "type": "article",
       "source": "Hoops Rumors",
@@ -3289,48 +3314,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "daaadbfad0f5c46b9a16",
-      "type": "article",
-      "source": "SNY",
-      "source_key": "sny_ian_begley",
-      "title": "Knicks' Mike Brown conscious of player fatigue, unwilling to jeopardize long postseason run early in season",
-      "summary": "Josh Hart: 'It’s an interesting, tough, little conundrum that we have'",
-      "author": "Ian Begley",
-      "published_at": "2026-11-05T06:53:37.000Z",
-      "url": "https://sny.tv/articles/knicks-mike-brown-conscious-player-fatigue-jeopardize-postseason-run",
-      "image_url": "https://images.contentstack.io/v3/assets/bltf7a82b39b0908da4/blta30b813fcba3ee13/6adebf3f629a08df3cb2a7c0/2026-10-25T234823Z_551977277_MT1USATODAY30187641_RTRMADP_3_NBA-ORLANDO-MAGIC-AT-NEW-YORK-KNICKS.JPG",
-      "image_status": "available",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://sny.tv/articles/knicks-mike-brown-conscious-player-fatigue-jeopardize-postseason-run",
-        "render_mode": "article_preview"
-      }
-    },
-    {
-      "id": "1572089095f3951df37d",
-      "type": "article",
-      "source": "SNY",
-      "source_key": "sny_ian_begley",
-      "title": "Knicks Notes: Mike Brown not hesitating to sit Mikal Bridges; Jordan Clarkson providing spark",
-      "summary": "Bridges played just 16 minutes in New York's 103-90 win over Nets",
-      "author": "Ian Begley",
-      "published_at": "2026-11-03T06:28:16.000Z",
-      "url": "https://sny.tv/articles/knicks-notes-mikal-bridges-jordan-clarkson-11-3-26",
-      "image_url": "https://images.contentstack.io/v3/assets/bltf7a82b39b0908da4/bltb253b2cead3959f8/6ae96984aaf3519e792da76b/MikalTraore.JPG",
-      "image_status": "available",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://sny.tv/articles/knicks-notes-mikal-bridges-jordan-clarkson-11-3-26",
-        "render_mode": "article_preview"
-      }
     }
   ],
   "clusters": []
