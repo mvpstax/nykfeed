@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-03T19:15:54.395Z",
+  "generated_at": "2026-12-03T19:30:50.968Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 112,
+    "item_count": 111,
     "game_count": 0,
-    "refresh_duration_ms": 8094,
+    "refresh_duration_ms": 28727,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 0
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,30 +93,48 @@
       }
     ],
     "images": {
-      "available": 98,
-      "missing": 13,
-      "article_pages_checked": 0
+      "available": 97,
+      "missing": 14,
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-03T19:15:54.395Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "028e0b846550affb5ab3",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:qof4zqprgyiouvvslujfmjtn/app.bsky.feed.post/3n3rylyazns2h",
+      "author": "Bobby B 🏆🏆",
+      "handle": "rudeboynyk.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:qof4zqprgyiouvvslujfmjtn/bafkreiavdivaktqjuj5x6m2vrqbybyfcnvoqsifm6zualisgnyg3e5n2hq",
+      "text": "I hate that a bozo like screaming A is associated with being a Knicks fan. The man is a total 🦝",
+      "published_at": "2026-12-03T19:19:36.507Z",
+      "url": "https://bsky.app/profile/did:plc:qof4zqprgyiouvvslujfmjtn/post/3n3rylyazns2h",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:qof4zqprgyiouvvslujfmjtn/post/3n3rylyazns2h",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
     {
       "id": "01b5e191c6f15c365782",
       "type": "social",
@@ -1500,41 +1519,6 @@
       "image_status": "not_provided"
     },
     {
-      "id": "e599902b4bb6432e77cb",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:pgok625ocobq7t3decm3o5vu/app.bsky.feed.post/3n3qd4beob2jp",
-      "author": "Jared Dubin",
-      "handle": "jadubin5.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:pgok625ocobq7t3decm3o5vu/bafkreibzev32m2ogs6r3qxy7nsub4iv4ussiesz5rxnsmxvnzy2oaanlvq",
-      "text": "The defending champion New York Knicks have lost four in a row, including back to back games to the Bulls (!) and Bucks (!!!). Talked about them (and more) on the podcast today with @modakhilnba.bsky.social.\n\nYouTube: www.youtube.com/watch?v=8MQM...\n\nSpotify: open.spotify.com/episode/466U...",
-      "published_at": "2026-12-03T03:22:20.876Z",
-      "url": "https://bsky.app/profile/did:plc:pgok625ocobq7t3decm3o5vu/post/3n3qd4beob2jp",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:pgok625ocobq7t3decm3o5vu/bafkreicici27mwgylu3relwnkhwtjppu5v57gxqi436qafh4o3ptakxzpe",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 6
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:pgok625ocobq7t3decm3o5vu/post/3n3qd4beob2jp",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "88eef7be7782de587fbb",
       "type": "social",
       "source": "Bluesky",
@@ -1884,9 +1868,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/and-ones-coaches-of-the-month-hawks-blazers-euroleague-more.html"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-03T19:30:50.740Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-02T19:30:29.981Z"
+      "image_status": "available"
     },
     {
       "id": "986542e888f926f12790",
@@ -3351,27 +3335,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-03T00:15:45.347Z"
-    },
-    {
-      "id": "daaadbfad0f5c46b9a16",
-      "type": "article",
-      "source": "SNY",
-      "source_key": "sny_ian_begley",
-      "title": "Knicks' Mike Brown conscious of player fatigue, unwilling to jeopardize long postseason run early in season",
-      "summary": "Josh Hart: 'It’s an interesting, tough, little conundrum that we have'",
-      "author": "Ian Begley",
-      "published_at": "2026-11-05T06:53:37.000Z",
-      "url": "https://sny.tv/articles/knicks-mike-brown-conscious-player-fatigue-jeopardize-postseason-run",
-      "image_url": "https://images.contentstack.io/v3/assets/bltf7a82b39b0908da4/blta30b813fcba3ee13/6adebf3f629a08df3cb2a7c0/2026-10-25T234823Z_551977277_MT1USATODAY30187641_RTRMADP_3_NBA-ORLANDO-MAGIC-AT-NEW-YORK-KNICKS.JPG",
-      "image_status": "available",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://sny.tv/articles/knicks-mike-brown-conscious-player-fatigue-jeopardize-postseason-run",
-        "render_mode": "article_preview"
-      }
     }
   ],
   "clusters": []
