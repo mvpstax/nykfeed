@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T11:45:53.471Z",
+  "generated_at": "2026-12-04T12:00:53.005Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 110,
+    "item_count": 109,
     "game_count": 0,
-    "refresh_duration_ms": 6338,
+    "refresh_duration_ms": 28936,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 0
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -94,28 +95,35 @@
     "images": {
       "available": 99,
       "missing": 10,
-      "article_pages_checked": 0
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-04T11:45:53.471Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "492aeb9e960a5cfa74d7",
+      "type": "article",
+      "source": "Sports Illustrated",
+      "source_key": "sports_illustrated_knicks",
+      "title": "Re-Ranking Knicks' Best Trade Chips as the Need for a Move Grows",
+      "summary": "Miles McBride, Jose Alvarado, and Tyler Kolek headline the Knicks' trade assets, but how much value do New York's other potential trade chips hold?",
+      "author": "Kento Kato",
+      "published_at": "2026-12-04T12:00:02.000Z",
+      "url": "https://www.si.com/nba/knicks/onsi/re-ranking-knicks-best-trade-chips-need-for-move-grows-01m8sfqzh1fs",
+      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_158,w_3044,h_1712/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m8z1e7xs2vsv44s6v8.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://www.si.com/nba/knicks/onsi/re-ranking-knicks-best-trade-chips-need-for-move-grows-01m8sfqzh1fs",
+        "render_mode": "article_preview"
+      },
+      "image_checked_at": "2026-12-04T12:00:52.563Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
     {
       "id": "c9af2b0e4fc0a2dba72a",
       "type": "social",
@@ -3003,29 +3011,6 @@
       "image_checked_at": "2026-12-03T17:30:24.574Z"
     },
     {
-      "id": "e2a8f5ad829284eaa8a6",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "2 Winners & 3 Losers in Knicks’ 132-108 Loss vs. Hawks",
-      "summary": "The New York Knicks suffered a blowout loss at the hands of the Atlanta Hawks on Sunday at Madison Square Garden.",
-      "author": "Matthew Miranda",
-      "published_at": "2026-11-30T16:45:20.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/2-winners-3-losers-in-knicks-132-108-loss-vs-hawks-01m8phehnp2q",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_113,w_3840,h_2160/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m8phgdnjcpzgqs1hf3.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/2-winners-3-losers-in-knicks-132-108-loss-vs-hawks-01m8phehnp2q",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-03T17:30:24.575Z"
-    },
-    {
       "id": "f35aa4a70245bae6453c",
       "type": "article",
       "source": "ESPN",
@@ -3282,27 +3267,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-03T20:00:28.785Z"
-    },
-    {
-      "id": "daaadbfad0f5c46b9a16",
-      "type": "article",
-      "source": "SNY",
-      "source_key": "sny_ian_begley",
-      "title": "Knicks' Mike Brown conscious of player fatigue, unwilling to jeopardize long postseason run early in season",
-      "summary": "Josh Hart: 'It’s an interesting, tough, little conundrum that we have'",
-      "author": "Ian Begley",
-      "published_at": "2026-11-05T06:53:37.000Z",
-      "url": "https://sny.tv/articles/knicks-mike-brown-conscious-player-fatigue-jeopardize-postseason-run",
-      "image_url": "https://images.contentstack.io/v3/assets/bltf7a82b39b0908da4/blta30b813fcba3ee13/6adebf3f629a08df3cb2a7c0/2026-10-25T234823Z_551977277_MT1USATODAY30187641_RTRMADP_3_NBA-ORLANDO-MAGIC-AT-NEW-YORK-KNICKS.JPG",
-      "image_status": "available",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://sny.tv/articles/knicks-mike-brown-conscious-player-fatigue-jeopardize-postseason-run",
-        "render_mode": "article_preview"
-      }
     }
   ],
   "clusters": []
