@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-05T17:00:51.207Z",
+  "generated_at": "2026-12-05T17:15:20.089Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 110,
+    "item_count": 111,
     "game_count": 0,
-    "refresh_duration_ms": 6460,
+    "refresh_duration_ms": 5524,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 4
+        "items": 5
       },
       {
         "source_key": "cbs_sports_nba",
@@ -92,30 +92,49 @@
       }
     ],
     "images": {
-      "available": 99,
+      "available": 100,
       "missing": 11,
       "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-05T17:00:51.207Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "afcd5987368c759bbd4d",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_courtside_knicks",
+      "source_feed": "Bluesky · Courtside Knicks",
+      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n3wrysspmk2y",
+      "author": "Courtside Knicks",
+      "handle": "courtsideknicks.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
+      "text": "Backup PG struggles for Tyler Kolek and Jose Alvarado are raising questions for the Knicks during their losing streak. via Sports Illustrated",
+      "published_at": "2026-12-05T17:04:49.309Z",
+      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n3wrysspmk2y",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreid7rxumxx73fnsdcy2bz6tpi6uoxxl4ckn3ct7x3has2hlg2njhva",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n3wrysspmk2y",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "f45eb1ddc772331cf75c",
       "type": "article",
@@ -135,9 +154,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/3-unique-challenges-knicks-will-face-rest-december-01m92054rszk",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-05T17:00:26.660Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-05T17:00:26.660Z"
     },
     {
       "id": "815d3f9738517029d4d0",
@@ -246,6 +265,27 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:w4rbb3ujmqyqpowtyl7d7zii/post/3n3wnn3mivs2s",
         "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "6fa034c37249d6cfce95",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Hawks rally behind Wiggins’ fourth quarter heroics, advance to NBA Cup semifinals",
+      "summary": "Wiggins single-handedly outscored the Knicks in the fourth quarter as the Hawks advance in the NBA Cup.",
+      "author": null,
+      "published_at": "2026-12-05T15:00:00.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/hawks-rally-behind-wiggins-fourth-150000312.html",
+      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/c33c022333af30fb8ebc642ef903f635.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/hawks-rally-behind-wiggins-fourth-150000312.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1165,8 +1205,8 @@
       },
       "engagement": {
         "replies": 0,
-        "reposts": 1,
-        "likes": 2
+        "reposts": 2,
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -1236,7 +1276,7 @@
       "engagement": {
         "replies": 11,
         "reposts": 9,
-        "likes": 42
+        "likes": 43
       },
       "team": "NYK",
       "presentation": {
@@ -1545,9 +1585,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/3-things-weve-learned-about-knicks-their-10-losses-this-year-01m90v3a7kx1",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-05T17:15:19.646Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-04T17:00:56.554Z"
+      "image_status": "available"
     },
     {
       "id": "e59e58b2ad0f021a7fea",
@@ -2856,41 +2896,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.espn.com/nba/story/_/id/50669153/karl-anthony-towns-vs-bucks-achilles-soreness"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "8594fb34b11ec1485a1f",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_courtside_knicks",
-      "source_feed": "Bluesky · Courtside Knicks",
-      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n3pxyzausw2u",
-      "author": "Courtside Knicks",
-      "handle": "courtsideknicks.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
-      "text": "Jalen Brunson is currently a little off his usual elite standard, but patience will reveal his true form. via New York Post",
-      "published_at": "2026-12-03T00:03:40.322Z",
-      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n3pxyzausw2u",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreibok5f2mezkqhyfcomo3tey4uv7eq2f62365q3eohvyurh5djfbcq",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n3pxyzausw2u",
-        "render_mode": "native_social_card"
       },
       "image_status": "available",
       "image_source": "source_feed"
