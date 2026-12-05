@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-05T15:15:53.913Z",
+  "generated_at": "2026-12-05T15:30:46.213Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 108,
     "game_count": 0,
-    "refresh_duration_ms": 7816,
+    "refresh_duration_ms": 27862,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 0
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -94,25 +95,9 @@
     "images": {
       "available": 97,
       "missing": 11,
-      "article_pages_checked": 0
+      "article_pages_checked": 2
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-05T15:15:53.913Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -206,9 +191,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 0,
+        "replies": 1,
         "reposts": 0,
-        "likes": 1
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -343,7 +328,7 @@
       "engagement": {
         "replies": 2,
         "reposts": 0,
-        "likes": 6
+        "likes": 7
       },
       "team": "NYK",
       "presentation": {
@@ -1081,7 +1066,7 @@
       "engagement": {
         "replies": 9,
         "reposts": 9,
-        "likes": 38
+        "likes": 40
       },
       "team": "NYK",
       "presentation": {
@@ -2516,9 +2501,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-brunson-brown-towns-wiseman-anunoby.html"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-05T15:30:45.986Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-04T15:15:44.178Z"
+      "image_status": "available"
     },
     {
       "id": "61ee9398b9b1e07db45e",
@@ -3002,9 +2987,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-2-worst-2-best-player-grades-bulls-loss-tuesday-01m8vfexpvnb",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-05T15:30:45.987Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-04T15:15:44.179Z"
+      "image_status": "available"
     },
     {
       "id": "793d3ad9c3a3d1ce07d1",
