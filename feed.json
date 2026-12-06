@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-06T17:45:46.888Z",
+  "generated_at": "2026-12-06T18:00:27.393Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 114,
+    "item_count": 108,
     "game_count": 0,
-    "refresh_duration_ms": 4231,
+    "refresh_duration_ms": 5662,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,8 +28,9 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -91,30 +92,49 @@
       }
     ],
     "images": {
-      "available": 102,
+      "available": 96,
       "missing": 12,
-      "article_pages_checked": 0
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-06T17:45:46.888Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "c50613ff5538862c393e",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:5snsqcpdjobpqhme4re2jse3/app.bsky.feed.post/3n3zfhhfdlc2n",
+      "author": "Strictly 4 My Navigators",
+      "handle": "lizzslockeroom.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5snsqcpdjobpqhme4re2jse3/bafkreih72kgdxkajr4o6etlqm4d25vnlwzlqnnlpz5pvop3ucbya7gx3hi",
+      "text": "#KnicksSky",
+      "published_at": "2026-12-06T17:58:21.417Z",
+      "url": "https://bsky.app/profile/did:plc:5snsqcpdjobpqhme4re2jse3/post/3n3zfhhfdlc2n",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5snsqcpdjobpqhme4re2jse3/bafkreidgzrxher6k7qig2i5l53bmagab6n3bisohkvnyzwjtpmjbhvfqja",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:5snsqcpdjobpqhme4re2jse3/post/3n3zfhhfdlc2n",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "bf4e0a163dab8431bcbc",
       "type": "social",
@@ -137,7 +157,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -205,7 +225,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -1758,41 +1778,6 @@
       "image_status": "not_provided"
     },
     {
-      "id": "f471d309a90bbd659c07",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:ck7aajho5ziqo6lrs64rm4oc/app.bsky.feed.post/3n3vguceoml2r",
-      "author": "New York Post ",
-      "handle": "nypost.com",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreidiskj7ofw6y7wdvzqtkt4woyd35sgapyfxkl53nmd7okjbsfcdpm",
-      "text": "Struggling Knicks are starting to see signs of life from Josh Hart",
-      "published_at": "2026-12-05T04:12:46.850Z",
-      "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n3vguceoml2r",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreicnrcvpzv2y6rfhbdp636okqhtmrertsjyulsuh6xl6ukqvrhmqhy",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n3vguceoml2r",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "b4c18a4e877847311f0c",
       "type": "social",
       "source": "Bluesky",
@@ -2361,27 +2346,6 @@
       "image_checked_at": "2026-12-06T12:30:45.276Z"
     },
     {
-      "id": "56e76c33630aeef3be79",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Friday Subscriber Chat",
-      "summary": "Plus five stats that I don’t like.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-04T10:02:04.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-dad",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-dad"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "252d99698a8051bfde2e",
       "type": "social",
       "source": "Bluesky",
@@ -2894,27 +2858,6 @@
       "image_checked_at": "2026-12-06T15:45:17.789Z"
     },
     {
-      "id": "164b4b5c138f8df45612",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Rock Bottom?",
-      "summary": "The most frightening part of last night isn’t that it happened. It’s that there might not be an immediate fix in sight.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-03T10:01:10.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/rock-bottom-613",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!eJJG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa4edf5d4-015d-4461-971b-1fe65bdd22a8_2018x1294.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/rock-bottom-613"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "971da419486b0a58789e",
       "type": "article",
       "source": "Sports Illustrated",
@@ -3156,27 +3099,6 @@
       "image_checked_at": "2026-12-06T15:45:17.789Z"
     },
     {
-      "id": "418f1c1b1185dd5ba74e",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "On A Trifle",
-      "summary": "We’re not having fun anymore.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-02T10:01:53.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/on-a-trifle",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!xXiX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHYgn-VdWcAAAhMD.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/on-a-trifle"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "793d3ad9c3a3d1ce07d1",
       "type": "article",
       "source": "ESPN",
@@ -3306,27 +3228,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "18bcc657da85cbc1b323",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "The Impossible Transformation of Jordan Clarkson",
-      "summary": "Tom Piccolo dives deep into the unlikeliest late-career transformation in NBA history.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-01T10:00:36.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/the-impossible-transformation-of",
-      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/0bb0eda2-78af-4a1a-8166-28316312ddc9_1236x934.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/the-impossible-transformation-of"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "0370376fb44f5ce7ef28",
       "type": "article",
       "source": "ESPN",
@@ -3343,27 +3244,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.espn.com/nba/story/_/id/50646922/defending-champ-knicks-visit-white-house-sources-say"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "51d59bc440d9ed4f3875",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Live Knicks Talk with Jonathan Macri & Henry Abott of True Hoop!",
-      "summary": "A recording from Jonathan Macri's live video",
-      "author": "Jonathan Macri",
-      "published_at": "2026-11-30T17:49:24.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/live-knicks-talk-with-jonathan-macri",
-      "image_url": "https://substack-video.s3.amazonaws.com/video_upload/post/227215511/4daac759-a7c3-4cd6-b0d2-0d04e0eac27e/transcoded-1796060611.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/live-knicks-talk-with-jonathan-macri"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -3386,30 +3266,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/11/knicks-notes-anunoby-hart-injuries-diawara-dadiet.html"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-06T18:00:27.171Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-05T17:45:44.337Z"
-    },
-    {
-      "id": "b8d67b58edad9a827ce3",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Payback",
-      "summary": "One good ass-kicking deserves another.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-11-30T10:02:44.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/payback",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!Ll7d!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2127235210945167360.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/payback"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
+      "image_status": "available"
     },
     {
       "id": "f35aa4a70245bae6453c",
