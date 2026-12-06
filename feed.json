@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-06T15:30:42.675Z",
+  "generated_at": "2026-12-06T15:45:18.298Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 109,
+    "item_count": 108,
     "game_count": 0,
-    "refresh_duration_ms": 2986,
+    "refresh_duration_ms": 4766,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 5
+        "items": 4
       },
       {
         "source_key": "cbs_sports_nba",
@@ -92,30 +92,49 @@
       }
     ],
     "images": {
-      "available": 97,
+      "available": 96,
       "missing": 12,
-      "article_pages_checked": 0
+      "article_pages_checked": 2
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-06T15:30:42.675Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "e0867a33624eeeb1499f",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:w4rbb3ujmqyqpowtyl7d7zii/app.bsky.feed.post/3n3z5y2prck2v",
+      "author": "Knicks Numbers",
+      "handle": "knicksnumbers.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:w4rbb3ujmqyqpowtyl7d7zii/bafkreidkdfztt6s4fyhts6vzrp3oh2u726m2m7hfnihqp6aqs7n7hlhwtu",
+      "text": "It's finally game day and our guys have a chance to get right. \n\nIf they play Knicks basketball i.e. grab OReb for 2nd chance points and defend like we know they can, it's 85% likely they win! \n\nCheck out today's game preview.\n\nyoutu.be/TAqrYtWpmbk",
+      "published_at": "2026-12-06T15:44:28.614Z",
+      "url": "https://bsky.app/profile/did:plc:w4rbb3ujmqyqpowtyl7d7zii/post/3n3z5y2prck2v",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:w4rbb3ujmqyqpowtyl7d7zii/bafkreiau5lsjerf77453amttqk35uxxifhjrfhkyzr5dkyhyhuiydx7fiq",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:w4rbb3ujmqyqpowtyl7d7zii/post/3n3z5y2prck2v",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "c89106946ae4c726374b",
       "type": "social",
@@ -138,7 +157,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -1384,27 +1403,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "595715cd9ea96e4c7639",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Knicks Week Preview: December 6-12, 2026",
-      "summary": "Two wins should be the minimum expectation this week, and three would do wonders for morale.",
-      "author": null,
-      "published_at": "2026-12-05T14:42:13.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-week-preview-december-6-144213571.html",
-      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/3adc46b89850aae78647a940cdffd677.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/knicks-week-preview-december-6-144213571.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "59f43901f8eaa71e44ca",
       "type": "social",
       "source": "Bluesky",
@@ -1986,41 +1984,6 @@
         "embed_attempt": false,
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n3usd64gf42s",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "512973229d54bd931033",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:ck7aajho5ziqo6lrs64rm4oc/app.bsky.feed.post/3n3uplyvxie2r",
-      "author": "New York Post ",
-      "handle": "nypost.com",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreidiskj7ofw6y7wdvzqtkt4woyd35sgapyfxkl53nmd7okjbsfcdpm",
-      "text": "Josh Hart's 'black wife' comment explodes into podcast controversy",
-      "published_at": "2026-12-04T21:16:32.502Z",
-      "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n3uplyvxie2r",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreid6om6vbvsf57n7r6vhpffeddkoa3y6iyyhuhr476mu7oockt5lpq",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 1,
-        "likes": 1
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n3uplyvxie2r",
         "render_mode": "native_social_card"
       },
       "image_status": "available",
@@ -2904,9 +2867,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-brunson-brown-towns-wiseman-anunoby.html"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-06T15:45:17.789Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-05T15:30:45.986Z"
+      "image_status": "available"
     },
     {
       "id": "971da419486b0a58789e",
@@ -3145,9 +3108,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-2-worst-2-best-player-grades-bulls-loss-tuesday-01m8vfexpvnb",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-06T15:45:17.789Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-05T15:30:45.987Z"
+      "image_status": "available"
     },
     {
       "id": "793d3ad9c3a3d1ce07d1",
