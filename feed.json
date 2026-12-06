@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-06T21:28:02.962Z",
+  "generated_at": "2026-12-06T21:30:21.452Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 114,
+    "item_count": 108,
     "game_count": 0,
-    "refresh_duration_ms": 4172,
+    "refresh_duration_ms": 6040,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,8 +28,9 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -91,30 +92,48 @@
       }
     ],
     "images": {
-      "available": 104,
-      "missing": 10,
-      "article_pages_checked": 0
+      "available": 97,
+      "missing": 11,
+      "article_pages_checked": 4
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-06T21:28:02.962Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "378c97a8d3d810178199",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:6y3zulpfknfey5qemwhc4frl/app.bsky.feed.post/3n3zqxm43t22o",
+      "author": "James L. Edwards III",
+      "handle": "jledwardsiii.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:6y3zulpfknfey5qemwhc4frl/bafkreifhtnxhta5dy2tekna4lqrvlxjwyim4e2fvat5bxdfhr7o5qqjmze",
+      "text": "Mike Brown said OG Anunoby (hamstring tightness) will not play tonight. \n\nIt’ll be his fifth missed game this season. \n\nNew York is off until Thursday after tonight’s game.",
+      "published_at": "2026-12-06T21:24:14.386Z",
+      "url": "https://bsky.app/profile/did:plc:6y3zulpfknfey5qemwhc4frl/post/3n3zqxm43t22o",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:6y3zulpfknfey5qemwhc4frl/post/3n3zqxm43t22o",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
     {
       "id": "88f65b39117f18452cc9",
       "type": "social",
@@ -473,7 +492,7 @@
       "engagement": {
         "replies": 2,
         "reposts": 0,
-        "likes": 7
+        "likes": 8
       },
       "team": "NYK",
       "presentation": {
@@ -770,6 +789,50 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
+    },
+    {
+      "id": "24cf18a103016704b416",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Draymond Green apologizes to Jalen Brunson's face for past Knicks remarks",
+      "summary": "Golden State Warriors forward Draymond Green apologizes to New York Knicks star Jalen Brunson's face for past remarks where he doubted the guard.",
+      "author": null,
+      "published_at": "2026-12-06T08:43:20.000Z",
+      "url": "https://sports.yahoo.com/articles/draymond-green-apologizes-jalen-brunsons-103456237.html",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/98207d31efe3dc5872c9c31a7ac0321137ed8f8333eab895ad74396b2ced98bc/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcsnbayarea.com%2Ff230dd5957199dc80bde0160cf7083f7.jpg_up.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/articles/draymond-green-apologizes-jalen-brunsons-103456237.html"
+      },
+      "image_checked_at": "2026-12-06T21:30:20.790Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
+      "id": "07805dafb0f42a3f582b",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Why Draymond Green isn't glad Knicks couldn't break Warriors' playoff win streak",
+      "summary": "Warriors star Draymond Green expressed he is not glad the New York Knicks could not break Golden State's record for the longest playoff win streak.",
+      "author": null,
+      "published_at": "2026-12-06T08:43:20.000Z",
+      "url": "https://sports.yahoo.com/articles/why-draymond-green-isnt-glad-111054247.html",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/00861818bdc620f063ecf2fbf4a0bcd9c241bd7d4c9c9e34d6f826865ecb79e7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcsnbayarea.com%2Fa46568b8757ab597bb059b87c1e2af1e.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/articles/why-draymond-green-isnt-glad-111054247.html"
+      },
+      "image_checked_at": "2026-12-06T21:30:20.790Z",
+      "image_source": "og:image",
+      "image_status": "available"
     },
     {
       "id": "51a391bf85e95c624eb2",
@@ -1155,27 +1218,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "63e5b03bb27f0c753b8d",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "These Knicks have been here before — and they know how to get out of the storm",
-      "summary": "It’s a matter of when, not if.",
-      "author": null,
-      "published_at": "2026-12-06T00:45:54.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-know-storm-004554393.html",
-      "image_url": "https://media.zenfs.com/en/ny_post_sports_articles_389/950c3de25c6ba1649fc8824b28b07b6b.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/knicks-know-storm-004554393.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "f7bfcabdbc5d9390ccc8",
       "type": "social",
       "source": "Bluesky",
@@ -1206,27 +1248,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n3xjilt5oe2u",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "f789e265ab273e1a8f94",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Preview: Wizards play Knicks on Sunday night",
-      "summary": "The Washington Wizards will play the New York Knicks tomorrow night. Let’s get to it. Game info When: Sunday, Dec. 5, 2026, 6 p.m. ET Where Madison Square Garden, New York City How to watch: Monumental Sports Network How to listen: The Team 980 AM, 106.7-2 FM Injury Report For the Wizards, Jamir Watkins, Justin […]",
-      "author": null,
-      "published_at": "2026-12-06T00:00:00.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/preview-wizards-play-knicks-sunday-000000676.html",
-      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/46559393f92f48ef6891962f088f4b80.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/preview-wizards-play-knicks-sunday-000000676.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1664,44 +1685,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "815d3f9738517029d4d0",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:w4rbb3ujmqyqpowtyl7d7zii/app.bsky.feed.post/3n3woyaikic2s",
-      "author": "Knicks Numbers",
-      "handle": "knicksnumbers.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:w4rbb3ujmqyqpowtyl7d7zii/bafkreidkdfztt6s4fyhts6vzrp3oh2u726m2m7hfnihqp6aqs7n7hlhwtu",
-      "text": "Knicks Trivia for Dec 5! In New York's 148-117 blowout over Baltimore in 1967, which Knick led the team with 28 points? \n\nA) Walt Bellamy\nB) Phil Jackson\nC) Cazzie Russell\nD) Willis Reed\n\nVote below, Knicks Nerds! #Knicks #NBATwitter",
-      "published_at": "2026-12-05T16:10:49.070Z",
-      "url": "https://bsky.app/profile/did:plc:w4rbb3ujmqyqpowtyl7d7zii/post/3n3woyaikic2s",
-      "image_url": "https://video.bsky.app/watch/did%3Aplc%3Aw4rbb3ujmqyqpowtyl7d7zii/bafkreihy3yxfz7ana6j4jqamo2xangakyr5ahn4eewr4bdphqcju5owd4q/thumbnail.jpg",
-      "video_url": "https://video.bsky.app/watch/did%3Aplc%3Aw4rbb3ujmqyqpowtyl7d7zii/bafkreihy3yxfz7ana6j4jqamo2xangakyr5ahn4eewr4bdphqcju5owd4q/playlist.m3u8",
-      "video_type": "application/vnd.apple.mpegurl",
-      "video_poster_url": "https://video.bsky.app/watch/did%3Aplc%3Aw4rbb3ujmqyqpowtyl7d7zii/bafkreihy3yxfz7ana6j4jqamo2xangakyr5ahn4eewr4bdphqcju5owd4q/thumbnail.jpg",
-      "video_alt": null,
-      "video_aspect_ratio": {
-        "height": 1350,
-        "width": 1080
-      },
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:w4rbb3ujmqyqpowtyl7d7zii/post/3n3woyaikic2s",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "8164c21b11c920a1303b",
       "type": "social",
       "source": "Bluesky",
@@ -2102,9 +2085,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-4-biggest-needs-even-clearer-after-rough-december-start-01m90xvn7wxy",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-06T21:30:20.790Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-05T21:15:41.083Z"
+      "image_status": "available"
     },
     {
       "id": "698c2b966c2636530ec8",
@@ -2382,27 +2365,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-06T12:30:45.276Z"
-    },
-    {
-      "id": "56e76c33630aeef3be79",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Friday Subscriber Chat",
-      "summary": "Plus five stats that I don’t like.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-04T10:02:04.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-dad",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-dad"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "252d99698a8051bfde2e",
@@ -2712,9 +2674,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-kat-contract-situation-just-got-1st-positive-update-weeks-01m8ye6tjbb4",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-06T21:30:20.915Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-05T21:15:41.084Z"
+      "image_status": "available"
     },
     {
       "id": "f5967329cc666ecd566e",
@@ -2894,27 +2856,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-06T15:45:17.789Z"
-    },
-    {
-      "id": "164b4b5c138f8df45612",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Rock Bottom?",
-      "summary": "The most frightening part of last night isn’t that it happened. It’s that there might not be an immediate fix in sight.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-03T10:01:10.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/rock-bottom-613",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!eJJG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa4edf5d4-015d-4461-971b-1fe65bdd22a8_2018x1294.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/rock-bottom-613"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "971da419486b0a58789e",
@@ -3158,27 +3099,6 @@
       "image_checked_at": "2026-12-06T15:45:17.789Z"
     },
     {
-      "id": "418f1c1b1185dd5ba74e",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "On A Trifle",
-      "summary": "We’re not having fun anymore.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-02T10:01:53.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/on-a-trifle",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!xXiX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHYgn-VdWcAAAhMD.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/on-a-trifle"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "793d3ad9c3a3d1ce07d1",
       "type": "article",
       "source": "ESPN",
@@ -3308,27 +3228,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "18bcc657da85cbc1b323",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "The Impossible Transformation of Jordan Clarkson",
-      "summary": "Tom Piccolo dives deep into the unlikeliest late-career transformation in NBA history.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-01T10:00:36.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/the-impossible-transformation-of",
-      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/0bb0eda2-78af-4a1a-8166-28316312ddc9_1236x934.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/the-impossible-transformation-of"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "0370376fb44f5ce7ef28",
       "type": "article",
       "source": "ESPN",
@@ -3345,27 +3244,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.espn.com/nba/story/_/id/50646922/defending-champ-knicks-visit-white-house-sources-say"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "51d59bc440d9ed4f3875",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Live Knicks Talk with Jonathan Macri & Henry Abott of True Hoop!",
-      "summary": "A recording from Jonathan Macri's live video",
-      "author": "Jonathan Macri",
-      "published_at": "2026-11-30T17:49:24.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/live-knicks-talk-with-jonathan-macri",
-      "image_url": "https://substack-video.s3.amazonaws.com/video_upload/post/227215511/4daac759-a7c3-4cd6-b0d2-0d04e0eac27e/transcoded-1796060611.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/live-knicks-talk-with-jonathan-macri"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -3391,27 +3269,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-06T18:00:27.171Z"
-    },
-    {
-      "id": "b8d67b58edad9a827ce3",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Payback",
-      "summary": "One good ass-kicking deserves another.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-11-30T10:02:44.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/payback",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!Ll7d!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2127235210945167360.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/payback"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "f35aa4a70245bae6453c",
