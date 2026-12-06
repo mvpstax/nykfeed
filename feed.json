@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-06T00:45:44.225Z",
+  "generated_at": "2026-12-06T01:00:24.999Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,14 +17,14 @@
     ]
   },
   "meta": {
-    "item_count": 108,
+    "item_count": 110,
     "game_count": 0,
-    "refresh_duration_ms": 9210,
+    "refresh_duration_ms": 4450,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
         "ok": true,
-        "items": 16
+        "items": 17
       },
       {
         "source_key": "knicks_film_school",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 3
+        "items": 4
       },
       {
         "source_key": "cbs_sports_nba",
@@ -92,30 +92,93 @@
       }
     ],
     "images": {
-      "available": 95,
-      "missing": 13,
-      "article_pages_checked": 0
+      "available": 98,
+      "missing": 12,
+      "article_pages_checked": 2
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-06T00:45:44.225Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "0ce8f438ca76a5bb91e1",
+      "type": "article",
+      "source": "Sports Illustrated",
+      "source_key": "sports_illustrated_knicks",
+      "title": "Knicks Are Watching Kel'El Ware Trade Dream Fall Apart in Realtime",
+      "summary": "The Knicks got a first-hand look at why Kel'el Ware would be such a good fit for them--and why that's now unlikely to happen",
+      "author": "Matthew Miranda",
+      "published_at": "2026-12-06T01:00:00.000Z",
+      "url": "https://www.si.com/nba/knicks/onsi/knicks-watching-kel-el-ware-trade-dream-fall-apart-realtime-01m93dhksnf3",
+      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_5199,h_2924/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m93dn4ak8c4nrhz81m.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://www.si.com/nba/knicks/onsi/knicks-watching-kel-el-ware-trade-dream-fall-apart-realtime-01m93dhksnf3",
+        "render_mode": "article_preview"
+      },
+      "image_checked_at": "2026-12-06T01:00:24.735Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
+      "id": "2f1e3e91cfa7e801a81c",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:ck7aajho5ziqo6lrs64rm4oc/app.bsky.feed.post/3n3xlu7kugt2s",
+      "author": "New York Post ",
+      "handle": "nypost.com",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreidiskj7ofw6y7wdvzqtkt4woyd35sgapyfxkl53nmd7okjbsfcdpm",
+      "text": "These Knicks have been here before - and they know how to get out of the storm",
+      "published_at": "2026-12-06T00:47:32.337Z",
+      "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n3xlu7kugt2s",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreicsrv5zd64djz2yxyeqpgzylbtcxaaeaydq2lncsqfx7w3mpxncaq",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n3xlu7kugt2s",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "63e5b03bb27f0c753b8d",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "These Knicks have been here before — and they know how to get out of the storm",
+      "summary": "It’s a matter of when, not if.",
+      "author": null,
+      "published_at": "2026-12-06T00:45:54.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-know-storm-004554393.html",
+      "image_url": "https://media.zenfs.com/en/ny_post_sports_articles_389/950c3de25c6ba1649fc8824b28b07b6b.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/knicks-know-storm-004554393.html"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "f7bfcabdbc5d9390ccc8",
       "type": "social",
@@ -490,8 +553,8 @@
       },
       "engagement": {
         "replies": 0,
-        "reposts": 1,
-        "likes": 2
+        "reposts": 2,
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -1190,9 +1253,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-andre-drummond-return-tease-carries-new-weight-to-it-01m91cag4kr2",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-06T01:00:24.736Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-05T01:00:24.395Z"
+      "image_status": "available"
     },
     {
       "id": "ccee1864ecbe1ff600db",
@@ -2041,40 +2104,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "cd416239da0e7307fc58",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:f45rlfi5dyrxtm5gvtysyhvu/app.bsky.feed.post/3n3u4xykbds2x",
-      "author": "Tony",
-      "handle": "tonyny.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:f45rlfi5dyrxtm5gvtysyhvu/bafkreifgvkyviyfcaktagyqn5zx4pebtogi3di7qacpsp6pl25qcyftdsq",
-      "text": "Josh Hart is one of those guys who, when you go from like 0% to 50% learning about his personality he gets more likable, then when you go from 50% to 100% he gets rapidly less likable.",
-      "published_at": "2026-12-04T15:43:13.903Z",
-      "url": "https://bsky.app/profile/did:plc:f45rlfi5dyrxtm5gvtysyhvu/post/3n3u4xykbds2x",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 3,
-        "likes": 14
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:f45rlfi5dyrxtm5gvtysyhvu/post/3n3u4xykbds2x",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
     },
     {
       "id": "9adffa59f6a5e2328aab",
