@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-07T00:30:50.211Z",
+  "generated_at": "2026-12-07T00:45:18.565Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 106,
+    "item_count": 103,
     "game_count": 0,
-    "refresh_duration_ms": 5262,
+    "refresh_duration_ms": 5160,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 6
+        "items": 7
       },
       {
         "source_key": "cbs_sports_nba",
@@ -71,7 +71,7 @@
       {
         "source_key": "bluesky_knicks_feed",
         "ok": true,
-        "items": 25
+        "items": 21
       },
       {
         "source_key": "bluesky_courtside_knicks",
@@ -92,27 +92,11 @@
       }
     ],
     "images": {
-      "available": 85,
+      "available": 82,
       "missing": 21,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-07T00:30:50.211Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -821,6 +805,27 @@
       "image_status": "not_provided"
     },
     {
+      "id": "857f391684498968548f",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Game Discussion Thread: Knicks vs. Wizards, December 6, 2026",
+      "summary": "Some reinforcements arrive as the Knicks try to snap their skid.",
+      "author": null,
+      "published_at": "2026-12-06T22:30:00.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/game-discussion-thread-knicks-vs-223000474.html",
+      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/90d98d09136c98f1623c830442dca8fb.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/game-discussion-thread-knicks-vs-223000474.html"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "ee6906249bd60b412a6a",
       "type": "social",
       "source": "Bluesky",
@@ -908,149 +913,6 @@
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
-    },
-    {
-      "id": "88f65b39117f18452cc9",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:wcthfe6ptjk4im6m6k7ouh4k/app.bsky.feed.post/3n3zpmlzta72e",
-      "author": "Knicks Film School",
-      "handle": "knickfilmskool.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:wcthfe6ptjk4im6m6k7ouh4k/bafkreiaua7de7rkwqcwzge56kmoxfdzuu47lfisptlzntxq3td4u4ek4ki",
-      "text": "TONIGHT...\n\nKnicks v. Wizards | 6pm ET | Madison Square Garden\n\nJoin @JCMacriNBA LIVE after the game for a full recap & reaction on the KFS Postgame Show - presented by @FanaticsSports!",
-      "published_at": "2026-12-06T21:00:11.453Z",
-      "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n3zpmlzta72e",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wcthfe6ptjk4im6m6k7ouh4k/bafkreihevqfs72e7uhecrmvl4kinzuu5uskcakm7bs7giwu6v3yle7k5wu",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n3zpmlzta72e",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "55fb8f5cb7a3d8120b1d",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:w4rbb3ujmqyqpowtyl7d7zii/app.bsky.feed.post/3n3zpd4n2i22n",
-      "author": "Knicks Numbers",
-      "handle": "knicksnumbers.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:w4rbb3ujmqyqpowtyl7d7zii/bafkreidkdfztt6s4fyhts6vzrp3oh2u726m2m7hfnihqp6aqs7n7hlhwtu",
-      "text": "Knicks Nerds, trivia time for December 6! In New York's 124-123 thriller over Denver in 1988, who led the Knicks in scoring with 25 points? \n\nA) Mark Jackson\nB) Gerald Wilkins\nC) Patrick Ewing\nD) Charles Oakley",
-      "published_at": "2026-12-06T20:54:53.336Z",
-      "url": "https://bsky.app/profile/did:plc:w4rbb3ujmqyqpowtyl7d7zii/post/3n3zpd4n2i22n",
-      "image_url": "https://video.bsky.app/watch/did%3Aplc%3Aw4rbb3ujmqyqpowtyl7d7zii/bafkreiezudegezwj3ydcq6rkyzox2mv2wgqcqorpafj5lckpemcx3iw3lq/thumbnail.jpg",
-      "video_url": "https://video.bsky.app/watch/did%3Aplc%3Aw4rbb3ujmqyqpowtyl7d7zii/bafkreiezudegezwj3ydcq6rkyzox2mv2wgqcqorpafj5lckpemcx3iw3lq/playlist.m3u8",
-      "video_type": "application/vnd.apple.mpegurl",
-      "video_poster_url": "https://video.bsky.app/watch/did%3Aplc%3Aw4rbb3ujmqyqpowtyl7d7zii/bafkreiezudegezwj3ydcq6rkyzox2mv2wgqcqorpafj5lckpemcx3iw3lq/thumbnail.jpg",
-      "video_alt": null,
-      "video_aspect_ratio": {
-        "height": 1350,
-        "width": 1080
-      },
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:w4rbb3ujmqyqpowtyl7d7zii/post/3n3zpd4n2i22n",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "c44a696a52888d53ad9e",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:pgrqrtjyigyi3h4ygzkhxwkj/app.bsky.feed.post/3n3zlscsojc25",
-      "author": "Mike Vorkunov",
-      "handle": "mikevorkunov.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:pgrqrtjyigyi3h4ygzkhxwkj/bafkreicdumllig6oujl6ukh77j4ssr2utyqudic6qzbhy3mxelwyn4pkcq",
-      "text": "When Chuck Schumer was first elected to the US Senate in 1998, he said his favorite team was the New York Knicks and his favorite song was \"Closing Time\" by Semisonic.",
-      "published_at": "2026-12-06T19:51:48.159Z",
-      "url": "https://bsky.app/profile/did:plc:pgrqrtjyigyi3h4ygzkhxwkj/post/3n3zlscsojc25",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:pgrqrtjyigyi3h4ygzkhxwkj/bafkreigyigfcqdjge4vyalto263jss4nzjtywwmyeqlr6xc5rcptb37pmu",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 1,
-        "reposts": 1,
-        "likes": 8
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:pgrqrtjyigyi3h4ygzkhxwkj/post/3n3zlscsojc25",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "f8472dfaa1afb1b2cd30",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:wcthfe6ptjk4im6m6k7ouh4k/app.bsky.feed.post/3n3ziwo2puh27",
-      "author": "Knicks Film School",
-      "handle": "knickfilmskool.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:wcthfe6ptjk4im6m6k7ouh4k/bafkreiaua7de7rkwqcwzge56kmoxfdzuu47lfisptlzntxq3td4u4ek4ki",
-      "text": "KFS BEST BETS | WIZARDS at KNICKS, 12/6\n\nPresented by @FanaticsSports\n\n@JCMacriNBA: Hart OVER 13.5 R+A \n@AndrewJClaudio_: Hart OVER 13.5 R+A \n@MoreLikeMensa: Young DOUBLE-DOUBLE    \n\nParlay: +810",
-      "published_at": "2026-12-06T19:00:32.935Z",
-      "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n3ziwo2puh27",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wcthfe6ptjk4im6m6k7ouh4k/bafkreibajboffkvabjwjufhczawcqe3y5ssvzch4b465hnizgauaruvlkm",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 1,
-        "likes": 2
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n3ziwo2puh27",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "63a3b5f017346bb0ea61",
