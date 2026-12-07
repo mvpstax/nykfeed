@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-07T16:16:10.710Z",
+  "generated_at": "2026-12-07T16:30:26.704Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,19 +17,20 @@
     ]
   },
   "meta": {
-    "item_count": 113,
+    "item_count": 109,
     "game_count": 0,
-    "refresh_duration_ms": 20478,
+    "refresh_duration_ms": 6500,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
         "ok": true,
-        "items": 17
+        "items": 18
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -91,30 +92,72 @@
       }
     ],
     "images": {
-      "available": 100,
-      "missing": 13,
-      "article_pages_checked": 0
+      "available": 97,
+      "missing": 12,
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-07T16:16:10.710Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "891fd0aa0cf8ec542b78",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:vcumvue2gcsxexermtdg6cr7/app.bsky.feed.post/3n43qrxahy22j",
+      "author": "Tommy Beer",
+      "handle": "tommybeernba.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:vcumvue2gcsxexermtdg6cr7/bafkreifi5xitqwmihnc6t7jaskafbqemysh5klbfju44ks527gz43xw6pe",
+      "text": "🚨 New Words 🚨\n\nIt's Getting Late Early\n\nThe Knicks drop their fifth straight game, and the defending champs are learning some hard lessons about life on the other side of a championship.\n\n📬 Freshly Delivered to Inboxes 📬\n\ntommybeer.substack.com/p/its-gettin...",
+      "published_at": "2026-12-07T16:26:24.216Z",
+      "url": "https://bsky.app/profile/did:plc:vcumvue2gcsxexermtdg6cr7/post/3n43qrxahy22j",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcumvue2gcsxexermtdg6cr7/bafkreienzsbvpujmuet7fz2hpzqsegz5gz7qrudpr65bqovmi5zlkvzqda",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:vcumvue2gcsxexermtdg6cr7/post/3n43qrxahy22j",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "878dd2302760b71a87a9",
+      "type": "article",
+      "source": "Sports Illustrated",
+      "source_key": "sports_illustrated_knicks",
+      "title": "3 Winners & 3 Losers From Knicks’ Loss vs. Wizards",
+      "summary": "In a disappointing defeat to the Wizards, the Knicks saw signs of growth from some players but not enough from others.",
+      "author": "Matthew Miranda",
+      "published_at": "2026-12-07T16:21:38.000Z",
+      "url": "https://www.si.com/nba/knicks/onsi/3-winners-3-losers-knicks-loss-wizards-01m98hj4pn2k",
+      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_16,w_3656,h_2056/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m98hmakadg9bq2eg05.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://www.si.com/nba/knicks/onsi/3-winners-3-losers-knicks-loss-wizards-01m98hj4pn2k",
+        "render_mode": "article_preview"
+      },
+      "image_checked_at": "2026-12-07T16:30:26.297Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
     {
       "id": "721bb2608037992d148d",
       "type": "social",
@@ -437,30 +480,6 @@
         "url": "https://bsky.app/profile/did:plc:b2kutgxqlltwc6lhs724cfwr/post/3n43ba6tdem2d",
         "render_mode": "native_social_card"
       },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "7144edb4ac1c3e23fb44",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Rock Bottom?*",
-      "summary": "No, but for real this time. Like, really for real.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-07T10:02:34.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!7vFp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHY59cZXWoAA3pOb.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678"
-      },
-      "also_reported_by": [
-        "Knicks Film School"
-      ],
       "image_status": "available",
       "image_source": "source_feed"
     },
@@ -1187,40 +1206,6 @@
         "embed_attempt": false,
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:xwa273u2xtoaab4lm5ybj2uy/post/3n427bvctm2ck",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
-      "id": "1ec648e6d3d07b06ab3e",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:6y3zulpfknfey5qemwhc4frl/app.bsky.feed.post/3n427ae2k7224",
-      "author": "James L. Edwards III",
-      "handle": "jledwardsiii.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:6y3zulpfknfey5qemwhc4frl/bafkreifhtnxhta5dy2tekna4lqrvlxjwyim4e2fvat5bxdfhr7o5qqjmze",
-      "text": "FINAL: Wizards 115, Knicks 112\n\nThe defending NBA champions fall to 12-11 and have lost five straight -- the last three to Chicago, Milwaukee and Washington.\n\nKnicks now go on the road for six straight. \n\nThere isn't a good basketball team in New York right now.",
-      "published_at": "2026-12-07T01:39:40.323Z",
-      "url": "https://bsky.app/profile/did:plc:6y3zulpfknfey5qemwhc4frl/post/3n427ae2k7224",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 9
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:6y3zulpfknfey5qemwhc4frl/post/3n427ae2k7224",
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
@@ -2418,27 +2403,6 @@
       "image_checked_at": "2026-12-07T12:30:46.221Z"
     },
     {
-      "id": "56e76c33630aeef3be79",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Friday Subscriber Chat",
-      "summary": "Plus five stats that I don’t like.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-04T10:02:04.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-dad",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-dad"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "252d99698a8051bfde2e",
       "type": "social",
       "source": "Bluesky",
@@ -3115,27 +3079,6 @@
       "image_checked_at": "2026-12-07T15:45:43.027Z"
     },
     {
-      "id": "418f1c1b1185dd5ba74e",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "On A Trifle",
-      "summary": "We’re not having fun anymore.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-02T10:01:53.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/on-a-trifle",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!xXiX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHYgn-VdWcAAAhMD.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/on-a-trifle"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "793d3ad9c3a3d1ce07d1",
       "type": "article",
       "source": "ESPN",
@@ -3265,27 +3208,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "18bcc657da85cbc1b323",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "The Impossible Transformation of Jordan Clarkson",
-      "summary": "Tom Piccolo dives deep into the unlikeliest late-career transformation in NBA history.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-01T10:00:36.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/the-impossible-transformation-of",
-      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/0bb0eda2-78af-4a1a-8166-28316312ddc9_1236x934.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/the-impossible-transformation-of"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "0370376fb44f5ce7ef28",
       "type": "article",
       "source": "ESPN",
@@ -3302,27 +3224,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.espn.com/nba/story/_/id/50646922/defending-champ-knicks-visit-white-house-sources-say"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "51d59bc440d9ed4f3875",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Live Knicks Talk with Jonathan Macri & Henry Abott of True Hoop!",
-      "summary": "A recording from Jonathan Macri's live video",
-      "author": "Jonathan Macri",
-      "published_at": "2026-11-30T17:49:24.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/live-knicks-talk-with-jonathan-macri",
-      "image_url": "https://substack-video.s3.amazonaws.com/video_upload/post/227215511/4daac759-a7c3-4cd6-b0d2-0d04e0eac27e/transcoded-1796060611.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/live-knicks-talk-with-jonathan-macri"
       },
       "image_status": "available",
       "image_source": "source_feed"
