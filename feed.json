@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-07T16:01:30.785Z",
+  "generated_at": "2026-12-07T16:15:45.302Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 114,
+    "item_count": 113,
     "game_count": 0,
-    "refresh_duration_ms": 28631,
+    "refresh_duration_ms": 20478,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -49,7 +49,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 8
+        "items": 7
       },
       {
         "source_key": "cbs_sports_nba",
@@ -58,9 +58,8 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": false,
-        "items": 0,
-        "error": "This operation was aborted"
+        "ok": true,
+        "items": 0
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,27 +91,11 @@
       }
     ],
     "images": {
-      "available": 101,
+      "available": 100,
       "missing": 13,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-07T16:01:30.785Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -304,6 +287,27 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.espn.com/nba/story/_/id/50710141/wiz-get-caporn-first-win-hand-knicks-5th-straight-loss"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "9a2a74b2fa636d2968a0",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Wizards 115, Knicks 112: “This team is too small”",
+      "summary": "Lowly Wizards hand Knicks their fifth straight loss after three days rest.",
+      "author": null,
+      "published_at": "2026-12-07T13:50:00.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/wizards-115-knicks-112-team-135000803.html",
+      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/9296d832972523369e786b628d307a95.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/wizards-115-knicks-112-team-135000803.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1261,48 +1265,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-06T23:15:18.789Z"
-    },
-    {
-      "id": "857f391684498968548f",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Game Discussion Thread: Knicks vs. Wizards, December 6, 2026",
-      "summary": "Some reinforcements arrive as the Knicks try to snap their skid.",
-      "author": null,
-      "published_at": "2026-12-06T22:30:00.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/game-discussion-thread-knicks-vs-223000474.html",
-      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/90d98d09136c98f1623c830442dca8fb.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/game-discussion-thread-knicks-vs-223000474.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "7e20f78061acf8d8b50d",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Wizards at Knicks Gamethread",
-      "summary": "The Washington Wizards (7-15) need a win to snap a four-game losing streak when they face the New York Knicks at Madison Square Garden on Sunday. Washington is down three big men. Deandre Ayton (Illness) was downgraded to out, joining Tristan Vukcevic (hip) and Felix Okpara (G League). Anthony Davis and Alex Sarr, who will […]",
-      "author": null,
-      "published_at": "2026-12-06T21:30:00.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/wizards-knicks-gamethread-213000535.html",
-      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/b9b603dca006b0df30d4af609a34badb.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/wizards-knicks-gamethread-213000535.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "4d3cd4c4031d9ad1ae41",
