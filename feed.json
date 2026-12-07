@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-07T02:51:08.163Z",
+  "generated_at": "2026-12-07T03:00:50.404Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,14 +17,14 @@
     ]
   },
   "meta": {
-    "item_count": 108,
+    "item_count": 109,
     "game_count": 0,
-    "refresh_duration_ms": 5723,
+    "refresh_duration_ms": 28789,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
         "ok": true,
-        "items": 16
+        "items": 17
       },
       {
         "source_key": "knicks_film_school",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 0
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,30 +93,75 @@
       }
     ],
     "images": {
-      "available": 90,
-      "missing": 18,
-      "article_pages_checked": 0
+      "available": 92,
+      "missing": 17,
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-07T02:51:08.163Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "38692f26703b6d9a0bd1",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:wcthfe6ptjk4im6m6k7ouh4k/app.bsky.feed.post/3n42ddnpldq2o",
+      "author": "Knicks Film School",
+      "handle": "knickfilmskool.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:wcthfe6ptjk4im6m6k7ouh4k/bafkreiaua7de7rkwqcwzge56kmoxfdzuu47lfisptlzntxq3td4u4ek4ki",
+      "text": "Knicks give up 54 points in the paint, made key mistakes and shot like ass as they lose their 5th straight and 3rd in a row against sub .500 teams. The backup center issues are officially at critical condition. It feels like post NBA Cup swoon part 2.\n\nBOCKER BREAKDOWN 🗣️ @jeffjsays.bsky.social",
+      "published_at": "2026-12-07T02:53:06.062Z",
+      "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n42ddnpldq2o",
+      "image_url": "https://video.bsky.app/watch/did%3Aplc%3Awcthfe6ptjk4im6m6k7ouh4k/bafkreifzq7yneyz7qbufgn6iw3eu766qxub5gfnen57kviqzboju2s5qam/thumbnail.jpg",
+      "video_url": "https://video.bsky.app/watch/did%3Aplc%3Awcthfe6ptjk4im6m6k7ouh4k/bafkreifzq7yneyz7qbufgn6iw3eu766qxub5gfnen57kviqzboju2s5qam/playlist.m3u8",
+      "video_type": "application/vnd.apple.mpegurl",
+      "video_poster_url": "https://video.bsky.app/watch/did%3Aplc%3Awcthfe6ptjk4im6m6k7ouh4k/bafkreifzq7yneyz7qbufgn6iw3eu766qxub5gfnen57kviqzboju2s5qam/thumbnail.jpg",
+      "video_alt": null,
+      "video_aspect_ratio": {
+        "height": 1920,
+        "width": 1080
+      },
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 3
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n42ddnpldq2o",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "4c947f47a0039ca10dca",
+      "type": "article",
+      "source": "Sports Illustrated",
+      "source_key": "sports_illustrated_knicks",
+      "title": "3 Things Knicks’ Box Score vs. Wizards Won’t Tell You",
+      "summary": "The Knicks fell to the Wizards for their fourth straight loss, a game that raised concerns beyond anything the numbers said",
+      "author": "Matthew Miranda",
+      "published_at": "2026-12-07T02:52:03.000Z",
+      "url": "https://www.si.com/nba/knicks/onsi/3-things-knicks-box-score-vs-wizards-won-t-tell-you-01m975r7k6vc",
+      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_3418,h_1922/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m975v4a6z51basaw6q.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://www.si.com/nba/knicks/onsi/3-things-knicks-box-score-vs-wizards-won-t-tell-you-01m975r7k6vc",
+        "render_mode": "article_preview"
+      },
+      "image_checked_at": "2026-12-07T03:00:50.129Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
     {
       "id": "9283bcb1ce74eb697593",
       "type": "article",
@@ -348,7 +394,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 1,
-        "likes": 9
+        "likes": 12
       },
       "team": "NYK",
       "presentation": {
@@ -622,7 +668,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 1,
-        "likes": 2
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -728,7 +774,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 1,
-        "likes": 6
+        "likes": 7
       },
       "team": "NYK",
       "presentation": {
@@ -796,7 +842,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 1,
-        "likes": 11
+        "likes": 13
       },
       "team": "NYK",
       "presentation": {
@@ -967,7 +1013,7 @@
       "engagement": {
         "replies": 2,
         "reposts": 4,
-        "likes": 53
+        "likes": 55
       },
       "team": "NYK",
       "presentation": {
@@ -1013,40 +1059,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "7ef5cedd83388f98ef26",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:7ghp4b6ofehk4xbkuc2zlbv3/app.bsky.feed.post/3n426c2z4gs2a",
-      "author": "Seshu",
-      "handle": "sbomms.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:7ghp4b6ofehk4xbkuc2zlbv3/bafkreicv6wgwqslju4ed7koht7bzgb56mrrulujigve52shaog4m2xwhzy",
-      "text": "Why exactly is Deuce in the game now? He can't shoot and not doing that good defensively..smh! #Knicks #KnicksSky",
-      "published_at": "2026-12-07T01:22:44.207Z",
-      "url": "https://bsky.app/profile/did:plc:7ghp4b6ofehk4xbkuc2zlbv3/post/3n426c2z4gs2a",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 1,
-        "reposts": 1,
-        "likes": 1
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:7ghp4b6ofehk4xbkuc2zlbv3/post/3n426c2z4gs2a",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
     },
     {
       "id": "fd9cbd26266f38a4776e",
