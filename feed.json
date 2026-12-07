@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-07T20:45:48.985Z",
+  "generated_at": "2026-12-07T21:00:52.649Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 112,
+    "item_count": 113,
     "game_count": 0,
-    "refresh_duration_ms": 6290,
+    "refresh_duration_ms": 28703,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 0
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -71,7 +72,7 @@
       {
         "source_key": "bluesky_knicks_feed",
         "ok": true,
-        "items": 26
+        "items": 27
       },
       {
         "source_key": "bluesky_courtside_knicks",
@@ -92,30 +93,49 @@
       }
     ],
     "images": {
-      "available": 99,
+      "available": 100,
       "missing": 13,
-      "article_pages_checked": 2
+      "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-07T20:45:48.985Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "ea414347e34d0d443cf4",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:vrahtax2rt4snds5r4bk53d4/app.bsky.feed.post/3n447ntk5a22i",
+      "author": "🏆KonaBrunson🏆",
+      "handle": "konabrunson.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:vrahtax2rt4snds5r4bk53d4/bafkreifxmn34rxudffcgwa6nlbv5l6cgy3r32ld3olwyyto44msxcya2yy",
+      "text": "The fact that Dolan decided to present Trump with a Knicks championship ring and jersey is despicable. It just shows how small both those men are. \n\nBoth living off Daddy to this day. Duck Folan and Tuck Frump. 🧡💙\n\nThe Knicks is for the people not the person who just opens his wallet!! 😡😡",
+      "published_at": "2026-12-07T20:52:32.244Z",
+      "url": "https://bsky.app/profile/did:plc:vrahtax2rt4snds5r4bk53d4/post/3n447ntk5a22i",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vrahtax2rt4snds5r4bk53d4/bafkreibiibl7nj5jh7yvay454k7rvtv6dqt32vwailbbxe4kvqd7c33wgi",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 2
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:vrahtax2rt4snds5r4bk53d4/post/3n447ntk5a22i",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "8b1c2818fc1def1d929a",
       "type": "article",
@@ -156,9 +176,9 @@
         "fallback": "external_browser",
         "url": "https://sports.yahoo.com/nba/articles/knicks-owner-james-dolan-headed-202607045.html"
       },
-      "image_checked_at": "2026-12-07T20:45:24.788Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-07T20:45:24.788Z"
     },
     {
       "id": "e276be7b2801d30ec67e",
@@ -217,7 +237,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 1,
-        "likes": 14
+        "likes": 15
       },
       "team": "NYK",
       "presentation": {
@@ -315,9 +335,9 @@
         "fallback": "external_browser",
         "url": "https://sports.yahoo.com/nba/articles/knicks-owner-james-dolan-present-201859272.html"
       },
-      "image_checked_at": "2026-12-07T20:45:24.789Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-07T20:45:24.789Z"
     },
     {
       "id": "c2c5291a11c6ec77a021",
@@ -501,9 +521,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 1,
-        "reposts": 3,
-        "likes": 20
+        "replies": 2,
+        "reposts": 4,
+        "likes": 21
       },
       "team": "NYK",
       "presentation": {
