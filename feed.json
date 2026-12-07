@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-07T03:15:49.075Z",
+  "generated_at": "2026-12-07T03:30:48.067Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 109,
+    "item_count": 108,
     "game_count": 0,
-    "refresh_duration_ms": 10717,
+    "refresh_duration_ms": 28985,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 8
+        "items": 7
       },
       {
         "source_key": "cbs_sports_nba",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 0
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,27 +93,11 @@
       }
     ],
     "images": {
-      "available": 92,
+      "available": 91,
       "missing": 17,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-07T03:15:49.075Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -139,9 +124,9 @@
         "width": 1080
       },
       "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 6
+        "replies": 1,
+        "reposts": 1,
+        "likes": 10
       },
       "team": "NYK",
       "presentation": {
@@ -298,7 +283,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -409,7 +394,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 1,
-        "likes": 12
+        "likes": 14
       },
       "team": "NYK",
       "presentation": {
@@ -442,7 +427,7 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 0,
-        "reposts": 1,
+        "reposts": 2,
         "likes": 1
       },
       "team": "NYK",
@@ -614,7 +599,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 1,
-        "likes": 3
+        "likes": 4
       },
       "team": "NYK",
       "presentation": {
@@ -960,7 +945,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 2
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -1028,7 +1013,7 @@
       "engagement": {
         "replies": 2,
         "reposts": 4,
-        "likes": 56
+        "likes": 58
       },
       "team": "NYK",
       "presentation": {
@@ -1116,7 +1101,7 @@
       "source": "Hoops Rumors",
       "source_key": "hoops_rumors",
       "title": "Atlantic Notes: Pritchard, Robinson, Barrett, Anunoby",
-      "summary": "After a recent cold streak, the Celtics picked up a much-needed win against the injured Pistons on Saturday, thanks in part to a 23-point outing from reserve point guard Payton Pritchard. The former Sixth Man of the Year’s scoring is down this season, and he credited head coach Joe Mazzulla for helping him rediscover his […]",
+      "summary": "After a recent cold streak, the Celtics picked up a much-needed win against the injury-depleted Pistons on Saturday, thanks in part to a 23-point outing from reserve point guard Payton Pritchard. The former Sixth Man of the Year’s scoring is down this season, and he credited head coach Joe Mazzulla for helping him rediscover his […]",
       "author": "Eli Cohen",
       "published_at": "2026-12-06T23:00:47.000Z",
       "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-pritchard-robinson-barrett-anunoby.html",
@@ -1271,28 +1256,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "24cf18a103016704b416",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Draymond Green apologizes to Jalen Brunson's face for past Knicks remarks",
-      "summary": "Golden State Warriors forward Draymond Green apologizes to New York Knicks star Jalen Brunson's face for past remarks where he doubted the guard.",
-      "author": null,
-      "published_at": "2026-12-06T08:43:20.000Z",
-      "url": "https://sports.yahoo.com/articles/draymond-green-apologizes-jalen-brunsons-103456237.html",
-      "image_url": "https://s.yimg.com/lo/mysterio/api/98207d31efe3dc5872c9c31a7ac0321137ed8f8333eab895ad74396b2ced98bc/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcsnbayarea.com%2Ff230dd5957199dc80bde0160cf7083f7.jpg_up.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/articles/draymond-green-apologizes-jalen-brunsons-103456237.html"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-06T21:30:20.790Z"
     },
     {
       "id": "51a391bf85e95c624eb2",
