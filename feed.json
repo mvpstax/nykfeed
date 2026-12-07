@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-07T21:30:46.776Z",
+  "generated_at": "2026-12-07T21:45:46.229Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 113,
+    "item_count": 112,
     "game_count": 0,
-    "refresh_duration_ms": 6268,
+    "refresh_duration_ms": 29279,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 0
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -93,29 +94,72 @@
     ],
     "images": {
       "available": 99,
-      "missing": 14,
-      "article_pages_checked": 3
+      "missing": 13,
+      "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-07T21:30:46.776Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "44afd0efca6b17181fa5",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:xwa273u2xtoaab4lm5ybj2uy/app.bsky.feed.post/3n44c7xlt7c22",
+      "author": "Fred Katz",
+      "handle": "fredkatz.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:xwa273u2xtoaab4lm5ybj2uy/bafkreihuwqnzkph22wzebaorb37pevtt667oe3s3gflqfwvupljbq2ahzu",
+      "text": "NEWS: President Trump has gotten a Tier 1 Knicks championship ring before some Knicks staffers received theirs; assistant coaches are getting Tier 2 rings.\n\nStory: www.nytimes.com/athletic/784...",
+      "published_at": "2026-12-07T21:38:27.955Z",
+      "url": "https://bsky.app/profile/did:plc:xwa273u2xtoaab4lm5ybj2uy/post/3n44c7xlt7c22",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:xwa273u2xtoaab4lm5ybj2uy/bafkreid4yvovik5ax6ml5lmudj5iuh4si53lv7zuy2xp4pc62ph3cjzjba",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 4,
+        "reposts": 5,
+        "likes": 5
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:xwa273u2xtoaab4lm5ybj2uy/post/3n44c7xlt7c22",
+        "render_mode": "native_social_card"
+      },
+      "also_reported_by": [
+        "Bluesky"
+      ],
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "8b1c2818fc1def1d929a",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "Knicks owner Dolan visits Trump without team, gives him championship ring",
+      "summary": "Knicks owner James Dolan is presenting President Donald Trump with a championship ring and Finals jersey at the White House. Knicks players chose not to visit.",
+      "author": "Vincent Goodwill",
+      "published_at": "2026-12-07T21:26:11.000Z",
+      "url": "https://www.espn.com/nba/story/_/id/50716443/knicks-owner-james-dolan-visit-president-donald-trump",
+      "image_url": "https://a.espncdn.com/photo/2026/1207/r1756978_1111x625_16-9.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.espn.com/nba/story/_/id/50716443/knicks-owner-james-dolan-visit-president-donald-trump"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "4b5a595b00c88498af3b",
       "type": "social",
@@ -136,9 +180,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 0,
+        "replies": 1,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -172,7 +216,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -204,9 +248,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/3-ways-knicks-5-game-losing-streak-has-surprised-us-the-most-01m991az62cy",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-07T21:30:23.907Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-07T21:30:23.907Z"
     },
     {
       "id": "34f41b1355788ca39c9f",
@@ -265,7 +309,7 @@
       "engagement": {
         "replies": 2,
         "reposts": 1,
-        "likes": 4
+        "likes": 5
       },
       "team": "NYK",
       "presentation": {
@@ -277,28 +321,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "8b1c2818fc1def1d929a",
-      "type": "article",
-      "source": "ESPN",
-      "source_key": "espn",
-      "title": "Knicks owner James Dolan to visit President Donald Trump",
-      "summary": "Knicks owner James Dolan is presenting President Donald Trump with a championship ring and Finals jersey at the White House. Knicks players chose not to visit.",
-      "author": "Vincent Goodwill",
-      "published_at": "2026-12-07T20:35:51.000Z",
-      "url": "https://www.espn.com/nba/story/_/id/50716443/knicks-owner-james-dolan-visit-president-donald-trump",
-      "image_url": "https://a.espncdn.com/photo/2026/1207/r1756978_1111x625_16-9.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.espn.com/nba/story/_/id/50716443/knicks-owner-james-dolan-visit-president-donald-trump"
-      },
-      "image_status": "available",
-      "image_source": "source_feed",
-      "cluster_id": "cluster_cb466e8bb6d0"
     },
     {
       "id": "8e8facdbdef3664c37b7",
@@ -378,8 +400,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 0,
-        "reposts": 2,
-        "likes": 19
+        "reposts": 3,
+        "likes": 20
       },
       "team": "NYK",
       "presentation": {
@@ -447,7 +469,7 @@
       "engagement": {
         "replies": 4,
         "reposts": 2,
-        "likes": 21
+        "likes": 22
       },
       "team": "NYK",
       "presentation": {
@@ -572,7 +594,7 @@
       "engagement": {
         "replies": 6,
         "reposts": 0,
-        "likes": 1
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -640,8 +662,7 @@
       },
       "image_status": "available",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-07T20:15:19.850Z",
-      "cluster_id": "cluster_cb466e8bb6d0"
+      "image_checked_at": "2026-12-07T20:15:19.850Z"
     },
     {
       "id": "72c1cdfeab5f59816bdf",
@@ -663,9 +684,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 3,
+        "replies": 4,
         "reposts": 7,
-        "likes": 23
+        "likes": 24
       },
       "team": "NYK",
       "presentation": {
@@ -1102,7 +1123,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 2
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -1479,75 +1500,6 @@
         "embed_attempt": false,
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:gl7b4xy3wt2mq2gfsyzco3jn/post/3n42rs6jlik2k",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
-      "id": "d102d60fb536197cf85c",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:vq76kvbhxplwtmmbi5om6p3v/app.bsky.feed.post/3n42qwwkh422i",
-      "author": "Matt 🎙️🏀💙🧡",
-      "handle": "mattraytalk.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:vq76kvbhxplwtmmbi5om6p3v/bafkreifmzp37nn7mzdipc7c3aj2uqto7pzvgdqa4fpt47hzagx2rikdmom",
-      "text": "Me to the Knicks",
-      "published_at": "2026-12-07T06:56:31.529Z",
-      "url": "https://bsky.app/profile/did:plc:vq76kvbhxplwtmmbi5om6p3v/post/3n42qwwkh422i",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vq76kvbhxplwtmmbi5om6p3v/bafkreifvhx7vxiiluir4eieledfvcspvd3zrqbo6vh5ujxkdhio777ixti",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 3
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:vq76kvbhxplwtmmbi5om6p3v/post/3n42qwwkh422i",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "0ebf19bafa205d426ee2",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:vq76kvbhxplwtmmbi5om6p3v/app.bsky.feed.post/3n42qciqm3c2i",
-      "author": "Matt 🎙️🏀💙🧡",
-      "handle": "mattraytalk.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:vq76kvbhxplwtmmbi5om6p3v/bafkreifmzp37nn7mzdipc7c3aj2uqto7pzvgdqa4fpt47hzagx2rikdmom",
-      "text": "The Knicks are definitely missing a paint presence despite the best center in the league. They gotta figure it out.",
-      "published_at": "2026-12-07T06:45:05.962Z",
-      "url": "https://bsky.app/profile/did:plc:vq76kvbhxplwtmmbi5om6p3v/post/3n42qciqm3c2i",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 1,
-        "likes": 1
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:vq76kvbhxplwtmmbi5om6p3v/post/3n42qciqm3c2i",
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
@@ -2549,9 +2501,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-4-biggest-needs-even-clearer-after-rough-december-start-01m90xvn7wxy",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-07T21:30:23.908Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-07T21:30:23.908Z"
     },
     {
       "id": "698c2b966c2636530ec8",
@@ -2942,9 +2894,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-kat-contract-situation-just-got-1st-positive-update-weeks-01m8ye6tjbb4",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-07T21:30:23.908Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-07T21:30:23.908Z"
     },
     {
       "id": "1919220f4295ff83d0c3",
@@ -3383,19 +3335,5 @@
       "image_source": "source_feed"
     }
   ],
-  "clusters": [
-    {
-      "id": "cluster_cb466e8bb6d0",
-      "lead_item_id": "8b1c2818fc1def1d929a",
-      "item_ids": [
-        "8b1c2818fc1def1d929a",
-        "8724f089936c5d0d1aa0"
-      ],
-      "source_count": 2,
-      "updated_at": "2026-12-07T20:35:51.000Z",
-      "title": "Knicks owner James Dolan to visit President Donald Trump",
-      "event_type": "other",
-      "entities": []
-    }
-  ]
+  "clusters": []
 }
