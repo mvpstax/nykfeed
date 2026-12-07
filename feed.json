@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-07T18:31:20.612Z",
+  "generated_at": "2026-12-07T18:45:20.272Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 107,
     "game_count": 0,
-    "refresh_duration_ms": 29200,
+    "refresh_duration_ms": 5672,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -59,9 +59,8 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": false,
-        "items": 0,
-        "error": "This operation was aborted"
+        "ok": true,
+        "items": 0
       },
       {
         "source_key": "official_knicks_articles",
@@ -97,26 +96,66 @@
       "missing": 11,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-07T18:31:20.612Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "ec8b7a6c57079e793dd0",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:ck7aajho5ziqo6lrs64rm4oc/app.bsky.feed.post/3n43xvvk7332a",
+      "author": "New York Post ",
+      "handle": "nypost.com",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreidiskj7ofw6y7wdvzqtkt4woyd35sgapyfxkl53nmd7okjbsfcdpm",
+      "text": "Trump gifted Knicks jersey, NBA championship ring after players skip White House visit",
+      "published_at": "2026-12-07T18:33:52.550Z",
+      "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n43xvvk7332a",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreic6ffat6a5hiltfhnacxpov5u5phqvazbxvvqecwefhkqax4o5dr4",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n43xvvk7332a",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "4b18f295266585c0bc26",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Trump gifted Knicks jersey, NBA championship ring after players skip White House visit",
+      "summary": "Trump became the first sitting president to attend a Finals game when he and his entourage took in Game 3 between the Knicks and San Antonio Spurs at MSG this past June.",
+      "author": null,
+      "published_at": "2026-12-07T18:30:00.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/trump-gifted-knicks-jersey-nba-183000488.html",
+      "image_url": "https://media.zenfs.com/en/ny_post_sports_articles_389/b80f0e38189738da64aaf94fac83f856.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/trump-gifted-knicks-jersey-nba-183000488.html"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "687e6a7a43526f603d88",
       "type": "social",
@@ -996,28 +1035,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "1f3d6dd8d686bc88d704",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Wizards, Anthony Davis hand Knicks fifth straight loss with upset in Madison Square Garden",
-      "summary": "New York's latest stumble against a struggle team came despite 19 fourth-quarter points from Jalen Brunson.",
-      "author": "Kari Anderson",
-      "published_at": "2026-12-07T02:16:38.000Z",
-      "url": "https://sports.yahoo.com/nba/article/wizards-anthony-davis-hand-knicks-fifth-straight-loss-with-upset-in-madison-square-garden-021638845.html",
-      "image_url": "https://s.yimg.com/lo/mysterio/api/5aac0665bf9582e3cf44bbfff76b0d6f75e277efaeb8cefb82866bb88a315a6d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F4bc1c182-a167-4dbc-989e-aa73b454069d",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/article/wizards-anthony-davis-hand-knicks-fifth-straight-loss-with-upset-in-madison-square-garden-021638845.html"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-07T02:30:22.254Z"
-    },
-    {
       "id": "4dbd63897e43a89f213b",
       "type": "social",
       "source": "Bluesky",
@@ -1264,41 +1281,6 @@
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
-    },
-    {
-      "id": "fcce53af976894b49f8a",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:clxmwmbtstczv2oihd5hzsdz/app.bsky.feed.post/3n427ctbr5k2n",
-      "author": "knickerbacker.bsky.social",
-      "handle": "knickerbacker.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:clxmwmbtstczv2oihd5hzsdz/bafkreiasazolcf5qzcuxdcn7b4ztaudrojbihwg6kk6z2dindjlk6pl6ne",
-      "text": "My daughter confused by the Knicks inability to win and I’m like",
-      "published_at": "2026-12-07T01:41:03.398Z",
-      "url": "https://bsky.app/profile/did:plc:clxmwmbtstczv2oihd5hzsdz/post/3n427ctbr5k2n",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:clxmwmbtstczv2oihd5hzsdz/bafkreiflyo25sphwd66ti65jdadl6nocchaxhai44jxpvywv243gyrmgqq",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 1,
-        "likes": 12
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:clxmwmbtstczv2oihd5hzsdz/post/3n427ctbr5k2n",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "fd9cbd26266f38a4776e",
