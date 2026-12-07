@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-07T05:00:57.079Z",
+  "generated_at": "2026-12-07T05:15:21.495Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 109,
+    "item_count": 110,
     "game_count": 0,
-    "refresh_duration_ms": 6144,
+    "refresh_duration_ms": 6222,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 9
+        "items": 10
       },
       {
         "source_key": "cbs_sports_nba",
@@ -92,30 +92,49 @@
       }
     ],
     "images": {
-      "available": 95,
-      "missing": 14,
-      "article_pages_checked": 1
+      "available": 97,
+      "missing": 13,
+      "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-07T05:00:57.079Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "4894d7436cff984a14ec",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:ck7aajho5ziqo6lrs64rm4oc/app.bsky.feed.post/3n42l22qhjl2y",
+      "author": "New York Post ",
+      "handle": "nypost.com",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreidiskj7ofw6y7wdvzqtkt4woyd35sgapyfxkl53nmd7okjbsfcdpm",
+      "text": "Knicks know something must change with opponents circling dates: 'Everybody wants to kick your ass'",
+      "published_at": "2026-12-07T05:10:53.810Z",
+      "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n42l22qhjl2y",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreihv6njzixktvwpx2pucuycgjucwcqpc3qb67apawafbnoeftev7ii",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n42l22qhjl2y",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "59c12218fc7cd9a5f47c",
       "type": "social",
@@ -147,6 +166,27 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n42jvng3iq2y",
         "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "ca165a54def1af7a73e6",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Mohamed Diawara takes slight step backward after wait pays off in first Knicks start of season",
+      "summary": "Mohamed Diawara finally is getting the opportunity he spent the beginning of the season waiting for.",
+      "author": null,
+      "published_at": "2026-12-07T04:48:05.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/mohamed-diawara-takes-slight-step-044805591.html",
+      "image_url": "https://media.zenfs.com/en/ny_post_sports_articles_389/5e6bff44ee298cfb0e4416f71de0c84c.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/mohamed-diawara-takes-slight-step-044805591.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1050,40 +1090,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "fc5fd3c8aa8650a0045c",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:t3h33j5r7caebefbwpcz7s35/app.bsky.feed.post/3n426knsk3k2z",
-      "author": "Chiniqua",
-      "handle": "chiniqua.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:t3h33j5r7caebefbwpcz7s35/bafkreigfexdfi5qunq4vvewpg5q7ufwxv7k5qy5go7jpa57tqo656nhwby",
-      "text": "Legit Q are the Knicks ever going to win again?",
-      "published_at": "2026-12-07T01:27:32.351Z",
-      "url": "https://bsky.app/profile/did:plc:t3h33j5r7caebefbwpcz7s35/post/3n426knsk3k2z",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 1,
-        "reposts": 1,
-        "likes": 6
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:t3h33j5r7caebefbwpcz7s35/post/3n426knsk3k2z",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
     },
     {
       "id": "fd9cbd26266f38a4776e",
@@ -2878,9 +2884,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/4-most-eye-catching-knicks-box-score-numbers-from-loss-vs-bucks-01m8x20fgb79",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-07T05:00:29.566Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-07T05:00:29.566Z"
     },
     {
       "id": "1d68cc19fbbc0cfcd7ca",
