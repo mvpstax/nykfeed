@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-07T20:15:39.995Z",
+  "generated_at": "2026-12-07T20:30:47.938Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 108,
+    "item_count": 111,
     "game_count": 0,
-    "refresh_duration_ms": 5301,
+    "refresh_duration_ms": 29100,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -40,7 +40,7 @@
       {
         "source_key": "realgm",
         "ok": true,
-        "items": 1
+        "items": 3
       },
       {
         "source_key": "espn",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 0
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -71,7 +72,7 @@
       {
         "source_key": "bluesky_knicks_feed",
         "ok": true,
-        "items": 25
+        "items": 26
       },
       {
         "source_key": "bluesky_courtside_knicks",
@@ -93,29 +94,185 @@
     ],
     "images": {
       "available": 98,
-      "missing": 10,
-      "article_pages_checked": 1
+      "missing": 13,
+      "article_pages_checked": 2
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-07T20:15:39.995Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "e276be7b2801d30ec67e",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:j4spygbxn74y4dx2qejadwvk/app.bsky.feed.post/3n4465o7srk2r",
+      "author": "Adam Zagoria",
+      "handle": "adamzagoria.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:j4spygbxn74y4dx2qejadwvk/bafkreihphjbhoytwx4l4nqhz5xg32puaysk7grujsxk4ryscwxv3lqmqoq",
+      "text": "James Dolan ignores Knicks’ players with Trump honor\n\nwww.nj.com/knicks/2026/...",
+      "published_at": "2026-12-07T20:25:36.055Z",
+      "url": "https://bsky.app/profile/did:plc:j4spygbxn74y4dx2qejadwvk/post/3n4465o7srk2r",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:j4spygbxn74y4dx2qejadwvk/bafkreidb4mfrgzi44qgj75idecresjvm3x7a6436oeqx57wqxdepialtki",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 1,
+        "likes": 2
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:j4spygbxn74y4dx2qejadwvk/post/3n4465o7srk2r",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "b16a60cf2c134041411e",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:zgw663lwxmujmen5k4jmjair/app.bsky.feed.post/3n4464gpnnk2k",
+      "author": "dan favale",
+      "handle": "danfavale.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:zgw663lwxmujmen5k4jmjair/bafkreiheejgmzt4f5tjemx2yzsscee6a4giqqmnsv66puktug3b7hsipnm",
+      "text": "the extent to which james dolan actively hates knicks fans and the city of new York is generational",
+      "published_at": "2026-12-07T20:24:54.630Z",
+      "url": "https://bsky.app/profile/did:plc:zgw663lwxmujmen5k4jmjair/post/3n4464gpnnk2k",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 1,
+        "likes": 12
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:zgw663lwxmujmen5k4jmjair/post/3n4464gpnnk2k",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
+    {
+      "id": "331f5919156f5f3d2f87",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:lur5p3tfrlj42k2ph74voo34/app.bsky.feed.post/3n445t5wt7k2u",
+      "author": "Josh Kail",
+      "handle": "thatjoshkail.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:lur5p3tfrlj42k2ph74voo34/bafkreiekif5suc73ob7wrrkhtckxbi7x4p264vefrtyfacxjinx3itbcrq",
+      "text": "We really need another Sphere project to provide a distraction for Dolan away from the Knicks",
+      "published_at": "2026-12-07T20:19:43.434Z",
+      "url": "https://bsky.app/profile/did:plc:lur5p3tfrlj42k2ph74voo34/post/3n445t5wt7k2u",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:lur5p3tfrlj42k2ph74voo34/post/3n445t5wt7k2u",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
+    {
+      "id": "92d6d3b72f48acf68c35",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:dopbstmnsij5ipmn6sr3fd43/app.bsky.feed.post/3n445swihbs22",
+      "author": "Seth Rosenthal",
+      "handle": "sethrosenthal.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:dopbstmnsij5ipmn6sr3fd43/bafkreif2nalttdyf2va4pskcdsbq7rji2mggz44j5ccd4sfput37ivsj6q",
+      "text": "I am going to steal the Trump 45/47 Knicks championship jersey",
+      "published_at": "2026-12-07T20:19:35.627Z",
+      "url": "https://bsky.app/profile/did:plc:dopbstmnsij5ipmn6sr3fd43/post/3n445swihbs22",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 4,
+        "reposts": 2,
+        "likes": 17
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:dopbstmnsij5ipmn6sr3fd43/post/3n445swihbs22",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
+    {
+      "id": "c2c5291a11c6ec77a021",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:4kxaujevio7kizmcshgxvseq/app.bsky.feed.post/3n445mdgmac24",
+      "author": "KingFitch Channel 1🤴🏿🏀💙🗽🌁🇺🇸🦺",
+      "handle": "kingfitch1990.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:4kxaujevio7kizmcshgxvseq/bafkreif7v7xxd37oe7n64khb7gcmtwn2ftlbu2jqtbn6ilsd6enht4hism",
+      "text": "The Knicks are the first NBA team to gift Trump with a championship ring over his two presidential terms. Trump now has rings from all major North American sports leagues (NBA, NFL, MLB, NHL). Plus a \"45/47\" Finals jersey:\n\n- Shams Charania \n\nGross.... lmaooo",
+      "published_at": "2026-12-07T20:15:54.314Z",
+      "url": "https://bsky.app/profile/did:plc:4kxaujevio7kizmcshgxvseq/post/3n445mdgmac24",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:4kxaujevio7kizmcshgxvseq/bafkreie6f2lwrafczedgsfulcy3a6ux5k7eitncufvvrtqejmz4dlrblcy",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 1
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:4kxaujevio7kizmcshgxvseq/post/3n445mdgmac24",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "3c75445d68243a7ce9f7",
       "type": "social",
@@ -138,7 +295,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 0
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -170,7 +327,7 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 2,
+        "replies": 5,
         "reposts": 0,
         "likes": 1
       },
@@ -238,9 +395,9 @@
         "fallback": "external_browser",
         "url": "https://sports.yahoo.com/nba/breaking-news/article/knicks-owner-james-dolan-presenting-president-donald-trump-with-championship-ring-and-jersey-monday-200742595.html"
       },
-      "image_checked_at": "2026-12-07T20:15:19.850Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-07T20:15:19.850Z"
     },
     {
       "id": "72c1cdfeab5f59816bdf",
@@ -262,9 +419,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 8
+        "replies": 1,
+        "reposts": 3,
+        "likes": 18
       },
       "team": "NYK",
       "presentation": {
@@ -275,6 +432,27 @@
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
+    },
+    {
+      "id": "65c0f1ee0ab8545eba08",
+      "type": "article",
+      "source": "RealGM",
+      "source_key": "realgm",
+      "title": "NBA Net Rating (Week 7): Heat Continue Climb After Slow Start",
+      "summary": "The San Antonio Spurs continue to hold at No. 1 in Net Rating ahead of the Houston Rockets (9.6) and Minnesota Timberwolves Timberwolves (9.3). However, the Spurs dropped from 11.5 to 10.5 since Week 6. The Utah Jazz (+1.8, from -7.1 to -5.3) and L.A. Clippers (+1.2, from -6.9 to -5.7) saw positive movement toward the bottom, while the Portland Trail Blazers (7.1 to 5.5, -1.6), Knicks (4.7 to 3.1, -1.6) and Grizzlies (8.5 to 7.5, -1.0) joined the Spurs in having notable drops. The Knicks are currently on a five-game losing streak. NBA Net Rating (Week 7) 1. Spurs: 10.5 2. Rockets: 9.6 3. Timberwolves: 9.3 4. Celtics: 8.7 5. Grizzlies: 7.5 6. Lakers: 5.7 7. Trail Blazers: 5.5 8. Pistons: 5.1 9. Hawks: 3.3 10. Knicks: 3.1 11. Thunder: 1.7 12. 76ers: 1.7 13. Heat: 1.4 14. Raptors: 0.9 15. Nuggets: -0.4 16. Cavaliers: -0.7 17. Mavericks: -0.8 18. Warriors: -0.9 19. Magic: -1.5 20. Suns: -1.8 21. Pacers: -2.7 22. Jazz: -5.3 23. Bulls: -5.4 24. Clippers: -5.7 25. Wizards: -6.4 26. Pelicans: -6.5 27. Nets: -7.8 28. Hornets: -8.6 29. Bucks: -9.6 30. Kings: -13.2",
+      "author": null,
+      "published_at": "2026-12-07T19:44:20.000Z",
+      "url": "https://basketball.realgm.com/wiretap/288636/NBA-Net-Rating-Week-7-Heat-Continue-Climb-After-Slow-Start",
+      "image_url": "https://basketball.realgm.com/images/nba/4.2/wiretap/photos/2006/Antetokounmpo_Giannis_mia_261009.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://basketball.realgm.com/wiretap/288636/NBA-Net-Rating-Week-7-Heat-Continue-Climb-After-Slow-Start"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     },
     {
       "id": "1bf33724c7b3377e5b22",
@@ -307,6 +485,27 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:4kxaujevio7kizmcshgxvseq/post/3n443ru3fk22z",
         "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "daa0b9e6205046a482b3",
+      "type": "article",
+      "source": "RealGM",
+      "source_key": "realgm",
+      "title": "NBA PER (Week 7): Zion Williamson Jumps Up To No. 12, Wembanyama Remains Over 36.0",
+      "summary": "Victor Wembanyama (36.7) and Stephen Curry (33.3) continue hold the top two spots in Player Efficiency Rating after the seventh week of the season. Zion Williamson made the biggest PER jump from last week (+0.8, from 22.4 to 23.2), while Bam Adebayo (-0.7, from 21.8 to 21.1) and Karl-Anthony Towns (-0.5, from 24.4 to 23.9) posted dips. Donovan Clingan enters the top 20 at #20 (20.8), pushing out Ty Jerome (previously #18 at 21.4). NBA PER (Week 7) 1. Victor Wembanyama: 36.7 2. Stephen Curry: 33.3 3. Giannis Antetokounmpo: 29.2 4. Luka Doncic: 27.2 5. Alperen Sengun: 26.0 6. Shai Gilgeous-Alexander: 25.9 7. Nikola Jokic: 25.6 8. Anthony Davis: 25.1 9. Cooper Flagg: 24.3 10. Karl-Anthony Towns: 23.9 11. Scottie Barnes: 23.2 12. Zion Williamson: 23.2 13. Jamal Murray: 22.9 14. Deni Avdija: 22.3 15. Jayson Tatum: 21.6 16. Cade Cunningham: 21.6 17. Cam Spencer: 21.2 18. Bam Adebayo: 21.1 19. Donovan Mitchell: 20.9 20. Donovan Clingan: 20.8",
+      "author": null,
+      "published_at": "2026-12-07T19:35:04.000Z",
+      "url": "https://basketball.realgm.com/wiretap/288635/NBA-PER-Week-7-Zion-Williamson-Jumps-Up-To-No-12-Wembanyama-Remains-Over-360",
+      "image_url": "https://basketball.realgm.com/images/nba/4.2/wiretap/photos/2006/Williamson_Zion_nop_240325.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://basketball.realgm.com/wiretap/288635/NBA-PER-Week-7-Zion-Williamson-Jumps-Up-To-No-12-Wembanyama-Remains-Over-360"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1201,114 +1400,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "3b95a9a0a15089585343",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:2e2ccgbatxsuj6tojncotybe/app.bsky.feed.post/3n42hqf4ask2i",
-      "author": "KnicksVerse",
-      "handle": "knicksverse.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:2e2ccgbatxsuj6tojncotybe/bafkreifsfc5j4xlnpe2fyc5632qzqg5ntyp46iufdfxuzpllsgz5ppguvi",
-      "text": "🏀 NEW KNICKS VIDEO 🏀\n\nCan KNICKS Recover Needed HUNGER? | #Knicks vs Wizards Postgame Recap \n\nWATCH NOW!\nyoutu.be/TZcscpQY35s?...",
-      "published_at": "2026-12-07T04:11:48.234Z",
-      "url": "https://bsky.app/profile/did:plc:2e2ccgbatxsuj6tojncotybe/post/3n42hqf4ask2i",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:2e2ccgbatxsuj6tojncotybe/bafkreifm4cp232jbx554lqbhbfjsli4vrtwer2jnk34biglhsh3uqh2y6i",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:2e2ccgbatxsuj6tojncotybe/post/3n42hqf4ask2i",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "12ee5fcd381b61a623fc",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:4ffkssyk53eltidkfivpuzrz/app.bsky.feed.post/3n42hpi2yi22o",
-      "author": "Lori 💙🧡 Knicks in 5 🏆🗽",
-      "handle": "nylori.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:4ffkssyk53eltidkfivpuzrz/bafkreieqgnevjcblanoyjh6eu453aiz63eu7eyykni3yudebdpbdfxxt5a",
-      "text": "Watching the Knicks these last 5 games.\n\n#KnicksSky",
-      "published_at": "2026-12-07T04:11:17.784Z",
-      "url": "https://bsky.app/profile/did:plc:4ffkssyk53eltidkfivpuzrz/post/3n42hpi2yi22o",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:4ffkssyk53eltidkfivpuzrz/bafkreiacrpa3nqxobni6k2uq4awxpjbdtprqvb4t64dbnf5jm5wajnybdu",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 6
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:4ffkssyk53eltidkfivpuzrz/post/3n42hpi2yi22o",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "38692f26703b6d9a0bd1",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:wcthfe6ptjk4im6m6k7ouh4k/app.bsky.feed.post/3n42ddnpldq2o",
-      "author": "Knicks Film School",
-      "handle": "knickfilmskool.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:wcthfe6ptjk4im6m6k7ouh4k/bafkreiaua7de7rkwqcwzge56kmoxfdzuu47lfisptlzntxq3td4u4ek4ki",
-      "text": "Knicks give up 54 points in the paint, made key mistakes and shot like ass as they lose their 5th straight and 3rd in a row against sub .500 teams. The backup center issues are officially at critical condition. It feels like post NBA Cup swoon part 2.\n\nBOCKER BREAKDOWN 🗣️ @jeffjsays.bsky.social",
-      "published_at": "2026-12-07T02:53:06.062Z",
-      "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n42ddnpldq2o",
-      "image_url": "https://video.bsky.app/watch/did%3Aplc%3Awcthfe6ptjk4im6m6k7ouh4k/bafkreifzq7yneyz7qbufgn6iw3eu766qxub5gfnen57kviqzboju2s5qam/thumbnail.jpg",
-      "video_url": "https://video.bsky.app/watch/did%3Aplc%3Awcthfe6ptjk4im6m6k7ouh4k/bafkreifzq7yneyz7qbufgn6iw3eu766qxub5gfnen57kviqzboju2s5qam/playlist.m3u8",
-      "video_type": "application/vnd.apple.mpegurl",
-      "video_poster_url": "https://video.bsky.app/watch/did%3Aplc%3Awcthfe6ptjk4im6m6k7ouh4k/bafkreifzq7yneyz7qbufgn6iw3eu766qxub5gfnen57kviqzboju2s5qam/thumbnail.jpg",
-      "video_alt": null,
-      "video_aspect_ratio": {
-        "height": 1920,
-        "width": 1080
-      },
-      "engagement": {
-        "replies": 2,
-        "reposts": 2,
-        "likes": 15
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n42ddnpldq2o",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "4c947f47a0039ca10dca",
       "type": "article",
       "source": "Sports Illustrated",
@@ -1330,41 +1421,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-07T03:00:50.129Z"
-    },
-    {
-      "id": "4dbd63897e43a89f213b",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:ck7aajho5ziqo6lrs64rm4oc/app.bsky.feed.post/3n42alzxpx323",
-      "author": "New York Post ",
-      "handle": "nypost.com",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreidiskj7ofw6y7wdvzqtkt4woyd35sgapyfxkl53nmd7okjbsfcdpm",
-      "text": "Knicks' season finds new low as losing streak hits five with loss to Wizards",
-      "published_at": "2026-12-07T02:04:05.844Z",
-      "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n42alzxpx323",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreicqmbfruezy3ybf5whiq4bah2ebi645qv3dlatn53g2x3nxus7jly",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n42alzxpx323",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "01a3938aba05a903c0e5",
@@ -3009,9 +3065,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/mohamed-diawara-latest-showing-could-be-start-knicks-change-01m8sfpnvkh1",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-07T20:30:47.747Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-06T20:30:25.280Z"
+      "image_status": "available"
     },
     {
       "id": "2f3d55e91a58bac68f36",
@@ -3031,9 +3087,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/and-ones-coaches-of-the-month-hawks-blazers-euroleague-more.html"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-07T20:30:47.748Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-06T20:15:21.563Z"
+      "image_status": "available"
     },
     {
       "id": "8ce61863f2d9cb4ddd4f",
