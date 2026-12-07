@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-07T20:31:12.751Z",
+  "generated_at": "2026-12-07T20:45:24.982Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 111,
+    "item_count": 112,
     "game_count": 0,
-    "refresh_duration_ms": 29100,
+    "refresh_duration_ms": 6290,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 7
+        "items": 8
       },
       {
         "source_key": "cbs_sports_nba",
@@ -59,9 +59,8 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": false,
-        "items": 0,
-        "error": "This operation was aborted"
+        "ok": true,
+        "items": 0
       },
       {
         "source_key": "official_knicks_articles",
@@ -93,30 +92,58 @@
       }
     ],
     "images": {
-      "available": 98,
+      "available": 99,
       "missing": 13,
       "article_pages_checked": 2
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-07T20:31:12.751Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "8b1c2818fc1def1d929a",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "Knicks owner James Dolan to visit President Donald Trump",
+      "summary": "Knicks owner James Dolan is presenting President Donald Trump with a championship ring and Finals jersey at the White House. Knicks players chose not to visit.",
+      "author": "Vincent Goodwill",
+      "published_at": "2026-12-07T20:35:51.000Z",
+      "url": "https://www.espn.com/nba/story/_/id/50716443/knicks-owner-james-dolan-visit-president-donald-trump",
+      "image_url": "https://a.espncdn.com/photo/2026/1207/r1756978_1111x625_16-9.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.espn.com/nba/story/_/id/50716443/knicks-owner-james-dolan-visit-president-donald-trump"
+      },
+      "image_status": "available",
+      "image_source": "source_feed",
+      "cluster_id": "cluster_cb466e8bb6d0"
+    },
+    {
+      "id": "8e8facdbdef3664c37b7",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Knicks owner James Dolan headed to White House, will give President Trump championship ring, jersey",
+      "summary": "The Knicks players are not going to visit President Trump, but his friend James Dolan will make sure he doesn't feel left out.",
+      "author": null,
+      "published_at": "2026-12-07T20:26:07.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-owner-james-dolan-headed-202607045.html",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/901ae4ee5399cf7ad27dbcc06074ead321899319327f94ce13b58c0632937ead/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnbcsports.com%2Fb3a0f8b059baa54cfc3a604f05d183e1.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/knicks-owner-james-dolan-headed-202607045.html"
+      },
+      "image_checked_at": "2026-12-07T20:45:24.788Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
     {
       "id": "e276be7b2801d30ec67e",
       "type": "social",
@@ -137,9 +164,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 0,
+        "replies": 2,
         "reposts": 1,
-        "likes": 2
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -174,7 +201,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 1,
-        "likes": 12
+        "likes": 14
       },
       "team": "NYK",
       "presentation": {
@@ -242,7 +269,7 @@
       "engagement": {
         "replies": 4,
         "reposts": 2,
-        "likes": 17
+        "likes": 19
       },
       "team": "NYK",
       "presentation": {
@@ -253,6 +280,28 @@
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
+    },
+    {
+      "id": "912225a9f78050faf27b",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Knicks owner James Dolan to present championship ring to Donald Trump",
+      "summary": "New York Knicks owner James Dolan will present a 2026 NBA Finals championship ring and a jersey to President Donald Trump in the Oval Office.",
+      "author": null,
+      "published_at": "2026-12-07T20:18:59.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-owner-james-dolan-present-201859272.html",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/42e17e3823a80457cd903a55bc6484beeb442092aee3899f4f90a1a99e002592/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fcda8d5eb5e9b3cd2af2e9ad2e5c04435.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/knicks-owner-james-dolan-present-201859272.html"
+      },
+      "image_checked_at": "2026-12-07T20:45:24.789Z",
+      "image_source": "og:image",
+      "image_status": "available"
     },
     {
       "id": "c2c5291a11c6ec77a021",
@@ -343,7 +392,7 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 5,
+        "replies": 6,
         "reposts": 0,
         "likes": 1
       },
@@ -413,7 +462,8 @@
       },
       "image_status": "available",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-07T20:15:19.850Z"
+      "image_checked_at": "2026-12-07T20:15:19.850Z",
+      "cluster_id": "cluster_cb466e8bb6d0"
     },
     {
       "id": "72c1cdfeab5f59816bdf",
@@ -437,7 +487,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 3,
-        "likes": 18
+        "likes": 20
       },
       "team": "NYK",
       "presentation": {
@@ -1217,27 +1267,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:6y3zulpfknfey5qemwhc4frl/post/3n43fbfr5jc2j",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "a0232ece2158a935d14b",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "2026-27 NBA Power Rankings Week 8: Spurs remain on top, Miami climbs into top five",
-      "summary": "An NBA Cup win saw Atlanta climb, while the Knicks continue to slide.",
-      "author": null,
-      "published_at": "2026-12-07T12:47:00.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/2026-27-nba-power-rankings-124700181.html",
-      "image_url": "https://nbcsports.brightspotcdn.com/49/75/6d4c56694af1b97854007c0f4200/san-antonio-spurs-primary.svg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/2026-27-nba-power-rankings-124700181.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -3081,9 +3110,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/mohamed-diawara-latest-showing-could-be-start-knicks-change-01m8sfpnvkh1",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-07T20:30:47.747Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-07T20:30:47.747Z"
     },
     {
       "id": "2f3d55e91a58bac68f36",
@@ -3103,9 +3132,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/and-ones-coaches-of-the-month-hawks-blazers-euroleague-more.html"
       },
-      "image_checked_at": "2026-12-07T20:30:47.748Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-07T20:30:47.748Z"
     },
     {
       "id": "8ce61863f2d9cb4ddd4f",
@@ -3302,28 +3331,21 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "0370376fb44f5ce7ef28",
-      "type": "article",
-      "source": "ESPN",
-      "source_key": "espn",
-      "title": "Defending champ Knicks won't visit White House, sources say",
-      "summary": "The NBA champion Knicks do not plan to visit the White House, sources told ESPN, confirming a report by The Athletic.",
-      "author": "Vincent Goodwill",
-      "published_at": "2026-11-30T20:34:12.000Z",
-      "url": "https://www.espn.com/nba/story/_/id/50646922/defending-champ-knicks-visit-white-house-sources-say",
-      "image_url": "https://a.espncdn.com/photo/2026/0614/r1672791_1296x729_16-9.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.espn.com/nba/story/_/id/50646922/defending-champ-knicks-visit-white-house-sources-say"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     }
   ],
-  "clusters": []
+  "clusters": [
+    {
+      "id": "cluster_cb466e8bb6d0",
+      "lead_item_id": "8b1c2818fc1def1d929a",
+      "item_ids": [
+        "8b1c2818fc1def1d929a",
+        "8724f089936c5d0d1aa0"
+      ],
+      "source_count": 2,
+      "updated_at": "2026-12-07T20:35:51.000Z",
+      "title": "Knicks owner James Dolan to visit President Donald Trump",
+      "event_type": "other",
+      "entities": []
+    }
+  ]
 }
