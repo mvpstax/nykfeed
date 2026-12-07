@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-07T13:15:46.156Z",
+  "generated_at": "2026-12-07T13:30:48.956Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 109,
+    "item_count": 107,
     "game_count": 0,
-    "refresh_duration_ms": 4347,
+    "refresh_duration_ms": 29119,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -40,7 +40,7 @@
       {
         "source_key": "realgm",
         "ok": true,
-        "items": 2
+        "items": 1
       },
       {
         "source_key": "espn",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 0
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -71,7 +72,7 @@
       {
         "source_key": "bluesky_knicks_feed",
         "ok": true,
-        "items": 23
+        "items": 22
       },
       {
         "source_key": "bluesky_courtside_knicks",
@@ -92,27 +93,11 @@
       }
     ],
     "images": {
-      "available": 98,
+      "available": 96,
       "missing": 11,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-07T13:15:46.156Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -194,7 +179,7 @@
       "engagement": {
         "replies": 2,
         "reposts": 1,
-        "likes": 8
+        "likes": 9
       },
       "team": "NYK",
       "presentation": {
@@ -261,9 +246,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 0,
+        "replies": 1,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -1091,44 +1076,6 @@
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
-    },
-    {
-      "id": "4d0200cab5077a49b994",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:7okgq3dsknx6wmzaoltr3pe4/app.bsky.feed.post/3n426zr67vs2r",
-      "author": "theSoreWinner",
-      "handle": "thesorewinner.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:7okgq3dsknx6wmzaoltr3pe4/bafkreidqr5kdqmnadsowlczvlg5rlonhgajkui7tk27rt34ljefbele4p4",
-      "text": "it’s STILL…🤬🤣\n#KNICKS #KnicksBlueSkies #KnicksSky",
-      "published_at": "2026-12-07T01:35:59.194Z",
-      "url": "https://bsky.app/profile/did:plc:7okgq3dsknx6wmzaoltr3pe4/post/3n426zr67vs2r",
-      "image_url": "https://video.bsky.app/watch/did%3Aplc%3A7okgq3dsknx6wmzaoltr3pe4/bafkreia76negocmxb55atv3aygatx6slrqqijnlb36daq7mq2vqjxqc4iy/thumbnail.jpg",
-      "video_url": "https://video.bsky.app/watch/did%3Aplc%3A7okgq3dsknx6wmzaoltr3pe4/bafkreia76negocmxb55atv3aygatx6slrqqijnlb36daq7mq2vqjxqc4iy/playlist.m3u8",
-      "video_type": "application/vnd.apple.mpegurl",
-      "video_poster_url": "https://video.bsky.app/watch/did%3Aplc%3A7okgq3dsknx6wmzaoltr3pe4/bafkreia76negocmxb55atv3aygatx6slrqqijnlb36daq7mq2vqjxqc4iy/thumbnail.jpg",
-      "video_alt": null,
-      "video_aspect_ratio": {
-        "height": 1600,
-        "width": 1318
-      },
-      "engagement": {
-        "replies": 0,
-        "reposts": 1,
-        "likes": 6
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:7okgq3dsknx6wmzaoltr3pe4/post/3n426zr67vs2r",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "fd9cbd26266f38a4776e",
@@ -2358,27 +2305,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n3u2u6lh2a2z",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "dcf80bd110eb922b9b94",
-      "type": "article",
-      "source": "RealGM",
-      "source_key": "realgm",
-      "title": "Jalen Brunson: We Haven't Been The Team We Know We Could Be",
-      "summary": "Jalen Brunson was a recent guest on 7PM In Brooklyn With Carmelo Anthony and the New York Knicks superstar talked about his team's struggled. Brunson acknowledged the Knicks aren't where they want to be, but expressed that he doesn't think the team is far off either. \"We haven't been the team we know we could be. It'd be different if we were losing games like a lot. We've lost a lot of close games. It's been a lot of late-game execution stuff, shots not falling, us not getting stops in key moments,\" Brunson said. \"If it was like a competition thing or we're not doing things to the point where we're getting blown out, it'd be a real level of concern. The level of concern for us was our execution, our attention to detail and little things. We easily could have won, I don't want to say all of those games, but a couple of those games we could have won and our record would be a little bit different.\" The Knicks have started the season 12-10. To Brunson's point on late-game issues, New York is 2-2 in games decided by three points or less.",
-      "author": null,
-      "published_at": "2026-12-04T14:39:03.000Z",
-      "url": "https://basketball.realgm.com/wiretap/288494/Jalen-Brunson-We-Havent-Been-The-Team-We-Know-We-Could-Be",
-      "image_url": "https://basketball.realgm.com/images/nba/4.2/wiretap/photos/2006/Brunson_Jalen_nyk_260611.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://basketball.realgm.com/wiretap/288494/Jalen-Brunson-We-Havent-Been-The-Team-We-Know-We-Could-Be"
       },
       "image_status": "available",
       "image_source": "source_feed"
