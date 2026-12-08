@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-08T01:01:14.077Z",
+  "generated_at": "2026-12-08T01:15:52.144Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 116,
+    "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 28528,
+    "refresh_duration_ms": 28815,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,9 +28,8 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": false,
-        "items": 0,
-        "error": "HTTP 403"
+        "ok": true,
+        "items": 20
       },
       {
         "source_key": "hoops_rumors",
@@ -93,30 +92,49 @@
       }
     ],
     "images": {
-      "available": 107,
+      "available": 111,
       "missing": 9,
-      "article_pages_checked": 0
+      "article_pages_checked": 2
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-08T01:01:14.077Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "586dec0a895acc9a0a0d",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_courtside_knicks",
+      "source_feed": "Bluesky · Courtside Knicks",
+      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n44nrjqajb2z",
+      "author": "Courtside Knicks",
+      "handle": "courtsideknicks.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
+      "text": "The Knicks have lost five straight games and fallen to seventh amid concerns over sharpness. via New York Post",
+      "published_at": "2026-12-08T01:05:08.370Z",
+      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n44nrjqajb2z",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreigdkznkqiykdo4pyfvlcu4xk4cdbvvds2d3jkywje67q4bgg3wuje",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n44nrjqajb2z",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "316fe096cc3e9cae2ee7",
       "type": "social",
@@ -139,7 +157,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -680,8 +698,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 10,
-        "reposts": 21,
-        "likes": 76
+        "reposts": 22,
+        "likes": 79
       },
       "team": "NYK",
       "presentation": {
@@ -937,8 +955,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 1,
-        "reposts": 4,
-        "likes": 27
+        "reposts": 6,
+        "likes": 31
       },
       "team": "NYK",
       "presentation": {
@@ -1742,6 +1760,30 @@
       "image_source": "source_feed"
     },
     {
+      "id": "7144edb4ac1c3e23fb44",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Rock Bottom?*",
+      "summary": "No, but for real this time. Like, really for real.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-07T10:02:34.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!7vFp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHY59cZXWoAA3pOb.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678"
+      },
+      "also_reported_by": [
+        "Knicks Film School"
+      ],
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "4c947f47a0039ca10dca",
       "type": "article",
       "source": "Sports Illustrated",
@@ -2044,9 +2086,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-watching-kel-el-ware-trade-dream-fall-apart-realtime-01m93dhksnf3",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-08T01:15:51.665Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-07T01:15:18.350Z"
+      "image_status": "available"
     },
     {
       "id": "f7bfcabdbc5d9390ccc8",
@@ -2575,9 +2617,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-andre-drummond-return-tease-carries-new-weight-to-it-01m91cag4kr2",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-08T01:15:51.666Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-07T01:15:18.351Z"
+      "image_status": "available"
     },
     {
       "id": "ccee1864ecbe1ff600db",
@@ -2906,41 +2948,6 @@
       "image_checked_at": "2026-12-07T17:15:49.482Z"
     },
     {
-      "id": "45df52158ab795ad7ff7",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_courtside_knicks",
-      "source_feed": "Bluesky · Courtside Knicks",
-      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n3u64xxs2f2y",
-      "author": "Courtside Knicks",
-      "handle": "courtsideknicks.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
-      "text": "Jalen Brunson is forcing the Knicks to expand their trade-deadline wishlist (via Daily Knicks)",
-      "published_at": "2026-12-04T16:03:54.611Z",
-      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n3u64xxs2f2y",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreiagjcpkkb7q6wnxw42b3a5ynv2rm2cc5jd3lvlvrxabvroc5xczge",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n3u64xxs2f2y",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "492aeb9e960a5cfa74d7",
       "type": "article",
       "source": "Sports Illustrated",
@@ -2962,6 +2969,27 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-07T12:30:46.221Z"
+    },
+    {
+      "id": "56e76c33630aeef3be79",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Friday Subscriber Chat",
+      "summary": "Plus five stats that I don’t like.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-04T10:02:04.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-dad",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-dad"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     },
     {
       "id": "e0ff46a061d59706f608",
@@ -3361,6 +3389,27 @@
       "image_checked_at": "2026-12-07T15:45:43.027Z"
     },
     {
+      "id": "418f1c1b1185dd5ba74e",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "On A Trifle",
+      "summary": "We’re not having fun anymore.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-02T10:01:53.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/on-a-trifle",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!xXiX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHYgn-VdWcAAAhMD.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/on-a-trifle"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "793d3ad9c3a3d1ce07d1",
       "type": "article",
       "source": "ESPN",
@@ -3462,6 +3511,27 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/nba-names-wemby-giannis-players-of-the-month.html"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "18bcc657da85cbc1b323",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "The Impossible Transformation of Jordan Clarkson",
+      "summary": "Tom Piccolo dives deep into the unlikeliest late-career transformation in NBA history.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-01T10:00:36.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/the-impossible-transformation-of",
+      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/0bb0eda2-78af-4a1a-8166-28316312ddc9_1236x934.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/the-impossible-transformation-of"
       },
       "image_status": "available",
       "image_source": "source_feed"
