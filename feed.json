@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-08T17:01:00.190Z",
+  "generated_at": "2026-12-08T17:15:42.919Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 113,
+    "item_count": 114,
     "game_count": 0,
-    "refresh_duration_ms": 5213,
+    "refresh_duration_ms": 28191,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 6
+        "items": 7
       },
       {
         "source_key": "cbs_sports_nba",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 0
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,30 +93,129 @@
       }
     ],
     "images": {
-      "available": 104,
+      "available": 105,
       "missing": 9,
-      "article_pages_checked": 0
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-08T17:01:00.190Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "3d5aa17ee16ea022eee6",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_courtside_knicks",
+      "source_feed": "Bluesky · Courtside Knicks",
+      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n46dgvtwpp2y",
+      "author": "Courtside Knicks",
+      "handle": "courtsideknicks.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
+      "text": "Knicks face pressure at 12-11 after a 5-game losing streak. Upgrades under second-apron rules may require trading a starter or Miles McBride. via Yahoo Sports",
+      "published_at": "2026-12-08T17:05:34.029Z",
+      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n46dgvtwpp2y",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreidyfh7soduzu2stsnv7dlkeonngspn3gesoz4eqenv4fc2munj45q",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n46dgvtwpp2y",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "b36f05980f6e4c0af8f3",
+      "type": "article",
+      "source": "CBS Sports",
+      "source_key": "cbs_sports_nba",
+      "title": "NBA Hater Report: Let Selena Gomez and the 2008 housing crisis explain the state of the Knicks",
+      "summary": "You can't blame Knicks fans for high expectations off last year's title, but that's where the house gets you",
+      "author": "Brad Botkin",
+      "published_at": "2026-12-08T17:03:57.000Z",
+      "url": "https://www.cbssports.com/nba/news/nba-hater-report-knicks-title-defense-expectations/",
+      "image_url": "https://sportshub.cbsistatic.com/i/2026/12/08/10a4d853-0031-483e-9767-a7aa701adff1/hart-getty.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.cbssports.com/nba/news/nba-hater-report-knicks-title-defense-expectations/"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "1af016bb4cee0a649b9b",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:wcthfe6ptjk4im6m6k7ouh4k/app.bsky.feed.post/3n46dblrbzb2v",
+      "author": "Knicks Film School",
+      "handle": "knickfilmskool.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:wcthfe6ptjk4im6m6k7ouh4k/bafkreiaua7de7rkwqcwzge56kmoxfdzuu47lfisptlzntxq3td4u4ek4ki",
+      "text": "\"They really are flirting with the title of Worst Defending Champions in Modern NBA History.\"\n\n@JCMacriNBA & @TheCohencidence on the historical significance to the Knicks early struggles this season...",
+      "published_at": "2026-12-08T17:02:35.842Z",
+      "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n46dblrbzb2v",
+      "image_url": "https://video.bsky.app/watch/did%3Aplc%3Awcthfe6ptjk4im6m6k7ouh4k/bafkreiflg6nzucu6zr3ppef6cgal3ovhtghh4p2mvatwvye6zck3s43cgu/thumbnail.jpg",
+      "video_url": "https://video.bsky.app/watch/did%3Aplc%3Awcthfe6ptjk4im6m6k7ouh4k/bafkreiflg6nzucu6zr3ppef6cgal3ovhtghh4p2mvatwvye6zck3s43cgu/playlist.m3u8",
+      "video_type": "application/vnd.apple.mpegurl",
+      "video_poster_url": "https://video.bsky.app/watch/did%3Aplc%3Awcthfe6ptjk4im6m6k7ouh4k/bafkreiflg6nzucu6zr3ppef6cgal3ovhtghh4p2mvatwvye6zck3s43cgu/thumbnail.jpg",
+      "video_alt": null,
+      "video_aspect_ratio": {
+        "height": 1920,
+        "width": 1080
+      },
+      "engagement": {
+        "replies": 2,
+        "reposts": 0,
+        "likes": 2
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n46dblrbzb2v",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "8790dedcfcfbd7eac5d3",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Jalen Brunson is short and unathletic. Which is fine.",
+      "summary": "When most people are told they’re too small and unathletic for NBA stardom they listen and accept their fate and go into teaching or business or the influencer economy, I don’t know, lots of other options. Very few of them are like… eh, i’m gonna keep trying for the NBA and work so hard I […]",
+      "author": null,
+      "published_at": "2026-12-08T17:02:00.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/jalen-brunson-short-unathletic-fine-170200221.html",
+      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/a69998d57e21b71b4af2ffd3649bab79.png_up.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/jalen-brunson-short-unathletic-fine-170200221.html"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "b48b8d5a07de61efcbef",
       "type": "social",
@@ -402,7 +502,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 2,
-        "likes": 7
+        "likes": 8
       },
       "team": "NYK",
       "presentation": {
@@ -632,27 +732,6 @@
       "image_status": "not_provided"
     },
     {
-      "id": "b36f05980f6e4c0af8f3",
-      "type": "article",
-      "source": "CBS Sports",
-      "source_key": "cbs_sports_nba",
-      "title": "NBA Hater Report: Let Selena Gomez and the 2008 housing crisis explain the state of the Knicks",
-      "summary": "You can't blame Knicks fans for high expectations off last year's title, but that's where the house gets you",
-      "author": "Brad Botkin",
-      "published_at": "2026-12-08T13:45:28.000Z",
-      "url": "https://www.cbssports.com/nba/news/nba-hater-report-knicks-title-defense-expectations/",
-      "image_url": "https://sportshub.cbsistatic.com/i/2026/12/08/10a4d853-0031-483e-9767-a7aa701adff1/hart-getty.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.cbssports.com/nba/news/nba-hater-report-knicks-title-defense-expectations/"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "14c13677a4264edcc50d",
       "type": "social",
       "source": "Bluesky",
@@ -674,7 +753,7 @@
       "engagement": {
         "replies": 2,
         "reposts": 3,
-        "likes": 6
+        "likes": 7
       },
       "team": "NYK",
       "presentation": {
@@ -1376,7 +1455,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 1,
-        "likes": 13
+        "likes": 14
       },
       "team": "NYK",
       "presentation": {
@@ -1511,41 +1590,6 @@
         "embed_attempt": false,
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n44eipravm2b",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "e3b2fda1595968f3c6c9",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:wcthfe6ptjk4im6m6k7ouh4k/app.bsky.feed.post/3n44dwfntnw2h",
-      "author": "Knicks Film School",
-      "handle": "knickfilmskool.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:wcthfe6ptjk4im6m6k7ouh4k/bafkreiaua7de7rkwqcwzge56kmoxfdzuu47lfisptlzntxq3td4u4ek4ki",
-      "text": "TONIGHT...\n\nJoin @JCMacriNBA & @TheCohencidence LIVE at 7pm ET for their full recap of the Knicks alarming 5-game losing streak – plus biggest takeaways, weekly awards, predictions, and more!\n\nTUNE IN: www.youtube.com/watch?v=TUI4...",
-      "published_at": "2026-12-07T22:08:54.620Z",
-      "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n44dwfntnw2h",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wcthfe6ptjk4im6m6k7ouh4k/bafkreidco54l2m35x5oa7ltq6yo33abksviyddqa3fsmi4wk7t5qdkkj54",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 1,
-        "likes": 3
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n44dwfntnw2h",
         "render_mode": "native_social_card"
       },
       "image_status": "available",
@@ -2497,9 +2541,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/3-unique-challenges-knicks-will-face-rest-december-01m92054rszk",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-08T17:15:42.853Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-07T17:00:38.785Z"
+      "image_status": "available"
     },
     {
       "id": "8164c21b11c920a1303b",
@@ -2808,41 +2852,6 @@
         "embed_attempt": false,
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n3uvli7d2f2a",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "b3b9713ae2b9cbcd3966",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_courtside_knicks",
-      "source_feed": "Bluesky · Courtside Knicks",
-      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n3usd64gf42s",
-      "author": "Courtside Knicks",
-      "handle": "courtsideknicks.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
-      "text": "Josh Hart’s ‘black wife’ comment explodes into podcast controversy (via New York Post)",
-      "published_at": "2026-12-04T22:05:17.227Z",
-      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n3usd64gf42s",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreicwzbprufl3mt3ve67jv5lrvikrthqcph62h2c6odhrbz3fwsvkuy",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n3usd64gf42s",
         "render_mode": "native_social_card"
       },
       "image_status": "available",
