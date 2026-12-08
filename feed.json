@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-08T15:30:53.999Z",
+  "generated_at": "2026-12-08T15:45:42.662Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 112,
+    "item_count": 111,
     "game_count": 0,
-    "refresh_duration_ms": 7841,
+    "refresh_duration_ms": 27690,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -55,12 +55,13 @@
       {
         "source_key": "cbs_sports_nba",
         "ok": true,
-        "items": 5
+        "items": 4
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 0
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,30 +93,48 @@
       }
     ],
     "images": {
-      "available": 105,
-      "missing": 7,
+      "available": 103,
+      "missing": 8,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-08T15:30:53.999Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "a531f31a67f927acce17",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:vcumvue2gcsxexermtdg6cr7/app.bsky.feed.post/3n466lv6c4s2v",
+      "author": "Tommy Beer",
+      "handle": "tommybeernba.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:vcumvue2gcsxexermtdg6cr7/bafkreifi5xitqwmihnc6t7jaskafbqemysh5klbfju44ks527gz43xw6pe",
+      "text": "Patrick Ewing, who spent 15 years carrying the Knicks franchise on his back as a player and served in the front office during its 2025-26 championship season, returned to MSG Sunday night for the first time as an assistant coach with Washington.",
+      "published_at": "2026-12-08T15:38:52.583Z",
+      "url": "https://bsky.app/profile/did:plc:vcumvue2gcsxexermtdg6cr7/post/3n466lv6c4s2v",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 1,
+        "reposts": 2,
+        "likes": 2
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:vcumvue2gcsxexermtdg6cr7/post/3n466lv6c4s2v",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
     {
       "id": "abf3b95445bd6bbea124",
       "type": "social",
@@ -136,9 +155,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 0,
+        "replies": 2,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -1523,41 +1542,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-07T20:45:24.788Z"
-    },
-    {
-      "id": "e276be7b2801d30ec67e",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:j4spygbxn74y4dx2qejadwvk/app.bsky.feed.post/3n4465o7srk2r",
-      "author": "Adam Zagoria",
-      "handle": "adamzagoria.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:j4spygbxn74y4dx2qejadwvk/bafkreihphjbhoytwx4l4nqhz5xg32puaysk7grujsxk4ryscwxv3lqmqoq",
-      "text": "James Dolan ignores Knicks’ players with Trump honor\n\nwww.nj.com/knicks/2026/...",
-      "published_at": "2026-12-07T20:25:36.055Z",
-      "url": "https://bsky.app/profile/did:plc:j4spygbxn74y4dx2qejadwvk/post/3n4465o7srk2r",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:j4spygbxn74y4dx2qejadwvk/bafkreidb4mfrgzi44qgj75idecresjvm3x7a6436oeqx57wqxdepialtki",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 2,
-        "reposts": 2,
-        "likes": 4
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:j4spygbxn74y4dx2qejadwvk/post/3n4465o7srk2r",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "e9e6b09f58eb32313c08",
@@ -3302,27 +3286,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.espn.com/video/clip/_/id/50659931/bulls-knicks-home"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "d4fbf6f9381f46af4693",
-      "type": "article",
-      "source": "CBS Sports",
-      "source_key": "cbs_sports_nba",
-      "title": "Knicks vs. Bulls odds, prediction, NBA picks, start time: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
-      "summary": "The New York Knicks and Chicago Bulls meet for an NBA Eastern Confernece showdown on Tuesday",
-      "author": "Chinmay Vaidya",
-      "published_at": "2026-12-01T23:40:25.000Z",
-      "url": "https://www.cbssports.com/prediction/news/knicks-vs-bulls-odds-prediction-nba-picks-start-time-use-kalshi-promo-code-cbssports55-for-55-bonus/",
-      "image_url": "https://sportshub.cbsistatic.com/i/2026/12/01/de034b83-3996-459b-b035-cba6914220a1/jalen-brunson-knicks.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.cbssports.com/prediction/news/knicks-vs-bulls-odds-prediction-nba-picks-start-time-use-kalshi-promo-code-cbssports55-for-55-bonus/"
       },
       "image_status": "available",
       "image_source": "source_feed"
