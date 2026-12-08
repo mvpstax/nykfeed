@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-08T14:13:10.408Z",
+  "generated_at": "2026-12-08T14:15:48.169Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 119,
+    "item_count": 115,
     "game_count": 0,
-    "refresh_duration_ms": 28318,
+    "refresh_duration_ms": 29091,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,8 +28,9 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -92,30 +93,48 @@
       }
     ],
     "images": {
-      "available": 110,
-      "missing": 9,
+      "available": 105,
+      "missing": 10,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-08T14:13:10.408Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "ab97197122535c1af537",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:omoh4bmyqkhij7chmanfwgtx/app.bsky.feed.post/3n45zliyph22m",
+      "author": "Mattie Moss's Glasses",
+      "handle": "yolandasolomon.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:omoh4bmyqkhij7chmanfwgtx/bafkreicohzv5oplxomoqqtby4mty3yrpigvi7iezkwc723hypa4v6uokty",
+      "text": "It's really simple. My Knicks need a new backup center. Dolan should've never let Mitch walk. Mitch cleaned up so much of our weak perimeter defense last season and was a rebounding machine. Trade Wiseman, Drummond, Deuce and a partridge in a pear tree for Yves Missi or Kelel Ware or Diabate.",
+      "published_at": "2026-12-08T14:09:11.108Z",
+      "url": "https://bsky.app/profile/did:plc:omoh4bmyqkhij7chmanfwgtx/post/3n45zliyph22m",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:omoh4bmyqkhij7chmanfwgtx/post/3n45zliyph22m",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
     {
       "id": "592cbb36523ffadc9067",
       "type": "social",
@@ -191,9 +210,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 1,
+        "replies": 2,
         "reposts": 1,
-        "likes": 2
+        "likes": 4
       },
       "team": "NYK",
       "presentation": {
@@ -266,7 +285,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 0,
-        "likes": 8
+        "likes": 10
       },
       "team": "NYK",
       "presentation": {
@@ -275,27 +294,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:b2kutgxqlltwc6lhs724cfwr/post/3n45mitljh22u",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "a0cabab6a2164123200a",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "The How & The Why",
-      "summary": "With the Knicks hovering around .500 and looking as blah as ever, what questions should we really be asking?",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-08T10:01:54.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/the-how-and-the-why",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!DavF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHY85itiXoAA_ZI7.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/the-how-and-the-why"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -343,7 +341,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -361,7 +359,7 @@
       "type": "article",
       "source": "Yahoo Sports",
       "source_key": "yahoo_sports_nba",
-      "title": "Emerging Knicks’ defensive issue throwing off their offensive game, too",
+      "title": "Emerging Knicks defensive issue throwing off their offensive game, too",
       "summary": "Mike Brown wanted to blame the refs but knew it wouldn’t be fair.",
       "author": null,
       "published_at": "2026-12-08T04:31:47.000Z",
@@ -503,7 +501,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -641,7 +639,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 1,
-        "likes": 5
+        "likes": 6
       },
       "team": "NYK",
       "presentation": {
@@ -790,7 +788,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -1008,7 +1006,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 1
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -1181,9 +1179,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 10,
-        "reposts": 23,
-        "likes": 90
+        "replies": 11,
+        "reposts": 24,
+        "likes": 92
       },
       "team": "NYK",
       "presentation": {
@@ -1221,7 +1219,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 0,
-        "likes": 1
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -1440,7 +1438,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 7,
-        "likes": 39
+        "likes": 40
       },
       "team": "NYK",
       "presentation": {
@@ -1474,7 +1472,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 1
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -1508,7 +1506,7 @@
       "engagement": {
         "replies": 4,
         "reposts": 2,
-        "likes": 31
+        "likes": 32
       },
       "team": "NYK",
       "presentation": {
@@ -1537,41 +1535,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://sports.yahoo.com/nba/articles/knicks-owner-james-dolan-present-201859272.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "c2c5291a11c6ec77a021",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:4kxaujevio7kizmcshgxvseq/app.bsky.feed.post/3n445mdgmac24",
-      "author": "KingFitch Channel 1🤴🏿🏀💙🗽🌁🇺🇸🦺",
-      "handle": "kingfitch1990.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:4kxaujevio7kizmcshgxvseq/bafkreif7v7xxd37oe7n64khb7gcmtwn2ftlbu2jqtbn6ilsd6enht4hism",
-      "text": "The Knicks are the first NBA team to gift Trump with a championship ring over his two presidential terms. Trump now has rings from all major North American sports leagues (NBA, NFL, MLB, NHL). Plus a \"45/47\" Finals jersey:\n\n- Shams Charania \n\nGross.... lmaooo",
-      "published_at": "2026-12-07T20:15:54.314Z",
-      "url": "https://bsky.app/profile/did:plc:4kxaujevio7kizmcshgxvseq/post/3n445mdgmac24",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:4kxaujevio7kizmcshgxvseq/bafkreie6f2lwrafczedgsfulcy3a6ux5k7eitncufvvrtqejmz4dlrblcy",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 1
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:4kxaujevio7kizmcshgxvseq/post/3n445mdgmac24",
-        "render_mode": "native_social_card"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1877,30 +1840,6 @@
         "fallback": "external_browser",
         "url": "https://www.cbssports.com/nba/news/ranking-nba-biggest-winners-losers-of-the-week-knicks-nuggets-grizzlies-rockets-dec-7/"
       },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "7144edb4ac1c3e23fb44",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Rock Bottom?*",
-      "summary": "No, but for real this time. Like, really for real.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-07T10:02:34.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!7vFp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHY59cZXWoAA3pOb.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678"
-      },
-      "also_reported_by": [
-        "Knicks Film School"
-      ],
       "image_status": "available",
       "image_source": "source_feed"
     },
@@ -2987,27 +2926,6 @@
       "image_checked_at": "2026-12-08T12:45:46.139Z"
     },
     {
-      "id": "56e76c33630aeef3be79",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Friday Subscriber Chat",
-      "summary": "Plus five stats that I don’t like.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-04T10:02:04.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-dad",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-dad"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "e0ff46a061d59706f608",
       "type": "article",
       "source": "ESPN",
@@ -3403,27 +3321,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-07T15:45:43.027Z"
-    },
-    {
-      "id": "418f1c1b1185dd5ba74e",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "On A Trifle",
-      "summary": "We’re not having fun anymore.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-02T10:01:53.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/on-a-trifle",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!xXiX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHYgn-VdWcAAAhMD.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/on-a-trifle"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "793d3ad9c3a3d1ce07d1",
