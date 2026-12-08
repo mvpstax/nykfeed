@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-08T03:30:47.151Z",
+  "generated_at": "2026-12-08T03:45:42.724Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 116,
+    "item_count": 114,
     "game_count": 0,
-    "refresh_duration_ms": 4644,
+    "refresh_duration_ms": 28788,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 9
+        "items": 8
       },
       {
         "source_key": "cbs_sports_nba",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 0
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -71,7 +72,7 @@
       {
         "source_key": "bluesky_knicks_feed",
         "ok": true,
-        "items": 28
+        "items": 27
       },
       {
         "source_key": "bluesky_courtside_knicks",
@@ -92,27 +93,11 @@
       }
     ],
     "images": {
-      "available": 106,
+      "available": 104,
       "missing": 10,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-08T03:30:47.151Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -1518,44 +1503,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "b01bd0237db3d60ff883",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:wcthfe6ptjk4im6m6k7ouh4k/app.bsky.feed.post/3n4435r6yhv2f",
-      "author": "Knicks Film School",
-      "handle": "knickfilmskool.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:wcthfe6ptjk4im6m6k7ouh4k/bafkreiaua7de7rkwqcwzge56kmoxfdzuu47lfisptlzntxq3td4u4ek4ki",
-      "text": "💰🏀CAP CORNER🏀💰 \n\nThe Knicks need James Wiseman… just not for basketball reasons. 👀 \n\nLet @TheCohencidence explain ⬇️",
-      "published_at": "2026-12-07T19:31:57.919Z",
-      "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n4435r6yhv2f",
-      "image_url": "https://video.bsky.app/watch/did%3Aplc%3Awcthfe6ptjk4im6m6k7ouh4k/bafkreiatnvyfsqdd2pmlkqn32emwk24bzde4se4hxybvpkvwgw2cpfuh2y/thumbnail.jpg",
-      "video_url": "https://video.bsky.app/watch/did%3Aplc%3Awcthfe6ptjk4im6m6k7ouh4k/bafkreiatnvyfsqdd2pmlkqn32emwk24bzde4se4hxybvpkvwgw2cpfuh2y/playlist.m3u8",
-      "video_type": "application/vnd.apple.mpegurl",
-      "video_poster_url": "https://video.bsky.app/watch/did%3Aplc%3Awcthfe6ptjk4im6m6k7ouh4k/bafkreiatnvyfsqdd2pmlkqn32emwk24bzde4se4hxybvpkvwgw2cpfuh2y/thumbnail.jpg",
-      "video_alt": null,
-      "video_aspect_ratio": {
-        "height": 1920,
-        "width": 1080
-      },
-      "engagement": {
-        "replies": 0,
-        "reposts": 1,
-        "likes": 1
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n4435r6yhv2f",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "3a6e38894d343948b7cc",
       "type": "article",
       "source": "Yahoo Sports",
@@ -1777,27 +1724,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://sports.yahoo.com/general/articles/wizards-knicks-breaking-down-numbers-155803236.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "523ee7f1259021002d3c",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Knicks Bulletin: ‘I’ve been told that’",
-      "summary": "New York has now lost five in a row. That’s enough. See in you in the playoffs, folks. Mike Brown On his confidence in the locker room despite the Knicks’ five-game losing streak: “I truly believe we can play better. I truly believe we’re going to play better. I think we might be feeling a […]",
-      "author": null,
-      "published_at": "2026-12-07T15:30:00.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-ve-told-153000729.html",
-      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/3235bf50e901c664190846196eac7b31.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-ve-told-153000729.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
