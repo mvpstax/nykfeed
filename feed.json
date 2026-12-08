@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-08T13:01:04.240Z",
+  "generated_at": "2026-12-08T13:15:46.158Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 119,
+    "item_count": 115,
     "game_count": 0,
-    "refresh_duration_ms": 2428,
+    "refresh_duration_ms": 30339,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,8 +28,9 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -58,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 0
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -91,30 +93,87 @@
       }
     ],
     "images": {
-      "available": 109,
-      "missing": 10,
+      "available": 106,
+      "missing": 9,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-08T13:01:04.240Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "14c13677a4264edcc50d",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:6y3zulpfknfey5qemwhc4frl/app.bsky.feed.post/3n45w3dmmyc23",
+      "author": "James L. Edwards III",
+      "handle": "jledwardsiii.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:6y3zulpfknfey5qemwhc4frl/bafkreifhtnxhta5dy2tekna4lqrvlxjwyim4e2fvat5bxdfhr7o5qqjmze",
+      "text": "Got together with @fredkatz.bsky.social \nto talk about the Knicks’ slump.\n\n— Where’s our concern level?\n— Will they make a trade?\n— More\n\nFree to read:\n\nwww.nytimes.com/athletic/784...",
+      "published_at": "2026-12-08T13:06:27.371Z",
+      "url": "https://bsky.app/profile/did:plc:6y3zulpfknfey5qemwhc4frl/post/3n45w3dmmyc23",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6y3zulpfknfey5qemwhc4frl/bafkreid6rffyu7y7yqcyarxzycla72abscpoxhtfgfvqngxg563432msfi",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 1,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:6y3zulpfknfey5qemwhc4frl/post/3n45w3dmmyc23",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "e0efc401ac6ab36970c4",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:w4rbb3ujmqyqpowtyl7d7zii/app.bsky.feed.post/3n45vs32yzc2l",
+      "author": "Knicks Numbers",
+      "handle": "knicksnumbers.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:w4rbb3ujmqyqpowtyl7d7zii/bafkreidkdfztt6s4fyhts6vzrp3oh2u726m2m7hfnihqp6aqs7n7hlhwtu",
+      "text": "Knicks Nerds, on December 8, New York holds an 18–17 record! The signature win came in 1987, when the Knicks crushed Washington 116–92 with a +24 blowout at the Garden! Clyde the Calculator has the data. #Knicks #NewYorkForever #Knickstory",
+      "published_at": "2026-12-08T13:01:16.415Z",
+      "url": "https://bsky.app/profile/did:plc:w4rbb3ujmqyqpowtyl7d7zii/post/3n45vs32yzc2l",
+      "image_url": "https://video.bsky.app/watch/did%3Aplc%3Aw4rbb3ujmqyqpowtyl7d7zii/bafkreihvjcjcxvfawdn3xj36it3kqu2ekqig5tceal24wvgufq7qhogywa/thumbnail.jpg",
+      "video_url": "https://video.bsky.app/watch/did%3Aplc%3Aw4rbb3ujmqyqpowtyl7d7zii/bafkreihvjcjcxvfawdn3xj36it3kqu2ekqig5tceal24wvgufq7qhogywa/playlist.m3u8",
+      "video_type": "application/vnd.apple.mpegurl",
+      "video_poster_url": "https://video.bsky.app/watch/did%3Aplc%3Aw4rbb3ujmqyqpowtyl7d7zii/bafkreihvjcjcxvfawdn3xj36it3kqu2ekqig5tceal24wvgufq7qhogywa/thumbnail.jpg",
+      "video_alt": null,
+      "video_aspect_ratio": {
+        "height": 1350,
+        "width": 1080
+      },
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:w4rbb3ujmqyqpowtyl7d7zii/post/3n45vs32yzc2l",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "5121dc6a890b6560c92d",
       "type": "social",
@@ -146,27 +205,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:b2kutgxqlltwc6lhs724cfwr/post/3n45mitljh22u",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "a0cabab6a2164123200a",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "The How & The Why",
-      "summary": "With the Knicks hovering around .500 and looking as blah as ever, what questions should we really be asking?",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-08T10:01:54.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/the-how-and-the-why",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!DavF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHY85itiXoAA_ZI7.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/the-how-and-the-why"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1052,7 +1090,7 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 9,
+        "replies": 10,
         "reposts": 22,
         "likes": 90
       },
@@ -1126,7 +1164,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 1
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -1482,41 +1520,6 @@
       "image_status": "not_provided"
     },
     {
-      "id": "4d25d32af16cf0a029ec",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:koh3mxmkaou5mkvy6wgj6lk7/app.bsky.feed.post/3n4457h22722m",
-      "author": "New York Basketball",
-      "handle": "nbanewyork.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:koh3mxmkaou5mkvy6wgj6lk7/bafkreicv2pqr7ahn4fmd4gmbwryll23vwd3snzzunak3ued5n7hr4u6toq",
-      "text": "“On behalf of the Knicks it’s an honor to present President Trump—native New Yorker & long-time fan—with a championship ring & jersey”\n\n    —    Knicks rep on James Dolan’s visit to White House\n\nNY Post: plan for Dolan visit began after Knicks players decided not to go nypost.com/2026/12/07/s...",
-      "published_at": "2026-12-07T20:08:41.892Z",
-      "url": "https://bsky.app/profile/did:plc:koh3mxmkaou5mkvy6wgj6lk7/post/3n4457h22722m",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:koh3mxmkaou5mkvy6wgj6lk7/bafkreifyaufqc7eupfo5psy5qipvajjmsrjspwt5eaxds2prgu3ytmcgd4",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 7,
-        "reposts": 0,
-        "likes": 5
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:koh3mxmkaou5mkvy6wgj6lk7/post/3n4457h22722m",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "e9e6b09f58eb32313c08",
       "type": "social",
       "source": "Bluesky",
@@ -1572,40 +1575,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-07T20:15:19.850Z"
-    },
-    {
-      "id": "72c1cdfeab5f59816bdf",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:vcumvue2gcsxexermtdg6cr7/app.bsky.feed.post/3n4445lelic2c",
-      "author": "Tommy Beer",
-      "handle": "tommybeernba.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:vcumvue2gcsxexermtdg6cr7/bafkreifi5xitqwmihnc6t7jaskafbqemysh5klbfju44ks527gz43xw6pe",
-      "text": "Have all Knicks assistant coaches, staff etc., received their rings??\n\nOr is Dolan gifting Trump a championship ring before deserving members of the organization??",
-      "published_at": "2026-12-07T19:49:45.580Z",
-      "url": "https://bsky.app/profile/did:plc:vcumvue2gcsxexermtdg6cr7/post/3n4445lelic2c",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 6,
-        "reposts": 7,
-        "likes": 31
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:vcumvue2gcsxexermtdg6cr7/post/3n4445lelic2c",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
     },
     {
       "id": "65c0f1ee0ab8545eba08",
@@ -1872,30 +1841,6 @@
         "fallback": "external_browser",
         "url": "https://www.cbssports.com/nba/news/ranking-nba-biggest-winners-losers-of-the-week-knicks-nuggets-grizzlies-rockets-dec-7/"
       },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "7144edb4ac1c3e23fb44",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Rock Bottom?*",
-      "summary": "No, but for real this time. Like, really for real.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-07T10:02:34.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!7vFp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHY59cZXWoAA3pOb.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678"
-      },
-      "also_reported_by": [
-        "Knicks Film School"
-      ],
       "image_status": "available",
       "image_source": "source_feed"
     },
@@ -2982,27 +2927,6 @@
       "image_checked_at": "2026-12-08T12:45:46.139Z"
     },
     {
-      "id": "56e76c33630aeef3be79",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Friday Subscriber Chat",
-      "summary": "Plus five stats that I don’t like.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-04T10:02:04.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-dad",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-dad"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "e0ff46a061d59706f608",
       "type": "article",
       "source": "ESPN",
@@ -3398,27 +3322,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-07T15:45:43.027Z"
-    },
-    {
-      "id": "418f1c1b1185dd5ba74e",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "On A Trifle",
-      "summary": "We’re not having fun anymore.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-02T10:01:53.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/on-a-trifle",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!xXiX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHYgn-VdWcAAAhMD.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/on-a-trifle"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "793d3ad9c3a3d1ce07d1",
