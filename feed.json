@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-08T00:45:48.275Z",
+  "generated_at": "2026-12-08T01:00:49.743Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 116,
     "game_count": 0,
-    "refresh_duration_ms": 8886,
+    "refresh_duration_ms": 28528,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 0
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,30 +93,48 @@
       }
     ],
     "images": {
-      "available": 108,
-      "missing": 8,
+      "available": 107,
+      "missing": 9,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-08T00:45:48.275Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "316fe096cc3e9cae2ee7",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:rtnawvgru7pkebpfifmfqhde/app.bsky.feed.post/3n44nbhpmlc27",
+      "author": "Mo Spade",
+      "handle": "mospade.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:rtnawvgru7pkebpfifmfqhde/bafkreiee6v7hjymx2upd4ajvt5wxli2ms2pluz3oixfcdywygix2r3biwy",
+      "text": "Knicks vibes are horrendous but the good news is they have 5 months to turn it around",
+      "published_at": "2026-12-08T00:56:09.575Z",
+      "url": "https://bsky.app/profile/did:plc:rtnawvgru7pkebpfifmfqhde/post/3n44nbhpmlc27",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:rtnawvgru7pkebpfifmfqhde/post/3n44nbhpmlc27",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
     {
       "id": "8b1c2818fc1def1d929a",
       "type": "article",
@@ -124,7 +143,7 @@
       "title": "Knicks owner Dolan gives Trump championship ring; staffers still waiting",
       "summary": "Knicks owner James Dolan presented President Donald Trump with a championship ring and Finals jersey at the White House. Knicks players chose not to visit.",
       "author": "Vincent Goodwill",
-      "published_at": "2026-12-08T00:29:36.000Z",
+      "published_at": "2026-12-08T00:31:32.000Z",
       "url": "https://www.espn.com/nba/story/_/id/50716443/knicks-owner-james-dolan-visit-president-donald-trump",
       "image_url": "https://a.espncdn.com/photo/2026/1207/r1756978_1111x625_16-9.jpg",
       "team": "NYK",
@@ -160,7 +179,7 @@
         "width": 720
       },
       "engagement": {
-        "replies": 0,
+        "replies": 1,
         "reposts": 0,
         "likes": 0
       },
@@ -434,7 +453,7 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 1,
+        "replies": 2,
         "reposts": 0,
         "likes": 0
       },
@@ -646,7 +665,7 @@
       "engagement": {
         "replies": 10,
         "reposts": 21,
-        "likes": 73
+        "likes": 76
       },
       "team": "NYK",
       "presentation": {
@@ -1187,7 +1206,7 @@
       "engagement": {
         "replies": 6,
         "reposts": 7,
-        "likes": 29
+        "likes": 30
       },
       "team": "NYK",
       "presentation": {
@@ -1594,41 +1613,6 @@
         "embed_attempt": false,
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n43sxb2pzm2r",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "891fd0aa0cf8ec542b78",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:vcumvue2gcsxexermtdg6cr7/app.bsky.feed.post/3n43qrxahy22j",
-      "author": "Tommy Beer",
-      "handle": "tommybeernba.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:vcumvue2gcsxexermtdg6cr7/bafkreifi5xitqwmihnc6t7jaskafbqemysh5klbfju44ks527gz43xw6pe",
-      "text": "🚨 New Words 🚨\n\nIt's Getting Late Early\n\nThe Knicks drop their fifth straight game, and the defending champs are learning some hard lessons about life on the other side of a championship.\n\n📬 Freshly Delivered to Inboxes 📬\n\ntommybeer.substack.com/p/its-gettin...",
-      "published_at": "2026-12-07T16:26:24.216Z",
-      "url": "https://bsky.app/profile/did:plc:vcumvue2gcsxexermtdg6cr7/post/3n43qrxahy22j",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcumvue2gcsxexermtdg6cr7/bafkreienzsbvpujmuet7fz2hpzqsegz5gz7qrudpr65bqovmi5zlkvzqda",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 3
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:vcumvue2gcsxexermtdg6cr7/post/3n43qrxahy22j",
         "render_mode": "native_social_card"
       },
       "image_status": "available",
