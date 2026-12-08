@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-08T20:45:49.206Z",
+  "generated_at": "2026-12-08T21:00:54.828Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 116,
+    "item_count": 115,
     "game_count": 0,
-    "refresh_duration_ms": 5890,
+    "refresh_duration_ms": 29191,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 0
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,30 +93,37 @@
       }
     ],
     "images": {
-      "available": 105,
+      "available": 104,
       "missing": 11,
-      "article_pages_checked": 2
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-08T20:45:49.206Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "754876fbca01b472ca90",
+      "type": "article",
+      "source": "Sports Illustrated",
+      "source_key": "sports_illustrated_knicks",
+      "title": "Knicks' Last Game Exposed an Inexcusable Execution Flaw",
+      "summary": "The Knicks' recent game against the Wizards put a defensive flaw of theirs on full display.",
+      "author": "Shaz Ally",
+      "published_at": "2026-12-08T21:00:00.000Z",
+      "url": "https://www.si.com/nba/knicks/onsi/knicks-last-game-exposed-inexcusable-execution-flaw-01m9bh1x3fe8",
+      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_4065,h_2286/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m9bme4bn61mcezbkwz.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://www.si.com/nba/knicks/onsi/knicks-last-game-exposed-inexcusable-execution-flaw-01m9bh1x3fe8",
+        "render_mode": "article_preview"
+      },
+      "image_checked_at": "2026-12-08T21:00:54.419Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
     {
       "id": "de5e01286e91ddf1ed91",
       "type": "social",
@@ -3300,9 +3308,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/mohamed-diawara-latest-showing-could-be-start-knicks-change-01m8sfpnvkh1",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-08T20:45:21.549Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-08T20:45:21.549Z"
     },
     {
       "id": "2f3d55e91a58bac68f36",
@@ -3322,9 +3330,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/and-ones-coaches-of-the-month-hawks-blazers-euroleague-more.html"
       },
-      "image_checked_at": "2026-12-08T20:45:21.550Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-08T20:45:21.550Z"
     },
     {
       "id": "8ce61863f2d9cb4ddd4f",
@@ -3369,29 +3377,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-08T18:00:57.571Z"
-    },
-    {
-      "id": "69be632c9970f16e34ab",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "Knicks’ 2 Worst and 2 Best Player Grades From Bulls Loss on Tuesday",
-      "summary": "A look at which Knicks can hold their heads up high and which are dropped in shame after the loss in Chicago",
-      "author": "Matthew Miranda",
-      "published_at": "2026-12-02T15:00:03.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/knicks-2-worst-2-best-player-grades-bulls-loss-tuesday-01m8vfexpvnb",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_178,w_5120,h_2880/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m8vk7r8dhqj849wc7f.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/knicks-2-worst-2-best-player-grades-bulls-loss-tuesday-01m8vfexpvnb",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-08T16:00:30.593Z"
     },
     {
       "id": "793d3ad9c3a3d1ce07d1",
@@ -3456,27 +3441,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-07T22:45:26.065Z"
-    },
-    {
-      "id": "8fda73275ac0538f511b",
-      "type": "article",
-      "source": "Hoops Rumors",
-      "source_key": "hoops_rumors",
-      "title": "NBA Names Wemby, Giannis Players Of The Month",
-      "summary": "After winning three of the first six Player of the Week awards in the Western Conference this fall, Spurs big man Victor Wembanyama has been named the NBA’s Player of the Month for games played in October and November, the league announced today (via Twitter). Wembanyama has led the Spurs to a league-best 17-5 record […]",
-      "author": "Luke Adams",
-      "published_at": "2026-12-01T20:47:27.000Z",
-      "url": "https://www.hoopsrumors.com/2026/12/nba-names-wemby-giannis-players-of-the-month.html",
-      "image_url": "https://www.hoopsrumors.com/files/2026/11/Victor-Wembanyama-vert-200x300.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.hoopsrumors.com/2026/12/nba-names-wemby-giannis-players-of-the-month.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     }
   ],
   "clusters": []
