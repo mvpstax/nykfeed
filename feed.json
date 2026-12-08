@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-08T13:46:17.050Z",
+  "generated_at": "2026-12-08T14:01:05.094Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 114,
+    "item_count": 119,
     "game_count": 0,
-    "refresh_duration_ms": 27988,
+    "refresh_duration_ms": 28318,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,9 +28,8 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": false,
-        "items": 0,
-        "error": "HTTP 403"
+        "ok": true,
+        "items": 20
       },
       {
         "source_key": "hoops_rumors",
@@ -55,7 +54,7 @@
       {
         "source_key": "cbs_sports_nba",
         "ok": true,
-        "items": 4
+        "items": 5
       },
       {
         "source_key": "fox_sports_nba",
@@ -93,30 +92,69 @@
       }
     ],
     "images": {
-      "available": 105,
+      "available": 110,
       "missing": 9,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-08T13:46:17.050Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "592cbb36523ffadc9067",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:qof4zqprgyiouvvslujfmjtn/app.bsky.feed.post/3n45yue6pnk2t",
+      "author": "Bobby B 🏆🏆",
+      "handle": "rudeboynyk.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:qof4zqprgyiouvvslujfmjtn/bafkreiavdivaktqjuj5x6m2vrqbybyfcnvoqsifm6zualisgnyg3e5n2hq",
+      "text": "I dunno. The Knicks might have to do something drastic and radical like change the lineups and rotation. We don’t even have the advantage of continuity from winning a chip to our advantage and every team got better. No point in keeping things as they are anymore. 🤷🏾‍♂️",
+      "published_at": "2026-12-08T13:56:14.310Z",
+      "url": "https://bsky.app/profile/did:plc:qof4zqprgyiouvvslujfmjtn/post/3n45yue6pnk2t",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:qof4zqprgyiouvvslujfmjtn/post/3n45yue6pnk2t",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
+    {
+      "id": "b36f05980f6e4c0af8f3",
+      "type": "article",
+      "source": "CBS Sports",
+      "source_key": "cbs_sports_nba",
+      "title": "NBA Hater Report: Let Selena Gomez and the 2008 housing crisis explain the state of the Knicks",
+      "summary": "You can't blame Knicks fans for high expectations off last year's title, but that's where the house gets you",
+      "author": "Brad Botkin",
+      "published_at": "2026-12-08T13:45:28.000Z",
+      "url": "https://www.cbssports.com/nba/news/nba-hater-report-knicks-title-defense-expectations/",
+      "image_url": "https://sportshub.cbsistatic.com/i/2026/12/08/10a4d853-0031-483e-9767-a7aa701adff1/hart-getty.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.cbssports.com/nba/news/nba-hater-report-knicks-title-defense-expectations/"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "14c13677a4264edcc50d",
       "type": "social",
@@ -139,7 +177,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 1,
-        "likes": 1
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -221,6 +259,27 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:b2kutgxqlltwc6lhs724cfwr/post/3n45mitljh22u",
         "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "a0cabab6a2164123200a",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "The How & The Why",
+      "summary": "With the Knicks hovering around .500 and looking as blah as ever, what questions should we really be asking?",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-08T10:01:54.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/the-how-and-the-why",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!DavF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHY85itiXoAA_ZI7.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/the-how-and-the-why"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1502,40 +1561,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "3c75445d68243a7ce9f7",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:lqwd62ocgqcrkgwrwcmxif72/app.bsky.feed.post/3n445l2uuvc2b",
-      "author": "Des B",
-      "handle": "desmoney.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:lqwd62ocgqcrkgwrwcmxif72/bafkreifpz7kwnqxzufuylmpels77gyiozqgrt2qfhk5qdnawwbyk5wqglm",
-      "text": "Everybody is trying to diagnose the Knicks but I think this is an Occam's razor situation... The East improved and the Knicks roster did not. Whether you want to put that on Dolan or Leon doesn't really matter imo, what matters is that the Knicks did not improve in an attempt to defend their crown.",
-      "published_at": "2026-12-07T20:15:11.794Z",
-      "url": "https://bsky.app/profile/did:plc:lqwd62ocgqcrkgwrwcmxif72/post/3n445l2uuvc2b",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 2
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:lqwd62ocgqcrkgwrwcmxif72/post/3n445l2uuvc2b",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
       "id": "e9e6b09f58eb32313c08",
       "type": "social",
       "source": "Bluesky",
@@ -1836,6 +1861,30 @@
         "fallback": "external_browser",
         "url": "https://www.cbssports.com/nba/news/ranking-nba-biggest-winners-losers-of-the-week-knicks-nuggets-grizzlies-rockets-dec-7/"
       },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "7144edb4ac1c3e23fb44",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Rock Bottom?*",
+      "summary": "No, but for real this time. Like, really for real.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-07T10:02:34.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!7vFp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHY59cZXWoAA3pOb.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678"
+      },
+      "also_reported_by": [
+        "Knicks Film School"
+      ],
       "image_status": "available",
       "image_source": "source_feed"
     },
@@ -2922,6 +2971,27 @@
       "image_checked_at": "2026-12-08T12:45:46.139Z"
     },
     {
+      "id": "56e76c33630aeef3be79",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Friday Subscriber Chat",
+      "summary": "Plus five stats that I don’t like.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-04T10:02:04.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-dad",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-dad"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "e0ff46a061d59706f608",
       "type": "article",
       "source": "ESPN",
@@ -3317,6 +3387,27 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-07T15:45:43.027Z"
+    },
+    {
+      "id": "418f1c1b1185dd5ba74e",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "On A Trifle",
+      "summary": "We’re not having fun anymore.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-02T10:01:53.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/on-a-trifle",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!xXiX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHYgn-VdWcAAAhMD.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/on-a-trifle"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     },
     {
       "id": "793d3ad9c3a3d1ce07d1",
