@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-09T11:45:45.471Z",
+  "generated_at": "2026-12-09T12:00:56.764Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,14 +17,14 @@
     ]
   },
   "meta": {
-    "item_count": 108,
+    "item_count": 109,
     "game_count": 0,
-    "refresh_duration_ms": 4809,
+    "refresh_duration_ms": 29382,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
         "ok": true,
-        "items": 19
+        "items": 20
       },
       {
         "source_key": "knicks_film_school",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 0
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,30 +93,37 @@
       }
     ],
     "images": {
-      "available": 98,
+      "available": 99,
       "missing": 10,
-      "article_pages_checked": 0
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-09T11:45:45.471Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "f964550f82192e98a363",
+      "type": "article",
+      "source": "Sports Illustrated",
+      "source_key": "sports_illustrated_knicks",
+      "title": "Knicks’ Tyler Kolek Benching Is Doing More Harm Than Good",
+      "summary": "The Knicks' recent downturn has overlapped with fewer Tyler Kolek minutes, and there are a few reasons that's a flawed approach.",
+      "author": "Max Wildstein",
+      "published_at": "2026-12-09T12:00:02.000Z",
+      "url": "https://www.si.com/nba/knicks/onsi/knicks-tyler-kolek-benching-doing-more-harm-than-good-01m9bqt9tca3",
+      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_4497,h_2529/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m9bsc211rakavqhhca.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://www.si.com/nba/knicks/onsi/knicks-tyler-kolek-benching-doing-more-harm-than-good-01m9bqt9tca3",
+        "render_mode": "article_preview"
+      },
+      "image_checked_at": "2026-12-09T12:00:56.269Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
     {
       "id": "b8daac769a80118395d2",
       "type": "social",
