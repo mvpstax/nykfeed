@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-09T21:30:57.005Z",
+  "generated_at": "2026-12-09T21:45:19.434Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 110,
     "game_count": 0,
-    "refresh_duration_ms": 3844,
+    "refresh_duration_ms": 3802,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 3
+        "items": 4
       },
       {
         "source_key": "cbs_sports_nba",
@@ -71,7 +71,7 @@
       {
         "source_key": "bluesky_knicks_feed",
         "ok": true,
-        "items": 27
+        "items": 26
       },
       {
         "source_key": "bluesky_courtside_knicks",
@@ -92,30 +92,49 @@
       }
     ],
     "images": {
-      "available": 102,
-      "missing": 8,
-      "article_pages_checked": 0
+      "available": 104,
+      "missing": 6,
+      "article_pages_checked": 3
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-09T21:30:57.005Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "1d0c2998e381e1218b68",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:4kxaujevio7kizmcshgxvseq/app.bsky.feed.post/3n4bcpyjvec26",
+      "author": "KingFitch Channel 1🤴🏿🏀💙🗽🌁🇺🇸🦺",
+      "handle": "kingfitch1990.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:4kxaujevio7kizmcshgxvseq/bafkreif7v7xxd37oe7n64khb7gcmtwn2ftlbu2jqtbn6ilsd6enht4hism",
+      "text": "Knicks G Jalen Brunson named Time magazine's 2026 Athlete of the Year: \"I figured out how to win\" www.espn.com/story/_/id/5... espn.com/app",
+      "published_at": "2026-12-09T21:30:44.509Z",
+      "url": "https://bsky.app/profile/did:plc:4kxaujevio7kizmcshgxvseq/post/3n4bcpyjvec26",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:4kxaujevio7kizmcshgxvseq/bafkreicn2z4xwhf3safrq5ausbtj2yabzipxwf7c5fd7xpx2rbygnu3rbq",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:4kxaujevio7kizmcshgxvseq/post/3n4bcpyjvec26",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "2253f973b127c3d1a5c0",
       "type": "social",
@@ -147,6 +166,27 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n4bcojrv5r2d",
         "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "ff7cc48a2aae50419f20",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Jalen Brunson’s mom was ‘disgusted’ with Victor Wembanyama during NBA Finals",
+      "summary": "Sandra Brunson didn't mince words while discussing the 2026 NBA Finals.",
+      "author": null,
+      "published_at": "2026-12-09T21:27:36.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/jalen-brunson-mom-disgusted-victor-212736336.html",
+      "image_url": "https://media.zenfs.com/en/ny_post_sports_articles_389/772398a3abffbd20c5b1d69f80333b70.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/jalen-brunson-mom-disgusted-victor-212736336.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -407,7 +447,7 @@
         "width": 1080
       },
       "engagement": {
-        "replies": 1,
+        "replies": 2,
         "reposts": 2,
         "likes": 4
       },
@@ -662,7 +702,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 6,
-        "likes": 13
+        "likes": 14
       },
       "team": "NYK",
       "presentation": {
@@ -1539,40 +1579,6 @@
       "image_status": "not_provided"
     },
     {
-      "id": "a77a3d75530dfa973bc7",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:clxmwmbtstczv2oihd5hzsdz/app.bsky.feed.post/3n47hfwoxkk2o",
-      "author": "knickerbacker.bsky.social",
-      "handle": "knickerbacker.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:clxmwmbtstczv2oihd5hzsdz/bafkreiasazolcf5qzcuxdcn7b4ztaudrojbihwg6kk6z2dindjlk6pl6ne",
-      "text": "This only fuels me. I used to dream about a Knicks title and the only tinge of negativity was that I worried about Dolan being redeemed. But he’s somehow come off even worse since it happened. Truly a perfect outcome.",
-      "published_at": "2026-12-09T03:49:16.266Z",
-      "url": "https://bsky.app/profile/did:plc:clxmwmbtstczv2oihd5hzsdz/post/3n47hfwoxkk2o",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 1,
-        "likes": 12
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:clxmwmbtstczv2oihd5hzsdz/post/3n47hfwoxkk2o",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
       "id": "0d11ea883c805553e4ea",
       "type": "social",
       "source": "Bluesky",
@@ -1606,40 +1612,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "c9afc4f28f87b35a34ac",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:xwa273u2xtoaab4lm5ybj2uy/app.bsky.feed.post/3n47cu7ziec2x",
-      "author": "Fred Katz",
-      "handle": "fredkatz.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:xwa273u2xtoaab4lm5ybj2uy/bafkreihuwqnzkph22wzebaorb37pevtt667oe3s3gflqfwvupljbq2ahzu",
-      "text": "Story in the morning on Jalen Brunson, one of basketball's great scorers from floater range, who has uncharacteristically struggled from that area to begin the season.\n\nDiving into why it's happening, what Brunson has to say about it and more.\n\nLook out for it on @theathletic.com.",
-      "published_at": "2026-12-09T02:27:47.101Z",
-      "url": "https://bsky.app/profile/did:plc:xwa273u2xtoaab4lm5ybj2uy/post/3n47cu7ziec2x",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 1,
-        "likes": 10
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:xwa273u2xtoaab4lm5ybj2uy/post/3n47cu7ziec2x",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
     },
     {
       "id": "f1018c894d9b3feeb3cd",
@@ -2362,9 +2334,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/3-ways-knicks-5-game-losing-streak-has-surprised-us-the-most-01m991az62cy",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-09T21:45:19.032Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-08T21:30:46.289Z"
+      "image_status": "available"
     },
     {
       "id": "34f41b1355788ca39c9f",
@@ -3043,9 +3015,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-4-biggest-needs-even-clearer-after-rough-december-start-01m90xvn7wxy",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-09T21:45:19.032Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-08T21:30:46.290Z"
+      "image_status": "available"
     },
     {
       "id": "5b567bb12b7e162eed9c",
@@ -3156,9 +3128,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-kat-contract-situation-just-got-1st-positive-update-weeks-01m8ye6tjbb4",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-09T21:45:19.032Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-08T21:30:46.291Z"
+      "image_status": "available"
     },
     {
       "id": "1919220f4295ff83d0c3",
