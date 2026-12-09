@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-09T00:56:44.127Z",
+  "generated_at": "2026-12-09T01:00:54.161Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 111,
     "game_count": 0,
-    "refresh_duration_ms": 5245,
+    "refresh_duration_ms": 29042,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 0
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -94,28 +95,35 @@
     "images": {
       "available": 100,
       "missing": 11,
-      "article_pages_checked": 0
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-09T00:56:44.127Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "0393ba9c14de780eb67b",
+      "type": "article",
+      "source": "Sports Illustrated",
+      "source_key": "sports_illustrated_knicks",
+      "title": "5 Two-Way Centers Knicks Could Sign for a Breath of Fresh Air",
+      "summary": "The Knicks need center help immediately, and there's a few options out there if they cut one of their current two-way contract players.",
+      "author": "Steven Simineri",
+      "published_at": "2026-12-09T01:00:00.000Z",
+      "url": "https://www.si.com/nba/knicks/onsi/5-two-way-centers-knicks-could-sign-for-breath-fresh-air-01m8z44hrbkq",
+      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_20,w_2252,h_1266/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m9bx1wm88dqxsbycpb.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://www.si.com/nba/knicks/onsi/5-two-way-centers-knicks-could-sign-for-breath-fresh-air-01m8z44hrbkq",
+        "render_mode": "article_preview"
+      },
+      "image_checked_at": "2026-12-09T01:00:53.632Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
     {
       "id": "3bec0a9e5ebaf721158d",
       "type": "social",
@@ -757,7 +765,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 5
+        "likes": 6
       },
       "team": "NYK",
       "presentation": {
@@ -3292,29 +3300,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "cfb7d726a7064900bda6",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "3 Uncomfortable Takeaways We Have From Knicks' Ugly Loss to Bulls",
-      "summary": "The surprise of the Knicks losing to the Bulls was mirrored by several strange developments from the game itself",
-      "author": "Matthew Miranda",
-      "published_at": "2026-12-02T17:00:03.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/3-uncomfortable-takeaways-we-have-knicks-ugly-loss-bulls-01m8vn5we0ja",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_358,w_3433,h_1931/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m8vsw3d5n886ew8ft1.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/3-uncomfortable-takeaways-we-have-knicks-ugly-loss-bulls-01m8vn5we0ja",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-08T18:00:57.571Z"
     },
     {
       "id": "793d3ad9c3a3d1ce07d1",
