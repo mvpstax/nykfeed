@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-09T20:30:43.542Z",
+  "generated_at": "2026-12-09T20:45:19.263Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 109,
+    "item_count": 106,
     "game_count": 0,
-    "refresh_duration_ms": 3636,
+    "refresh_duration_ms": 4399,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -49,8 +49,9 @@
       },
       {
         "source_key": "yahoo_sports_nba",
-        "ok": true,
-        "items": 3
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 404"
       },
       {
         "source_key": "cbs_sports_nba",
@@ -92,27 +93,11 @@
       }
     ],
     "images": {
-      "available": 102,
+      "available": 99,
       "missing": 7,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-09T20:30:43.542Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -713,27 +698,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "888b0bdc72b4563e117c",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Knicks Bulletin: ‘I see them more than I see my kids, unfortunately’",
-      "summary": "Just one more sleep, folks. One more sleep, and the Knicks will either win for the first time since Thanksgiving or prolong their losing skid at least until Saturday evening. Here’s a bit from your favorite New Yorkers. Mike Brown On the message he gave his players amid the five-game losing streak: “Focus on and […]",
-      "author": null,
-      "published_at": "2026-12-09T15:31:22.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-see-them-more-153122841.html",
-      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/4999c6e5de1771119f6e60f51bbf56bc.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-see-them-more-153122841.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "b3cb8526bcd8fb37795f",
       "type": "social",
       "source": "Bluesky",
@@ -769,28 +733,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "9686e9ad3e1d2ba39ce6",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Jalen Brunson named TIME's 2026 Athlete of the Year after helping Knicks end 53-year NBA title drought",
-      "summary": "Brunson continually delivered in the clutch during the Knicks' run to the 2026 NBA title.",
-      "author": "Sean Leahy",
-      "published_at": "2026-12-09T15:19:32.000Z",
-      "url": "https://sports.yahoo.com/nba/article/jalen-brunson-named-times-2026-athlete-of-the-year-after-helping-knicks-end-53-year-nba-title-drought-151932910.html",
-      "image_url": "https://s.yimg.com/lo/mysterio/api/1c7566639384b694ff1ef998d96f2cf847c308ba5b431c00259e6bfa1c3f1667/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-08%2F09d9671d-376c-432c-9832-265dce8cf00d",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/article/jalen-brunson-named-times-2026-athlete-of-the-year-after-helping-knicks-end-53-year-nba-title-drought-151932910.html"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-09T15:30:25.230Z"
-    },
-    {
       "id": "5fe921613afdb0ba050b",
       "type": "social",
       "source": "Bluesky",
@@ -810,7 +752,7 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 0,
+        "replies": 1,
         "reposts": 2,
         "likes": 31
       },
@@ -1208,27 +1150,6 @@
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
-    },
-    {
-      "id": "f354154a353f65f92814",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "NBA power rankings: Knicks, other established powers struggling early",
-      "summary": "The Knicks are playing disjointed basketball, losing five straight games. How far did defending champs slide in USA TODAY Sports' NBA power rankings?",
-      "author": null,
-      "published_at": "2026-12-09T12:49:56.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/nba-power-rankings-knicks-other-124956482.html",
-      "image_url": "https://media.zenfs.com/en/usa_today_sports_articles_558/8cd20b50d9fa9db5efd5a0704b62725e.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/nba-power-rankings-knicks-other-124956482.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "f964550f82192e98a363",
