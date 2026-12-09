@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-09T17:45:51.346Z",
+  "generated_at": "2026-12-09T18:00:29.685Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 117,
+    "item_count": 112,
     "game_count": 0,
-    "refresh_duration_ms": 2563,
+    "refresh_duration_ms": 5982,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,8 +28,9 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -44,7 +45,7 @@
       {
         "source_key": "espn",
         "ok": true,
-        "items": 41
+        "items": 40
       },
       {
         "source_key": "yahoo_sports_nba",
@@ -91,30 +92,72 @@
       }
     ],
     "images": {
-      "available": 109,
+      "available": 104,
       "missing": 8,
-      "article_pages_checked": 2
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-09T17:45:51.346Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "24a0f10628e05eaf4a6c",
+      "type": "article",
+      "source": "Sports Illustrated",
+      "source_key": "sports_illustrated_knicks",
+      "title": "Mason Plumlee Release News Hits Knicks' Desk at the Perfect Time",
+      "summary": "In need of quality bigs willing to play that role, the recently released Mason Plumlee might be an option for the Knicks.",
+      "author": "Matthew Miranda",
+      "published_at": "2026-12-09T18:00:00.000Z",
+      "url": "https://www.si.com/nba/knicks/onsi/mason-plumlee-release-news-hits-knicks-desk-perfect-time-01m9dtp3bxz0",
+      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_4810,h_2705/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m9dynwnfhj12fxyfm3.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://www.si.com/nba/knicks/onsi/mason-plumlee-release-news-hits-knicks-desk-perfect-time-01m9dtp3bxz0",
+        "render_mode": "article_preview"
+      },
+      "image_checked_at": "2026-12-09T18:00:29.372Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
+      "id": "f2b808e8ee552ee20118",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:gd677zpjocmq33b4scpqigk2/app.bsky.feed.post/3n4aww3wcfk2d",
+      "author": "Shane Cleveland Stan",
+      "handle": "johnokillens.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:gd677zpjocmq33b4scpqigk2/bafkreidtm35r4wwik6qpkhtuo55vzhc2lnnqefwvyswloowesfx5olhldm",
+      "text": "NFN, but that she’s a fan of #Drumpf supporter #JamesDolan’s \n #NYKnicks isn’t surprising.😂🤣😂\n\nwww.nytimes.com/athletic/784...",
+      "published_at": "2026-12-09T17:59:24.486Z",
+      "url": "https://bsky.app/profile/did:plc:gd677zpjocmq33b4scpqigk2/post/3n4aww3wcfk2d",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:gd677zpjocmq33b4scpqigk2/bafkreia7hs57tslb7odcb3r6bvayknyt42styibu6hbxmpopddnv77sak4",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:gd677zpjocmq33b4scpqigk2/post/3n4aww3wcfk2d",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "5a7259776330007c0857",
       "type": "social",
@@ -137,7 +180,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 3,
-        "likes": 2
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -175,7 +218,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 1
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -230,7 +273,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 3
+        "likes": 4
       },
       "team": "NYK",
       "presentation": {
@@ -300,7 +343,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 3
+        "likes": 4
       },
       "team": "NYK",
       "presentation": {
@@ -390,7 +433,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 3
+        "likes": 4
       },
       "team": "NYK",
       "presentation": {
@@ -447,7 +490,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 2,
-        "likes": 26
+        "likes": 27
       },
       "team": "NYK",
       "presentation": {
@@ -595,7 +638,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 2,
-        "likes": 5
+        "likes": 6
       },
       "team": "NYK",
       "presentation": {
@@ -919,27 +962,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n4abduf6e32u",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "361716410e8a3e548489",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "The Top 10 Moments of 2026",
-      "summary": "I needed to put a smile on my face.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-09T10:02:00.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/the-top-10-moments-of-2026",
-      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/a259e26b-b3cd-481b-8ace-b878d1468cf5_680x482.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/the-top-10-moments-of-2026"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1666,41 +1688,6 @@
       "image_status": "not_provided"
     },
     {
-      "id": "7c1159ca137c1358614a",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:rxyiusciuniq4bcggehjmxvg/app.bsky.feed.post/3n46gqohgfc2o",
-      "author": "Omar Zahran",
-      "handle": "omarzahran.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:rxyiusciuniq4bcggehjmxvg/bafkreifch3thfls64d6coznlndbl5llwg43dzccfrm7v6654rz3767br4e",
-      "text": "The Knicks have had a rocky start to their title defense, and it has prompted some to call last year's title a fluke. In my latest for Knicks Fan TV, I wrote about title defenses, the parity era, and the parallels to previous champs in this era 👇\n\nknicksfantv.beehiiv.com/p/the-myth-o...",
-      "published_at": "2026-12-08T18:04:43.246Z",
-      "url": "https://bsky.app/profile/did:plc:rxyiusciuniq4bcggehjmxvg/post/3n46gqohgfc2o",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:rxyiusciuniq4bcggehjmxvg/bafkreiceyxfcnq2tlkwint5odcjyiw4equfar5eg6mrtnnsddovjqwi2pe",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 2
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:rxyiusciuniq4bcggehjmxvg/post/3n46gqohgfc2o",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "d698b199a3c60c9356bb",
       "type": "article",
       "source": "Hoops Rumors",
@@ -1718,9 +1705,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-barnes-knicks-nets-sixers.html"
       },
-      "image_checked_at": "2026-12-09T17:45:26.900Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-09T17:45:26.900Z"
     },
     {
       "id": "3d5aa17ee16ea022eee6",
@@ -1870,27 +1857,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-09T15:00:33.339Z"
-    },
-    {
-      "id": "a0cabab6a2164123200a",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "The How & The Why",
-      "summary": "With the Knicks hovering around .500 and looking as blah as ever, what questions should we really be asking?",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-08T10:01:54.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/the-how-and-the-why",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!DavF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHY85itiXoAA_ZI7.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/the-how-and-the-why"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "87d323718c17daf2b826",
@@ -2521,30 +2487,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "7144edb4ac1c3e23fb44",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Rock Bottom?*",
-      "summary": "No, but for real this time. Like, really for real.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-07T10:02:34.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!7vFp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHY59cZXWoAA3pOb.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678"
-      },
-      "also_reported_by": [
-        "Knicks Film School"
-      ],
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "4c947f47a0039ca10dca",
       "type": "article",
       "source": "Sports Illustrated",
@@ -3067,9 +3009,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/3-things-weve-learned-about-knicks-their-10-losses-this-year-01m90v3a7kx1",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-09T17:45:26.900Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-09T17:45:26.900Z"
     },
     {
       "id": "492aeb9e960a5cfa74d7",
@@ -3093,27 +3035,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-09T13:00:24.409Z"
-    },
-    {
-      "id": "56e76c33630aeef3be79",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Friday Subscriber Chat",
-      "summary": "Plus five stats that I don’t like.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-04T10:02:04.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-dad",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-dad"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "e0ff46a061d59706f608",
@@ -3401,29 +3322,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "b29021e302cd506077b9",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "Mohamed Diawara’s Latest Showing Could Be the Start of Knicks Change",
-      "summary": "Mohamed Diawara delivered his best game of the season against the Bulls, potentially giving Mike Brown and the Knicks another reason to reduce Pacome Dadiet's role.",
-      "author": "Kento Kato",
-      "published_at": "2026-12-02T20:00:00.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/mohamed-diawara-latest-showing-could-be-start-knicks-change-01m8sfpnvkh1",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_15,w_3417,h_1922/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m8vzp2rn767hkvy3c0.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/mohamed-diawara-latest-showing-could-be-start-knicks-change-01m8sfpnvkh1",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-08T20:45:21.549Z"
-    },
-    {
       "id": "2f3d55e91a58bac68f36",
       "type": "article",
       "source": "Hoops Rumors",
@@ -3444,27 +3342,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-08T20:45:21.550Z"
-    },
-    {
-      "id": "8ce61863f2d9cb4ddd4f",
-      "type": "article",
-      "source": "Hoops Rumors",
-      "source_key": "hoops_rumors",
-      "title": "Daniels, Wemby Recognized As Defensive Players Of The Month",
-      "summary": "Hawks guard Dyson Daniels and Spurs big man Victor Wembanyama have been named the NBA’s Defensive Players of the Month for the Eastern Conference and Western Conference, respectively, the league announced today (via Twitter). The awards are for games played in October and November. Daniels, who was the Defensive Player of the Year runner-up in […]",
-      "author": "Luke Adams",
-      "published_at": "2026-12-02T17:50:09.000Z",
-      "url": "https://www.hoopsrumors.com/2026/12/daniels-wemby-recognized-as-defensive-players-of-the-month.html",
-      "image_url": "https://www.hoopsrumors.com/files/2026/12/Dyson-Daniels-Atlanta-Hawks-216x300.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.hoopsrumors.com/2026/12/daniels-wemby-recognized-as-defensive-players-of-the-month.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     }
   ],
   "clusters": []
