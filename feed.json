@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-09T16:30:58.965Z",
+  "generated_at": "2026-12-09T16:45:23.655Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 117,
+    "item_count": 112,
     "game_count": 0,
-    "refresh_duration_ms": 3270,
+    "refresh_duration_ms": 6077,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,8 +28,9 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -49,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 5
+        "items": 4
       },
       {
         "source_key": "cbs_sports_nba",
@@ -91,27 +92,11 @@
       }
     ],
     "images": {
-      "available": 109,
+      "available": 104,
       "missing": 8,
-      "article_pages_checked": 0
+      "article_pages_checked": 2
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-09T16:30:58.965Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -536,7 +521,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 2,
-        "likes": 12
+        "likes": 13
       },
       "team": "NYK",
       "presentation": {
@@ -769,27 +754,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n4abduf6e32u",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "361716410e8a3e548489",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "The Top 10 Moments of 2026",
-      "summary": "I needed to put a smile on my face.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-09T10:02:00.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/the-top-10-moments-of-2026",
-      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/a259e26b-b3cd-481b-8ace-b878d1468cf5_680x482.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/the-top-10-moments-of-2026"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1245,27 +1209,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n472nhcbjx2s",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "a8bcdb29311d86c1911b",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "You’re a mean one, Mr. Dolan",
-      "summary": "The Knicks are Whoville and their owner is the Grinch, looking to ruin what’s been a year of jubilation.",
-      "author": null,
-      "published_at": "2026-12-08T23:01:20.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/mean-one-mr-dolan-230120032.html",
-      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/2282b9bd49a275e65dd9a99b2a2c57d0.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/mean-one-mr-dolan-230120032.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1851,27 +1794,6 @@
       "image_checked_at": "2026-12-09T15:00:33.339Z"
     },
     {
-      "id": "a0cabab6a2164123200a",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "The How & The Why",
-      "summary": "With the Knicks hovering around .500 and looking as blah as ever, what questions should we really be asking?",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-08T10:01:54.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/the-how-and-the-why",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!DavF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHY85itiXoAA_ZI7.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/the-how-and-the-why"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "87d323718c17daf2b826",
       "type": "social",
       "source": "Bluesky",
@@ -2453,9 +2375,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/3-winners-3-losers-knicks-loss-wizards-01m98hj4pn2k",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-09T16:45:23.085Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-08T16:45:20.110Z"
+      "image_status": "available"
     },
     {
       "id": "9283bcb1ce74eb697593",
@@ -2496,30 +2418,6 @@
         "fallback": "external_browser",
         "url": "https://www.cbssports.com/nba/news/ranking-nba-biggest-winners-losers-of-the-week-knicks-nuggets-grizzlies-rockets-dec-7/"
       },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "7144edb4ac1c3e23fb44",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Rock Bottom?*",
-      "summary": "No, but for real this time. Like, really for real.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-07T10:02:34.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!7vFp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHY59cZXWoAA3pOb.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678"
-      },
-      "also_reported_by": [
-        "Knicks Film School"
-      ],
       "image_status": "available",
       "image_source": "source_feed"
     },
@@ -3109,27 +3007,6 @@
       "image_checked_at": "2026-12-09T13:00:24.409Z"
     },
     {
-      "id": "56e76c33630aeef3be79",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Friday Subscriber Chat",
-      "summary": "Plus five stats that I don’t like.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-04T10:02:04.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-dad",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-dad"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "e0ff46a061d59706f608",
       "type": "article",
       "source": "ESPN",
@@ -3259,9 +3136,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/2-winners-5-losers-from-knicks-jarring-loss-last-place-bucks-01m8y4tmpr2m",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-09T16:45:23.086Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-08T16:45:20.111Z"
+      "image_status": "available"
     },
     {
       "id": "40c21240ee5ddeeb87f4",
