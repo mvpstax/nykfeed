@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-09T17:15:53.664Z",
+  "generated_at": "2026-12-09T17:30:46.627Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 112,
     "game_count": 0,
-    "refresh_duration_ms": 4746,
+    "refresh_duration_ms": 28304,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 0
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,30 +93,48 @@
       }
     ],
     "images": {
-      "available": 104,
-      "missing": 8,
-      "article_pages_checked": 0
+      "available": 103,
+      "missing": 9,
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-09T17:15:53.664Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "89d01dbc52a304e366f8",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:4ffkssyk53eltidkfivpuzrz/app.bsky.feed.post/3n4aunomw722c",
+      "author": "Lori 💙🧡 Knicks in 5 🏆🗽",
+      "handle": "nylori.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:4ffkssyk53eltidkfivpuzrz/bafkreieqgnevjcblanoyjh6eu453aiz63eu7eyykni3yudebdpbdfxxt5a",
+      "text": "Ain’t no one care what Screaming A. Myth has to say. Stop giving him a platform. #KnicksSky",
+      "published_at": "2026-12-09T17:18:54.627Z",
+      "url": "https://bsky.app/profile/did:plc:4ffkssyk53eltidkfivpuzrz/post/3n4aunomw722c",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:4ffkssyk53eltidkfivpuzrz/post/3n4aunomw722c",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
     {
       "id": "ad66c076a72174b89154",
       "type": "social",
@@ -138,7 +157,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 1
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -311,7 +330,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 1
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -751,9 +770,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 1,
+        "replies": 2,
         "reposts": 0,
-        "likes": 2
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -1484,7 +1503,7 @@
       "engagement": {
         "replies": 2,
         "reposts": 5,
-        "likes": 8
+        "likes": 9
       },
       "team": "NYK",
       "presentation": {
@@ -1711,41 +1730,6 @@
         "embed_attempt": false,
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n46dblrbzb2v",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "b48b8d5a07de61efcbef",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:xwa273u2xtoaab4lm5ybj2uy/app.bsky.feed.post/3n46d3hvwt2m3",
-      "author": "Fred Katz",
-      "handle": "fredkatz.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:xwa273u2xtoaab4lm5ybj2uy/bafkreihuwqnzkph22wzebaorb37pevtt667oe3s3gflqfwvupljbq2ahzu",
-      "text": "Got together with @jledwardsiii.bsky.social for a 20(ish) game check-in on the 12-11 Knicks, in which we discuss the losing streak, possible trades and more.\n\nStory: www.nytimes.com/athletic/784...",
-      "published_at": "2026-12-08T16:59:10.516Z",
-      "url": "https://bsky.app/profile/did:plc:xwa273u2xtoaab4lm5ybj2uy/post/3n46d3hvwt2m3",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:xwa273u2xtoaab4lm5ybj2uy/bafkreibrfs63t5sqynksrskqpnqr3us4flnvj2gefal6rbpndpajkwmppu",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 3
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:xwa273u2xtoaab4lm5ybj2uy/post/3n46d3hvwt2m3",
         "render_mode": "native_social_card"
       },
       "image_status": "available",
@@ -2903,9 +2887,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/3-unique-challenges-knicks-will-face-rest-december-01m92054rszk",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-09T17:30:46.547Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-08T17:15:42.853Z"
+      "image_status": "available"
     },
     {
       "id": "9cbbb7510e81658f9446",
