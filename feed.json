@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-10T03:36:54.146Z",
+  "generated_at": "2026-12-10T03:45:42.166Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 113,
+    "item_count": 111,
     "game_count": 0,
-    "refresh_duration_ms": 6217,
+    "refresh_duration_ms": 27872,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 0
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -71,7 +72,7 @@
       {
         "source_key": "bluesky_knicks_feed",
         "ok": true,
-        "items": 27
+        "items": 26
       },
       {
         "source_key": "bluesky_courtside_knicks",
@@ -92,30 +93,49 @@
       }
     ],
     "images": {
-      "available": 108,
-      "missing": 5,
-      "article_pages_checked": 0
+      "available": 107,
+      "missing": 4,
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-10T03:36:54.146Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "9966121d540b3a7d2007",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:ck7aajho5ziqo6lrs64rm4oc/app.bsky.feed.post/3n4bx66rwbp22",
+      "author": "New York Post ",
+      "handle": "nypost.com",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreidiskj7ofw6y7wdvzqtkt4woyd35sgapyfxkl53nmd7okjbsfcdpm",
+      "text": "Knicks' Miles McBride itching for more minutes as he gets back into form after surgery",
+      "published_at": "2026-12-10T03:36:35.446Z",
+      "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n4bx66rwbp22",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreihnf2j4avoswxk34ofxd6yxrafkotlhpsykmdin7wxo42ncabu2te",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n4bx66rwbp22",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "0bff976aa19c96f41e1e",
       "type": "social",
@@ -1791,78 +1811,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "2dd69fa992bfd9f2365f",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:w4rbb3ujmqyqpowtyl7d7zii/app.bsky.feed.post/3n4aih43lec26",
-      "author": "Knicks Numbers",
-      "handle": "knicksnumbers.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:w4rbb3ujmqyqpowtyl7d7zii/bafkreidkdfztt6s4fyhts6vzrp3oh2u726m2m7hfnihqp6aqs7n7hlhwtu",
-      "text": "On Dec 9, 1989, the Knicks dismantled Boston 124-92 at MSG! A +32 rivalry beatdown stands as New York's signature win on this date. Clyde the Calculator breaks down the numbers for Knicks Nerds! #Knicks #NewYorkForever",
-      "published_at": "2026-12-09T13:40:28.957Z",
-      "url": "https://bsky.app/profile/did:plc:w4rbb3ujmqyqpowtyl7d7zii/post/3n4aih43lec26",
-      "image_url": "https://video.bsky.app/watch/did%3Aplc%3Aw4rbb3ujmqyqpowtyl7d7zii/bafkreidcxetnrs5yyjg6yvtliqpydxolbwfof7tkzwgjsmdy6feolpqk74/thumbnail.jpg",
-      "video_url": "https://video.bsky.app/watch/did%3Aplc%3Aw4rbb3ujmqyqpowtyl7d7zii/bafkreidcxetnrs5yyjg6yvtliqpydxolbwfof7tkzwgjsmdy6feolpqk74/playlist.m3u8",
-      "video_type": "application/vnd.apple.mpegurl",
-      "video_poster_url": "https://video.bsky.app/watch/did%3Aplc%3Aw4rbb3ujmqyqpowtyl7d7zii/bafkreidcxetnrs5yyjg6yvtliqpydxolbwfof7tkzwgjsmdy6feolpqk74/thumbnail.jpg",
-      "video_alt": null,
-      "video_aspect_ratio": {
-        "height": 1350,
-        "width": 1080
-      },
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:w4rbb3ujmqyqpowtyl7d7zii/post/3n4aih43lec26",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "5db3b768c8a8906a5a15",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:uwunrc4me5vby6eef4xymwbh/app.bsky.feed.post/3n4aholhwzk27",
-      "author": "🏆Knicks Forever🏆",
-      "handle": "wildstreet.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:uwunrc4me5vby6eef4xymwbh/bafkreihgu3g4vm3s5tnv7aexgok7tpumbozp3zbinbzeyeq5yo7hdomewe",
-      "text": "The SAS coon train is NEVER late #knickssky",
-      "published_at": "2026-12-09T13:26:46.228Z",
-      "url": "https://bsky.app/profile/did:plc:uwunrc4me5vby6eef4xymwbh/post/3n4aholhwzk27",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 2,
-        "reposts": 0,
-        "likes": 4
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:uwunrc4me5vby6eef4xymwbh/post/3n4aholhwzk27",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
       "id": "f354154a353f65f92814",
       "type": "article",
       "source": "Yahoo Sports",
@@ -2953,9 +2901,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/3-things-knicks-box-score-vs-wizards-won-t-tell-you-01m975r7k6vc",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-10T03:45:42.093Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-09T03:30:45.104Z"
+      "image_status": "available"
     },
     {
       "id": "01a3938aba05a903c0e5",
@@ -3382,27 +3330,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-09T05:00:52.637Z"
-    },
-    {
-      "id": "1d68cc19fbbc0cfcd7ca",
-      "type": "article",
-      "source": "ESPN",
-      "source_key": "espn",
-      "title": "New York Knicks vs. Milwaukee Bucks: Game Highlights",
-      "summary": "New York Knicks vs. Milwaukee Bucks: Game Highlights",
-      "author": null,
-      "published_at": "2026-12-03T03:44:28.000Z",
-      "url": "https://www.espn.com/video/clip/_/id/50671599/game-highlights",
-      "image_url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1203/a956f3c4-41c7-4fa6-8b97-4fac6407f3f3/a956f3c4-41c7-4fa6-8b97-4fac6407f3f3.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.espn.com/video/clip/_/id/50671599/game-highlights"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     }
   ],
   "clusters": []
