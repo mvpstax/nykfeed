@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-10T15:30:50.328Z",
+  "generated_at": "2026-12-10T15:45:43.833Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,12 +19,12 @@
   "meta": {
     "item_count": 109,
     "game_count": 0,
-    "refresh_duration_ms": 3598,
+    "refresh_duration_ms": 27551,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
         "ok": true,
-        "items": 21
+        "items": 20
       },
       {
         "source_key": "knicks_film_school",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 0
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -94,28 +95,33 @@
     "images": {
       "available": 105,
       "missing": 4,
-      "article_pages_checked": 1
+      "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-10T15:30:50.328Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "29f24d6fe305262e9b27",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Amick: Knicks’ McBride ‘Widely Known To Be Available’",
+      "summary": "As trade season approaches, Knicks guard Miles McBride is “widely known to be available,” Sam Amick of The Athletic writes, citing league sources. McBride has been an important second-unit contributor in New York for the last several seasons. While his 2025/26 campaign was shortened by core muscle surgery, he put up the best numbers of […]",
+      "author": "Luke Adams",
+      "published_at": "2026-12-10T15:40:43.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/amick-knicks-mcbride-widely-known-to-be-available.html",
+      "image_url": "https://www.hoopsrumors.com/files/2026/10/Miles-McBride-vert-200x300.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/amick-knicks-mcbride-widely-known-to-be-available.html"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "81cc80214c8e291d846d",
       "type": "social",
@@ -1887,9 +1893,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/and-ones-franchise-valuations-vegas-injuries-bal.html"
       },
-      "image_checked_at": "2026-12-10T15:30:21.424Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-10T15:30:21.424Z"
     },
     {
       "id": "1eeba48d9f05f26579e3",
@@ -3292,29 +3298,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-09T21:45:19.032Z"
-    },
-    {
-      "id": "339b7922c2bdde89ee57",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "3 Questions We Have Following Knicks’ Deflating Defeat vs. Bucks",
-      "summary": "A 114-103 loss in Milwaukee is as good a time as any to ask \"What is going on with the Knicks?\" We examine here.",
-      "author": "Matthew Miranda",
-      "published_at": "2026-12-03T19:00:00.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/3-questions-we-have-following-knicks-deflating-defeat-vs-bucks-01m8yb6fav9v",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_305,w_8185,h_4604/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m8yj8gwza86y60pjcv.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/3-questions-we-have-following-knicks-deflating-defeat-vs-bucks-01m8yb6fav9v",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-09T19:45:21.054Z"
     }
   ],
   "clusters": []
