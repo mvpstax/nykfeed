@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-10T07:15:47.105Z",
+  "generated_at": "2026-12-10T07:30:45.131Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 109,
+    "item_count": 107,
     "game_count": 0,
-    "refresh_duration_ms": 7594,
+    "refresh_duration_ms": 27956,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -40,7 +40,7 @@
       {
         "source_key": "realgm",
         "ok": true,
-        "items": 4
+        "items": 2
       },
       {
         "source_key": "espn",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 0
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,27 +93,11 @@
       }
     ],
     "images": {
-      "available": 105,
+      "available": 103,
       "missing": 4,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-10T07:15:47.105Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -1225,7 +1210,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 6,
-        "likes": 14
+        "likes": 15
       },
       "team": "NYK",
       "presentation": {
@@ -2765,48 +2750,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n444xtk3ss2z",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "65c0f1ee0ab8545eba08",
-      "type": "article",
-      "source": "RealGM",
-      "source_key": "realgm",
-      "title": "NBA Net Rating (Week 7): Heat Continue Climb After Slow Start",
-      "summary": "The San Antonio Spurs continue to hold at No. 1 in Net Rating ahead of the Houston Rockets (9.6) and Minnesota Timberwolves Timberwolves (9.3). However, the Spurs dropped from 11.5 to 10.5 since Week 6. The Utah Jazz (+1.8, from -7.1 to -5.3) and L.A. Clippers (+1.2, from -6.9 to -5.7) saw positive movement toward the bottom, while the Portland Trail Blazers (7.1 to 5.5, -1.6), Knicks (4.7 to 3.1, -1.6) and Grizzlies (8.5 to 7.5, -1.0) joined the Spurs in having notable drops. The Knicks are currently on a five-game losing streak. NBA Net Rating (Week 7) 1. Spurs: 10.5 2. Rockets: 9.6 3. Timberwolves: 9.3 4. Celtics: 8.7 5. Grizzlies: 7.5 6. Lakers: 5.7 7. Trail Blazers: 5.5 8. Pistons: 5.1 9. Hawks: 3.3 10. Knicks: 3.1 11. Thunder: 1.7 12. 76ers: 1.7 13. Heat: 1.4 14. Raptors: 0.9 15. Nuggets: -0.4 16. Cavaliers: -0.7 17. Mavericks: -0.8 18. Warriors: -0.9 19. Magic: -1.5 20. Suns: -1.8 21. Pacers: -2.7 22. Jazz: -5.3 23. Bulls: -5.4 24. Clippers: -5.7 25. Wizards: -6.4 26. Pelicans: -6.5 27. Nets: -7.8 28. Hornets: -8.6 29. Bucks: -9.6 30. Kings: -13.2",
-      "author": null,
-      "published_at": "2026-12-07T19:44:20.000Z",
-      "url": "https://basketball.realgm.com/wiretap/288636/NBA-Net-Rating-Week-7-Heat-Continue-Climb-After-Slow-Start",
-      "image_url": "https://basketball.realgm.com/images/nba/4.2/wiretap/photos/2006/Antetokounmpo_Giannis_mia_261009.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://basketball.realgm.com/wiretap/288636/NBA-Net-Rating-Week-7-Heat-Continue-Climb-After-Slow-Start"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "daa0b9e6205046a482b3",
-      "type": "article",
-      "source": "RealGM",
-      "source_key": "realgm",
-      "title": "NBA PER (Week 7): Zion Williamson Jumps Up To No. 12, Wembanyama Remains Over 36.0",
-      "summary": "Victor Wembanyama (36.7) and Stephen Curry (33.3) continue hold the top two spots in Player Efficiency Rating after the seventh week of the season. Zion Williamson made the biggest PER jump from last week (+0.8, from 22.4 to 23.2), while Bam Adebayo (-0.7, from 21.8 to 21.1) and Karl-Anthony Towns (-0.5, from 24.4 to 23.9) posted dips. Donovan Clingan enters the top 20 at #20 (20.8), pushing out Ty Jerome (previously #18 at 21.4). NBA PER (Week 7) 1. Victor Wembanyama: 36.7 2. Stephen Curry: 33.3 3. Giannis Antetokounmpo: 29.2 4. Luka Doncic: 27.2 5. Alperen Sengun: 26.0 6. Shai Gilgeous-Alexander: 25.9 7. Nikola Jokic: 25.6 8. Anthony Davis: 25.1 9. Cooper Flagg: 24.3 10. Karl-Anthony Towns: 23.9 11. Scottie Barnes: 23.2 12. Zion Williamson: 23.2 13. Jamal Murray: 22.9 14. Deni Avdija: 22.3 15. Jayson Tatum: 21.6 16. Cade Cunningham: 21.6 17. Cam Spencer: 21.2 18. Bam Adebayo: 21.1 19. Donovan Mitchell: 20.9 20. Donovan Clingan: 20.8",
-      "author": null,
-      "published_at": "2026-12-07T19:35:04.000Z",
-      "url": "https://basketball.realgm.com/wiretap/288635/NBA-PER-Week-7-Zion-Williamson-Jumps-Up-To-No-12-Wembanyama-Remains-Over-360",
-      "image_url": "https://basketball.realgm.com/images/nba/4.2/wiretap/photos/2006/Williamson_Zion_nop_240325.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://basketball.realgm.com/wiretap/288635/NBA-PER-Week-7-Zion-Williamson-Jumps-Up-To-No-12-Wembanyama-Remains-Over-360"
       },
       "image_status": "available",
       "image_source": "source_feed"
