@@ -1,12 +1,38 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T17:11:47.997Z",
-  "source": "Highlightly",
+  "generated_at": "2026-12-11T21:31:30.788Z",
+  "converted_at": "2026-12-11T21:31:30.788Z",
+  "source": "ESPN",
   "game_id": "espn:401910094",
-  "match_id": 1724703,
+  "archive_game_id": "espn:401910094",
+  "match_id": null,
   "odds_type": "prematch",
   "price_format": "decimal",
-  "status": "unavailable",
-  "reason": "The odds provider rejected access. Check the GitHub secret and your Highlightly plan.",
-  "bookmakers": []
+  "status": "available",
+  "reason": null,
+  "bookmakers": [
+    {
+      "id": "espn:100",
+      "name": "DraftKings (ESPN)",
+      "markets": [
+        {
+          "market": "Spread -2.5/+2.5",
+          "values": []
+        },
+        {
+          "market": "Totals 225.5",
+          "values": []
+        },
+        {
+          "market": "Moneyline",
+          "values": [
+            {
+              "value": "Away",
+              "odd": 2.15
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
