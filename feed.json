@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T05:30:45.905Z",
+  "generated_at": "2026-12-11T05:45:22.452Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 117,
+    "item_count": 118,
     "game_count": 0,
-    "refresh_duration_ms": 4433,
+    "refresh_duration_ms": 6436,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 5
+        "items": 6
       },
       {
         "source_key": "cbs_sports_nba",
@@ -92,30 +92,49 @@
       }
     ],
     "images": {
-      "available": 102,
+      "available": 103,
       "missing": 15,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-11T05:30:45.905Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "901d070736cab8aef789",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:2e2ccgbatxsuj6tojncotybe/app.bsky.feed.post/3n4enz6kv3k2q",
+      "author": "KnicksVerse",
+      "handle": "knicksverse.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:2e2ccgbatxsuj6tojncotybe/bafkreifsfc5j4xlnpe2fyc5632qzqg5ntyp46iufdfxuzpllsgz5ppguvi",
+      "text": "🏀🔥 KNICKS RECAP! 🔥🏀\n\nKAT SPARKS KNICKS COMEBACK WIN! | #Knicks vs Hornets Postgame Recap \n\nWATCH NOW!\nyoutu.be/vok0DrkFxdU?...",
+      "published_at": "2026-12-11T05:30:43.198Z",
+      "url": "https://bsky.app/profile/did:plc:2e2ccgbatxsuj6tojncotybe/post/3n4enz6kv3k2q",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:2e2ccgbatxsuj6tojncotybe/bafkreihkmhajx3eug2k6vtqfbnos7jrftrdegzevbvpng7pa7ayq5sdpde",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:2e2ccgbatxsuj6tojncotybe/post/3n4enz6kv3k2q",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "39bc632e619c79c98678",
       "type": "social",
@@ -335,6 +354,27 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:zboiz63swilxlltwv3i6yyro/post/3n4egzq7fcs2s",
         "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "45b4b1ca283377a445a7",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Knicks 114, Hornets 103: Scenes from a big fourth quarter to avoid a full-blown crisis",
+      "summary": "KAT leads a fourth-quarter revival to snap New York’s five-game skid.",
+      "author": null,
+      "published_at": "2026-12-11T03:24:58.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-114-hornets-103-scenes-032458131.html",
+      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/fc07cc017cb66c420c86269bc0f9fd4f.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/knicks-114-hornets-103-scenes-032458131.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1213,41 +1253,6 @@
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
-    },
-    {
-      "id": "a4360e9f90b1c3155b69",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:6zqqutzxhjnanhcpgntgrzne/app.bsky.feed.post/3n4eed6q7vs2q",
-      "author": "Dookie Shatsworth",
-      "handle": "dookieshatsworth.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:6zqqutzxhjnanhcpgntgrzne/bafkreiato4sywpv762ideurjronq72epvphdaw67goerqi2bncvumild64",
-      "text": "Now if the Knicks can take those last 7 minutes of the 4th quarter and do that for an entire game, that would be great",
-      "published_at": "2026-12-11T02:37:21.497Z",
-      "url": "https://bsky.app/profile/did:plc:6zqqutzxhjnanhcpgntgrzne/post/3n4eed6q7vs2q",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6zqqutzxhjnanhcpgntgrzne/bafkreif4qerw6grobpstxyuy65n3solheeu3bz55cvwtddpxi22rgptqr4",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:6zqqutzxhjnanhcpgntgrzne/post/3n4eed6q7vs2q",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "b73379dbe588556c931e",
