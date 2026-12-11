@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T14:15:40.691Z",
+  "generated_at": "2026-12-11T14:30:50.728Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 116,
     "game_count": 0,
-    "refresh_duration_ms": 4616,
+    "refresh_duration_ms": 29634,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 0
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -94,25 +95,9 @@
     "images": {
       "available": 103,
       "missing": 13,
-      "article_pages_checked": 3
+      "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-11T14:15:40.691Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -136,9 +121,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 1,
+        "replies": 2,
         "reposts": 0,
-        "likes": 6
+        "likes": 7
       },
       "team": "NYK",
       "presentation": {
@@ -262,9 +247,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 19
+        "replies": 1,
+        "reposts": 1,
+        "likes": 21
       },
       "team": "NYK",
       "presentation": {
@@ -586,7 +571,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 1,
-        "likes": 5
+        "likes": 6
       },
       "team": "NYK",
       "presentation": {
@@ -3436,9 +3421,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-andre-drummond-return-tease-carries-new-weight-to-it-01m91cag4kr2",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-11T14:15:19.821Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-11T14:15:19.821Z"
     },
     {
       "id": "02fc3e9f6db3b26149f4",
@@ -3459,9 +3444,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-4-biggest-needs-even-clearer-after-rough-december-start-01m90xvn7wxy",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-11T14:15:19.821Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-11T14:15:19.821Z"
     },
     {
       "id": "5b567bb12b7e162eed9c",
@@ -3482,9 +3467,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/3-things-weve-learned-about-knicks-their-10-losses-this-year-01m90v3a7kx1",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-11T14:15:19.822Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-11T14:15:19.822Z"
     }
   ],
   "clusters": []
