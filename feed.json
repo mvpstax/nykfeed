@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T07:16:23.170Z",
+  "generated_at": "2026-12-11T07:30:27.138Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 120,
+    "item_count": 118,
     "game_count": 0,
-    "refresh_duration_ms": 27850,
+    "refresh_duration_ms": 5562,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,8 +28,9 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -39,7 +40,7 @@
       {
         "source_key": "realgm",
         "ok": true,
-        "items": 5
+        "items": 6
       },
       {
         "source_key": "espn",
@@ -58,9 +59,8 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": false,
-        "items": 0,
-        "error": "This operation was aborted"
+        "ok": true,
+        "items": 0
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,27 +92,11 @@
       }
     ],
     "images": {
-      "available": 105,
+      "available": 103,
       "missing": 15,
-      "article_pages_checked": 0
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-11T07:16:23.170Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -168,6 +152,27 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:2e2ccgbatxsuj6tojncotybe/post/3n4enz6kv3k2q",
         "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "bec7cc2ed46af285b0a2",
+      "type": "article",
+      "source": "RealGM",
+      "source_key": "realgm",
+      "title": "Nets Trade Michael Porter Jr., Terance Mann, Draft Picks To Pelicans For Trey Murphy III, Jordan Poole",
+      "summary": "The Brooklyn Nets traded Michael Porter Jr., Terance Mann, two first-round picks and two second-round picks to the New Orleans Pelicans for Trey Murphy III and Jordan Poole on Thursday night. The two first-round picks include a top-16 protected pick in 2027 that originally belonged to the Knicks and the least favorable 2029 pick between the Suns, Rockets, and Mavs. One of the second-round picks is via the Lakers in 2027, with the other second-round pick from the Nets. The Nets also defeated the Pelicans 121-116 in overtime on Thursday night before the trade was finalized. Murphy had made it clear to the Pelicans over the past month that he wanted to play elsewhere. Marc Stein of The Stein Line adds that the Pelicans are also looking to re-sign Porter to a contract extension.",
+      "author": null,
+      "published_at": "2026-12-11T05:07:18.000Z",
+      "url": "https://basketball.realgm.com/wiretap/288694/Nets-Trade-Michael-Porter-Jr-Terance-Mann-Draft-Picks-To-Pelicans-For-Trey-Murphy-III-Jordan-Poole",
+      "image_url": "https://basketball.realgm.com/images/nba/4.2/wiretap/photos/2006/Porter_Michael_bkn_251103.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://basketball.realgm.com/wiretap/288694/Nets-Trade-Michael-Porter-Jr-Terance-Mann-Draft-Picks-To-Pelicans-For-Trey-Murphy-III-Jordan-Poole"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1527,27 +1532,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "ed2adfd5c96edcf76128",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Thursday Subscriber Chat",
-      "summary": "Plus the Knicks are back in action.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-10T12:15:50.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/thursday-subscriber-chat-00c",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/thursday-subscriber-chat-00c"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "36acf383b1b1c85cc31d",
       "type": "article",
       "source": "Sports Illustrated",
@@ -2370,27 +2354,6 @@
       "image_checked_at": "2026-12-10T12:15:22.027Z"
     },
     {
-      "id": "361716410e8a3e548489",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "The Top 10 Moments of 2026",
-      "summary": "I needed to put a smile on my face.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-09T10:02:00.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/the-top-10-moments-of-2026",
-      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/a259e26b-b3cd-481b-8ace-b878d1468cf5_680x482.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/the-top-10-moments-of-2026"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "a939ea7139cf4d8a6065",
       "type": "social",
       "source": "Bluesky",
@@ -2875,27 +2838,6 @@
       "image_checked_at": "2026-12-10T15:15:20.050Z"
     },
     {
-      "id": "a0cabab6a2164123200a",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "The How & The Why",
-      "summary": "With the Knicks hovering around .500 and looking as blah as ever, what questions should we really be asking?",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-08T10:01:54.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/the-how-and-the-why",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!DavF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHY85itiXoAA_ZI7.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/the-how-and-the-why"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "87d323718c17daf2b826",
       "type": "social",
       "source": "Bluesky",
@@ -3342,27 +3284,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "7144edb4ac1c3e23fb44",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Rock Bottom?*",
-      "summary": "No, but for real this time. Like, really for real.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-07T10:02:34.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!7vFp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHY59cZXWoAA3pOb.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "4c947f47a0039ca10dca",
       "type": "article",
       "source": "Sports Illustrated",
@@ -3564,6 +3485,29 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-11T04:15:45.127Z"
+    },
+    {
+      "id": "5b567bb12b7e162eed9c",
+      "type": "article",
+      "source": "Sports Illustrated",
+      "source_key": "sports_illustrated_knicks",
+      "title": "3 Things We’ve Learned About the Knicks in Their 10 Losses This Year",
+      "summary": "After losing their 10th game of the season, a chance to take stock of what's stood out in the Knicks' losses so far",
+      "author": "Matthew Miranda",
+      "published_at": "2026-12-04T17:00:01.000Z",
+      "url": "https://www.si.com/nba/knicks/onsi/3-things-weve-learned-about-knicks-their-10-losses-this-year-01m90v3a7kx1",
+      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_85,w_7570,h_4258/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m90v672kygjdg2h5bj.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://www.si.com/nba/knicks/onsi/3-things-weve-learned-about-knicks-their-10-losses-this-year-01m90v3a7kx1",
+        "render_mode": "article_preview"
+      },
+      "image_checked_at": "2026-12-11T07:30:26.730Z",
+      "image_source": "og:image",
+      "image_status": "available"
     }
   ],
   "clusters": []
