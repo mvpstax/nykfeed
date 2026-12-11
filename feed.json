@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T21:45:41.887Z",
+  "generated_at": "2026-12-11T22:00:33.898Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,20 +17,19 @@
     ]
   },
   "meta": {
-    "item_count": 114,
+    "item_count": 119,
     "game_count": 0,
-    "refresh_duration_ms": 5088,
+    "refresh_duration_ms": 3257,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
         "ok": true,
-        "items": 21
+        "items": 20
       },
       {
         "source_key": "knicks_film_school",
-        "ok": false,
-        "items": 0,
-        "error": "HTTP 403"
+        "ok": true,
+        "items": 20
       },
       {
         "source_key": "hoops_rumors",
@@ -92,30 +91,48 @@
       }
     ],
     "images": {
-      "available": 108,
+      "available": 113,
       "missing": 6,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-11T21:45:41.887Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "5e36bf395402c9122e16",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:vcumvue2gcsxexermtdg6cr7/app.bsky.feed.post/3n4gexksyik2h",
+      "author": "Tommy Beer",
+      "handle": "tommybeernba.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:vcumvue2gcsxexermtdg6cr7/bafkreifi5xitqwmihnc6t7jaskafbqemysh5klbfju44ks527gz43xw6pe",
+      "text": "worrisome: The Knicks have ruled out Deuce McBride for Saturday's game in Miami due to \"left athletic pubalgia\" (that's a sports hernia or core muscle injury)\n\nJordan Clarkson (plantar fasciitis) is also out again. \n\nOG Anunoby (right hamstring strain) is listed as questionable",
+      "published_at": "2026-12-11T21:54:04.738Z",
+      "url": "https://bsky.app/profile/did:plc:vcumvue2gcsxexermtdg6cr7/post/3n4gexksyik2h",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 1,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:vcumvue2gcsxexermtdg6cr7/post/3n4gexksyik2h",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
     {
       "id": "b3625a008923c3d0c712",
       "type": "article",
@@ -702,7 +719,7 @@
       "engagement": {
         "replies": 3,
         "reposts": 0,
-        "likes": 15
+        "likes": 16
       },
       "team": "NYK",
       "presentation": {
@@ -915,6 +932,27 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:4kxaujevio7kizmcshgxvseq/post/3n4fcog5m4s2w",
         "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "4174a98913c13fdc0e59",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "THERE They Are",
+      "summary": "Behind a center who they’d be lost without, the Knicks finally dug deep.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-11T10:01:07.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/there-they-are",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!5YC6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-7_2131219073686032385.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/there-they-are"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1359,40 +1397,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "38c996a1e9230285d750",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:bnrvxigpgotzdtuz6c5wahcb/app.bsky.feed.post/3n4ef6pkhuk26",
-      "author": "BugsySig",
-      "handle": "bugsysig.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:bnrvxigpgotzdtuz6c5wahcb/bafkreiavtbn4jceohrlp4syqgt5bq7egen3htbfh3pcelzdsvvo3tm3jye",
-      "text": "Seriously, if #Knicks had lost this game, I would’ve told Mikal & Deuce to leave their bags in CHA and welcomed Naz Reid & Sion James to NY.",
-      "published_at": "2026-12-11T02:52:45.107Z",
-      "url": "https://bsky.app/profile/did:plc:bnrvxigpgotzdtuz6c5wahcb/post/3n4ef6pkhuk26",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 2
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:bnrvxigpgotzdtuz6c5wahcb/post/3n4ef6pkhuk26",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
       "id": "cbe85bdeff9936d15308",
       "type": "article",
       "source": "ESPN",
@@ -1623,6 +1627,27 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.cbssports.com/nba/news/nba-power-rankings-stephen-curry-warriors-knicks-pacers/"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "ed2adfd5c96edcf76128",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Thursday Subscriber Chat",
+      "summary": "Plus the Knicks are back in action.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-10T12:15:50.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/thursday-subscriber-chat-00c",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/thursday-subscriber-chat-00c"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -2408,6 +2433,27 @@
       "image_checked_at": "2026-12-11T17:00:25.699Z"
     },
     {
+      "id": "361716410e8a3e548489",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "The Top 10 Moments of 2026",
+      "summary": "I needed to put a smile on my face.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-09T10:02:00.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/the-top-10-moments-of-2026",
+      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/a259e26b-b3cd-481b-8ace-b878d1468cf5_680x482.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/the-top-10-moments-of-2026"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "a939ea7139cf4d8a6065",
       "type": "social",
       "source": "Bluesky",
@@ -2871,6 +2917,27 @@
       "image_checked_at": "2026-12-11T17:00:26.020Z"
     },
     {
+      "id": "a0cabab6a2164123200a",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "The How & The Why",
+      "summary": "With the Knicks hovering around .500 and looking as blah as ever, what questions should we really be asking?",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-08T10:01:54.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/the-how-and-the-why",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!DavF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHY85itiXoAA_ZI7.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/the-how-and-the-why"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "87d323718c17daf2b826",
       "type": "social",
       "source": "Bluesky",
@@ -3256,6 +3323,27 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.espn.com/nba/story/_/id/50710141/wiz-get-caporn-first-win-hand-knicks-5th-straight-loss"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "7144edb4ac1c3e23fb44",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Rock Bottom?*",
+      "summary": "No, but for real this time. Like, really for real.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-07T10:02:34.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!7vFp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHY59cZXWoAA3pOb.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678"
       },
       "image_status": "available",
       "image_source": "source_feed"
