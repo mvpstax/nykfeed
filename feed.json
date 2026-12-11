@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T16:31:12.062Z",
+  "generated_at": "2026-12-11T16:45:43.242Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,19 +17,21 @@
     ]
   },
   "meta": {
-    "item_count": 118,
+    "item_count": 93,
     "game_count": 0,
-    "refresh_duration_ms": 22817,
+    "refresh_duration_ms": 28553,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -58,8 +60,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 0
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -91,27 +94,11 @@
       }
     ],
     "images": {
-      "available": 109,
+      "available": 84,
       "missing": 9,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-11T16:31:12.062Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -240,9 +227,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 1,
+        "replies": 2,
         "reposts": 0,
-        "likes": 2
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -424,7 +411,7 @@
       "engagement": {
         "replies": 2,
         "reposts": 1,
-        "likes": 23
+        "likes": 24
       },
       "team": "NYK",
       "presentation": {
@@ -435,29 +422,6 @@
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
-    },
-    {
-      "id": "8ffd25ac38c5c7417d5f",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "Josh Hart Just Reminded Knicks How Valuable He Is vs. Hornets",
-      "summary": "Josh Hart had a quietly strong game for the Knicks in their win against the Hornets, bringing energy that's been missing.",
-      "author": "Max Wildstein",
-      "published_at": "2026-12-11T12:00:04.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/josh-hart-just-reminded-knicks-how-valuable-he-is-vs-hornets-01m9hj3rweef",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_5202,h_2926/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m9hjkke80eajsxwjft.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/josh-hart-just-reminded-knicks-how-valuable-he-is-vs-hornets-01m9hj3rweef",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-11T12:00:28.679Z"
     },
     {
       "id": "ccdc1fb1bfbfc78d5944",
@@ -490,27 +454,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:4kxaujevio7kizmcshgxvseq/post/3n4fcog5m4s2w",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "4174a98913c13fdc0e59",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "THERE They Are",
-      "summary": "Behind a center who they’d be lost without, the Knicks finally dug deep.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-11T10:01:07.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/there-they-are",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!5YC6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-7_2131219073686032385.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/there-they-are"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -614,7 +557,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 1,
-        "likes": 11
+        "likes": 12
       },
       "team": "NYK",
       "presentation": {
@@ -626,29 +569,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "61f9da128d8648c7eb5c",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "5 Things the Knicks’ Box Score From Hornets Win Won’t Tell You",
-      "summary": "The Knicks broke their losing streak on Thursday against the Hornets, and there's a few things that stand out beyond the box score.",
-      "author": "Kento Kato",
-      "published_at": "2026-12-11T04:33:15.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/5-things-knicks-box-score-hornets-win-wont-tell-you-01m9hhp5n9w9",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_520,w_2667,h_1500/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m9hnc3v0z30r6n5mzg.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/5-things-knicks-box-score-hornets-win-wont-tell-you-01m9hhp5n9w9",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-11T04:45:19.474Z"
     },
     {
       "id": "6b92e20f73f72a55ce53",
@@ -1403,29 +1323,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "6a9574aca9621fb2eb07",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "James Wiseman’s Knicks Future May Be Beyond Any Saving Now",
-      "summary": "With key days for financial and roster flexibility approaching, the Knicks must make a decision sooner than later about what to do with James Wiseman",
-      "author": "Matthew Miranda",
-      "published_at": "2026-12-10T18:00:01.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/james-wiseman-knicks-future-likely-beyond-any-saving-now-01m9fz511y5g",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_212,w_3840,h_2160/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m9ggshzs5mmgm7qq6y.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/james-wiseman-knicks-future-likely-beyond-any-saving-now-01m9fz511y5g",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-10T18:00:27.091Z"
-    },
-    {
       "id": "7eff24522bb546350e3b",
       "type": "article",
       "source": "CBS Sports",
@@ -1489,29 +1386,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "37e182e681907d615b63",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "One Utterly Wrong Conclusion Is Being Drawn Amid Knicks’ Struggles",
-      "summary": "The Knicks went from a championship hangover to a spiral, but that doesn't take away from what they accomplished when they won the title.",
-      "author": "Steven Simineri",
-      "published_at": "2026-12-10T15:00:02.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/one-utterly-wrong-conclusion-being-drawn-amid-knicks-struggles-01m9fnmf67k1",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_3055,h_1718/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m9g65cdpfy6a3m0w5w.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/one-utterly-wrong-conclusion-being-drawn-amid-knicks-struggles-01m9fnmf67k1",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-11T15:00:49.581Z"
-    },
-    {
       "id": "ea4300ea08761c0adf5b",
       "type": "article",
       "source": "CBS Sports",
@@ -1531,50 +1405,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "ed2adfd5c96edcf76128",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Thursday Subscriber Chat",
-      "summary": "Plus the Knicks are back in action.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-10T12:15:50.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/thursday-subscriber-chat-00c",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/thursday-subscriber-chat-00c"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "36acf383b1b1c85cc31d",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "Jordan Clarkson’s Knicks Return Could Be Bigger Than Most Realize",
-      "summary": "The Knicks' current losing streak has made the absence of Jordan Clarkson, out with injury,",
-      "author": "Max Wildstein",
-      "published_at": "2026-12-10T12:00:02.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/jordan-clarkson-knicks-return-could-be-bigger-than-most-realize-01m9cn9ph9dp",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_536,w_3231,h_1817/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m9egf3br30kg6rpb75.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/jordan-clarkson-knicks-return-could-be-bigger-than-most-realize-01m9cn9ph9dp",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-11T12:15:20.378Z"
     },
     {
       "id": "9fca54f7d5b4ef4e6b23",
@@ -1736,29 +1566,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "33992be03a87929fbe09",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "Knicks Might Have a Sneakily Perfect Trade With Jazz to Pursue",
-      "summary": "The Jazz are reportedly looking to buy despite their poor record, potentially giving the Knicks a new trade partner for backup centers Mo Bamba and Kyle Filipowski.",
-      "author": "Kento Kato",
-      "published_at": "2026-12-10T01:00:00.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/knicks-might-have-sneakily-perfect-tradewith-jazz-pursue-01m9e7bsggvs",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_39,w_3840,h_2160/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m9efp4dm3552syeq20.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/knicks-might-have-sneakily-perfect-tradewith-jazz-pursue-01m9e7bsggvs",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-11T01:15:28.949Z"
     },
     {
       "id": "d3bd52eafa732fdbd2ea",
@@ -2105,29 +1912,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "24a0f10628e05eaf4a6c",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "Mason Plumlee Release News Hits Knicks' Desk at the Perfect Time",
-      "summary": "In need of quality bigs willing to play that role, the recently released Mason Plumlee might be an option for the Knicks.",
-      "author": "Matthew Miranda",
-      "published_at": "2026-12-09T18:00:00.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/mason-plumlee-release-news-hits-knicks-desk-perfect-time-01m9dtp3bxz0",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_4810,h_2705/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m9dynwnfhj12fxyfm3.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/mason-plumlee-release-news-hits-knicks-desk-perfect-time-01m9dtp3bxz0",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-10T18:15:44.609Z"
-    },
-    {
       "id": "ec5579f937c332f57d1f",
       "type": "article",
       "source": "CBS Sports",
@@ -2311,50 +2095,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "f964550f82192e98a363",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "Knicks’ Tyler Kolek Benching Is Doing More Harm Than Good",
-      "summary": "The Knicks' recent downturn has overlapped with fewer Tyler Kolek minutes, and there are a few reasons that's a flawed approach.",
-      "author": "Max Wildstein",
-      "published_at": "2026-12-09T12:00:02.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/knicks-tyler-kolek-benching-doing-more-harm-than-good-01m9bqt9tca3",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_4497,h_2529/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m9bsc211rakavqhhca.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/knicks-tyler-kolek-benching-doing-more-harm-than-good-01m9bqt9tca3",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-11T12:30:24.054Z"
-    },
-    {
-      "id": "361716410e8a3e548489",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "The Top 10 Moments of 2026",
-      "summary": "I needed to put a smile on my face.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-09T10:02:00.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/the-top-10-moments-of-2026",
-      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/a259e26b-b3cd-481b-8ace-b878d1468cf5_680x482.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/the-top-10-moments-of-2026"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "a939ea7139cf4d8a6065",
       "type": "social",
       "source": "Bluesky",
@@ -2517,29 +2257,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "0393ba9c14de780eb67b",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "5 Two-Way Centers Knicks Could Sign for a Breath of Fresh Air",
-      "summary": "The Knicks need center help immediately, and there's a few options out there if they cut one of their current two-way contract players.",
-      "author": "Steven Simineri",
-      "published_at": "2026-12-09T01:00:00.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/5-two-way-centers-knicks-could-sign-for-breath-fresh-air-01m8z44hrbkq",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_20,w_2252,h_1266/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m9bx1wm88dqxsbycpb.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/5-two-way-centers-knicks-could-sign-for-breath-fresh-air-01m8z44hrbkq",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-11T01:30:23.861Z"
-    },
-    {
       "id": "3bec0a9e5ebaf721158d",
       "type": "social",
       "source": "Bluesky",
@@ -2608,29 +2325,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "754876fbca01b472ca90",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "Knicks' Last Game Exposed an Inexcusable Execution Flaw",
-      "summary": "The Knicks' recent game against the Wizards put a defensive flaw of theirs on full display.",
-      "author": "Shaz Ally",
-      "published_at": "2026-12-08T21:00:00.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/knicks-last-game-exposed-inexcusable-execution-flaw-01m9bh1x3fe8",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_4065,h_2286/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m9bme4bn61mcezbkwz.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/knicks-last-game-exposed-inexcusable-execution-flaw-01m9bh1x3fe8",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-10T21:30:46.683Z"
     },
     {
       "id": "de5e01286e91ddf1ed91",
@@ -2811,50 +2505,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n464rzbfwu2u",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "c1e534653bc1111037a5",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "4 Ugly Knicks Trends Lay Bare Their Issues During Current Skid",
-      "summary": "The Knicks have lost five straight games, and we dive into what areas the team is most underperforming.",
-      "author": "Max Wildstein",
-      "published_at": "2026-12-08T15:00:00.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/4-ugly-knicks-trends-lay-bare-their-issues-during-current-skid-01m99ttd8n51",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_2790,h_1569/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m9b27n59xdb8r04518.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/4-ugly-knicks-trends-lay-bare-their-issues-during-current-skid-01m99ttd8n51",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-11T15:15:20.250Z"
-    },
-    {
-      "id": "a0cabab6a2164123200a",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "The How & The Why",
-      "summary": "With the Knicks hovering around .500 and looking as blah as ever, what questions should we really be asking?",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-08T10:01:54.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/the-how-and-the-why",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!DavF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHY85itiXoAA_ZI7.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/the-how-and-the-why"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -3148,29 +2798,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "d5c7369247735e7df66f",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "3 Ways Knicks’ 5-Game Losing Streak Has Surprised Us the Most",
-      "summary": "The New York Knicks continue to compile the strangest title defense in NBA history, losing five straight to teams picked to finish far below them.",
-      "author": "Matthew Miranda",
-      "published_at": "2026-12-07T21:03:23.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/3-ways-knicks-5-game-losing-streak-has-surprised-us-the-most-01m991az62cy",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_5533,h_3112/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m991czam4sta1edr2d.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/3-ways-knicks-5-game-losing-streak-has-surprised-us-the-most-01m991az62cy",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-10T21:45:43.776Z"
-    },
-    {
       "id": "34f41b1355788ca39c9f",
       "type": "social",
       "source": "Bluesky",
@@ -3241,29 +2868,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "878dd2302760b71a87a9",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "3 Winners & 3 Losers From Knicks’ Loss vs. Wizards",
-      "summary": "In a disappointing defeat to the Wizards, the Knicks saw signs of growth from some players but not enough from others.",
-      "author": "Matthew Miranda",
-      "published_at": "2026-12-07T16:21:38.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/3-winners-3-losers-knicks-loss-wizards-01m98hj4pn2k",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_16,w_3656,h_2056/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m98hmakadg9bq2eg05.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/3-winners-3-losers-knicks-loss-wizards-01m98hj4pn2k",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-10T17:00:30.756Z"
-    },
-    {
       "id": "9283bcb1ce74eb697593",
       "type": "article",
       "source": "ESPN",
@@ -3283,50 +2887,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "7144edb4ac1c3e23fb44",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Rock Bottom?*",
-      "summary": "No, but for real this time. Like, really for real.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-07T10:02:34.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!7vFp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHY59cZXWoAA3pOb.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "4c947f47a0039ca10dca",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "3 Things Knicks’ Box Score vs. Wizards Won’t Tell You",
-      "summary": "The Knicks fell to the Wizards for their fourth straight loss, a game that raised concerns beyond anything the numbers said",
-      "author": "Matthew Miranda",
-      "published_at": "2026-12-07T02:52:03.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/3-things-knicks-box-score-vs-wizards-won-t-tell-you-01m975r7k6vc",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_3418,h_1922/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m975v4a6z51basaw6q.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/3-things-knicks-box-score-vs-wizards-won-t-tell-you-01m975r7k6vc",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-11T04:00:33.317Z"
     },
     {
       "id": "01a3938aba05a903c0e5",
@@ -3392,144 +2952,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-11T04:15:45.126Z"
-    },
-    {
-      "id": "0ce8f438ca76a5bb91e1",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "Knicks Are Watching Kel'El Ware Trade Dream Fall Apart in Realtime",
-      "summary": "The Knicks got a first-hand look at why Kel'el Ware would be such a good fit for them--and why that's now unlikely to happen",
-      "author": "Matthew Miranda",
-      "published_at": "2026-12-06T01:00:00.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/knicks-watching-kel-el-ware-trade-dream-fall-apart-realtime-01m93dhksnf3",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_5199,h_2924/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m93dn4ak8c4nrhz81m.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/knicks-watching-kel-el-ware-trade-dream-fall-apart-realtime-01m93dhksnf3",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-11T01:45:25.076Z"
-    },
-    {
-      "id": "f45eb1ddc772331cf75c",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "3 Unique Challenges Knicks Will Face the Rest of December",
-      "summary": "The Knicks enter the final 12 games of December with a 12-10 record. There are a few obstacles that could make their schedule difficult.",
-      "author": "Max Wildstein",
-      "published_at": "2026-12-05T17:00:01.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/3-unique-challenges-knicks-will-face-rest-december-01m92054rszk",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_360,w_5747,h_3232/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m922j6st7es0m6bf59.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/3-unique-challenges-knicks-will-face-rest-december-01m92054rszk",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-10T17:45:20.768Z"
-    },
-    {
-      "id": "9cbbb7510e81658f9446",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "Backup PG Is Turning From a Knicks Strength Into a Potential Concern",
-      "summary": "Tyler Kolek and Jose Alvarado have struggled during the Knicks' recent losing streak, raising questions about their backup point guard rotation and potential trade deadline plans.",
-      "author": "Kento Kato",
-      "published_at": "2026-12-05T12:00:01.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/backup-pg-turning-from-knicks-strength-into-potential-concern-01m914ybm1yh",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_312,w_2866,h_1612/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m9173ga1nh7nbqxyqf.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/backup-pg-turning-from-knicks-strength-into-potential-concern-01m914ybm1yh",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-11T13:00:28.149Z"
-    },
-    {
-      "id": "38b043018d34da9c9bda",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "Knicks’ Andre Drummond Return Tease Carries a New Weight to It",
-      "summary": "The Knicks will be thrilled to welcome back their backup big man from a head injury, but the return of Andre Drummond is more complicated than that.",
-      "author": "Matthew Miranda",
-      "published_at": "2026-12-05T01:00:00.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/knicks-andre-drummond-return-tease-carries-new-weight-to-it-01m91cag4kr2",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_95,w_2558,h_1438/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m91khynm2b2e0xb74s.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/knicks-andre-drummond-return-tease-carries-new-weight-to-it-01m91cag4kr2",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-11T14:15:19.821Z"
-    },
-    {
-      "id": "02fc3e9f6db3b26149f4",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "Knicks’ 4 Biggest Needs Are Even Clearer After Rough December Start",
-      "summary": "The Knicks need to fix their backup center minutes, improve three-point defense, regain their rebounding edge, and pick up the pace to get back on track in December.",
-      "author": "Kento Kato",
-      "published_at": "2026-12-04T21:00:01.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/knicks-4-biggest-needs-even-clearer-after-rough-december-start-01m90xvn7wxy",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_47,w_4901,h_2756/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m9185qwc9v71c0xc04.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/knicks-4-biggest-needs-even-clearer-after-rough-december-start-01m90xvn7wxy",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-11T14:15:19.821Z"
-    },
-    {
-      "id": "5b567bb12b7e162eed9c",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "3 Things We’ve Learned About the Knicks in Their 10 Losses This Year",
-      "summary": "After losing their 10th game of the season, a chance to take stock of what's stood out in the Knicks' losses so far",
-      "author": "Matthew Miranda",
-      "published_at": "2026-12-04T17:00:01.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/3-things-weve-learned-about-knicks-their-10-losses-this-year-01m90v3a7kx1",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_85,w_7570,h_4258/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m90v672kygjdg2h5bj.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/3-things-weve-learned-about-knicks-their-10-losses-this-year-01m90v3a7kx1",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-11T16:00:23.752Z"
     }
   ],
   "clusters": []
