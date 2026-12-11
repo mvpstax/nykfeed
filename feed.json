@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T01:01:03.075Z",
+  "generated_at": "2026-12-11T01:15:29.334Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 115,
+    "item_count": 118,
     "game_count": 0,
-    "refresh_duration_ms": 7270,
+    "refresh_duration_ms": 3864,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,9 +28,8 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": false,
-        "items": 0,
-        "error": "HTTP 403"
+        "ok": true,
+        "items": 20
       },
       {
         "source_key": "hoops_rumors",
@@ -71,7 +70,7 @@
       {
         "source_key": "bluesky_knicks_feed",
         "ok": true,
-        "items": 29
+        "items": 27
       },
       {
         "source_key": "bluesky_courtside_knicks",
@@ -92,30 +91,186 @@
       }
     ],
     "images": {
-      "available": 106,
-      "missing": 9,
-      "article_pages_checked": 0
+      "available": 107,
+      "missing": 11,
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-11T01:01:03.075Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "ae42dacd035b15b59f7e",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:zatuc3eivscvrv3aey3mfvzj/app.bsky.feed.post/3n4e7fg44yc2b",
+      "author": "Spicy Nurse🌶🌶🇦🇬🇬🇧",
+      "handle": "spicynurse38.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:zatuc3eivscvrv3aey3mfvzj/bafkreicfysyfvuehvuppw3jnznfq4fnt3veeydk7ljgcixvnbocblkrnkm",
+      "text": "Knicks 8n ICU status",
+      "published_at": "2026-12-11T01:09:07.629Z",
+      "url": "https://bsky.app/profile/did:plc:zatuc3eivscvrv3aey3mfvzj/post/3n4e7fg44yc2b",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zatuc3eivscvrv3aey3mfvzj/bafkreig33fpneosofnv3o22k77y2skh73kmxcvgxfi4zj6fkepfo2zszci",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 2
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:zatuc3eivscvrv3aey3mfvzj/post/3n4e7fg44yc2b",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "5a45b0bce520f2c7ac59",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:ykboyrq2vyoqf23felvhcfro/app.bsky.feed.post/3n4e742snik2e",
+      "author": "Joylessdivision",
+      "handle": "joylessdivision.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:ykboyrq2vyoqf23felvhcfro/bafkreieskthletx6ao52vcfwecfir6p2rjrf65ffludd2vkl33ypajogde",
+      "text": "Knicks in trouble. \nCall to discuss.",
+      "published_at": "2026-12-11T01:03:53.789Z",
+      "url": "https://bsky.app/profile/did:plc:ykboyrq2vyoqf23felvhcfro/post/3n4e742snik2e",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 1,
+        "likes": 2
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:ykboyrq2vyoqf23felvhcfro/post/3n4e742snik2e",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
+    {
+      "id": "998276950f4ad8506a4f",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:zatuc3eivscvrv3aey3mfvzj/app.bsky.feed.post/3n4e6zujrms2b",
+      "author": "Spicy Nurse🌶🌶🇦🇬🇬🇧",
+      "handle": "spicynurse38.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:zatuc3eivscvrv3aey3mfvzj/bafkreicfysyfvuehvuppw3jnznfq4fnt3veeydk7ljgcixvnbocblkrnkm",
+      "text": "Knicks doing what they do.",
+      "published_at": "2026-12-11T01:02:40.104Z",
+      "url": "https://bsky.app/profile/did:plc:zatuc3eivscvrv3aey3mfvzj/post/3n4e6zujrms2b",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:zatuc3eivscvrv3aey3mfvzj/post/3n4e6zujrms2b",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
+    {
+      "id": "746713026828f7a317da",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:lur5p3tfrlj42k2ph74voo34/app.bsky.feed.post/3n4e6yzy46c25",
+      "author": "Josh Kail",
+      "handle": "thatjoshkail.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:lur5p3tfrlj42k2ph74voo34/bafkreiekif5suc73ob7wrrkhtckxbi7x4p264vefrtyfacxjinx3itbcrq",
+      "text": "It me to the Knicks:",
+      "published_at": "2026-12-11T01:02:12.260Z",
+      "url": "https://bsky.app/profile/did:plc:lur5p3tfrlj42k2ph74voo34/post/3n4e6yzy46c25",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:lur5p3tfrlj42k2ph74voo34/bafkreia3tst2y2ohyl5dmp6pwd435aljiktyw6flmtcbkm62lqf7ceyqty",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:lur5p3tfrlj42k2ph74voo34/post/3n4e6yzy46c25",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "d26338a4fe9c12fdbc6b",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:xwa273u2xtoaab4lm5ybj2uy/app.bsky.feed.post/3n4e6vwc25ckc",
+      "author": "Fred Katz",
+      "handle": "fredkatz.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:xwa273u2xtoaab4lm5ybj2uy/bafkreihuwqnzkph22wzebaorb37pevtt667oe3s3gflqfwvupljbq2ahzu",
+      "text": "The Knicks had what should have been one of their easier stretches of the season. Chicago, Milwaukee, Washington, Charlotte. A ton of off-days in between. They lost the first three of those four and now trail by 11 in Charlotte.",
+      "published_at": "2026-12-11T01:00:27.729Z",
+      "url": "https://bsky.app/profile/did:plc:xwa273u2xtoaab4lm5ybj2uy/post/3n4e6vwc25ckc",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 10
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:xwa273u2xtoaab4lm5ybj2uy/post/3n4e6vwc25ckc",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
     {
       "id": "78bf5e084778b4ee3ba8",
       "type": "social",
@@ -136,9 +291,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 3,
-        "reposts": 0,
-        "likes": 31
+        "replies": 12,
+        "reposts": 3,
+        "likes": 149
       },
       "team": "NYK",
       "presentation": {
@@ -172,8 +327,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 0,
-        "reposts": 0,
-        "likes": 0
+        "reposts": 1,
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -310,7 +465,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 0,
-        "likes": 9
+        "likes": 10
       },
       "team": "NYK",
       "presentation": {
@@ -469,7 +624,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 4
+        "likes": 5
       },
       "team": "NYK",
       "presentation": {
@@ -1028,76 +1183,6 @@
       "image_checked_at": "2026-12-10T18:00:27.091Z"
     },
     {
-      "id": "4380fcad6de973a9c5f1",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:zboiz63swilxlltwv3i6yyro/app.bsky.feed.post/3n4dgvkfh7k2d",
-      "author": "Posting and Toasting",
-      "handle": "postingandtoasting.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:zboiz63swilxlltwv3i6yyro/bafkreieyhtesn35kzprlelnytk23ujr5d3qlww2fjxif37yu2t6d4wiv2a",
-      "text": "Jalen Brunson named TIME’s 2026 Athlete of the Year",
-      "published_at": "2026-12-10T17:50:45.454Z",
-      "url": "https://bsky.app/profile/did:plc:zboiz63swilxlltwv3i6yyro/post/3n4dgvkfh7k2d",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zboiz63swilxlltwv3i6yyro/bafkreicliivp463ufbbeorf72262zhb362icq2ncy76q37l5ynz5ac2pri",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 2
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:zboiz63swilxlltwv3i6yyro/post/3n4dgvkfh7k2d",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "1bd72f7dde6e09e6e7f1",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:zboiz63swilxlltwv3i6yyro/app.bsky.feed.post/3n4dgulldkc2d",
-      "author": "Posting and Toasting",
-      "handle": "postingandtoasting.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:zboiz63swilxlltwv3i6yyro/bafkreieyhtesn35kzprlelnytk23ujr5d3qlww2fjxif37yu2t6d4wiv2a",
-      "text": "Knicks Bulletin: ‘Money doesn’t validate me, but of course, I want to get my value’",
-      "published_at": "2026-12-10T17:50:13.140Z",
-      "url": "https://bsky.app/profile/did:plc:zboiz63swilxlltwv3i6yyro/post/3n4dgulldkc2d",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zboiz63swilxlltwv3i6yyro/bafkreiclrrgj2scky7vcfpqgcxyp6walql4b2v77pss5kd2is3nha25dse",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:zboiz63swilxlltwv3i6yyro/post/3n4dgulldkc2d",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "711b9cdbe8409ac9154a",
       "type": "article",
       "source": "Yahoo Sports",
@@ -1162,148 +1247,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "db2353f9a48f4f8a7a79",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:rwdjay3uyh4atcl5tlxsl2qe/app.bsky.feed.post/3n4dddqgxtk2j",
-      "author": "Tophe",
-      "handle": "tophtalk.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:rwdjay3uyh4atcl5tlxsl2qe/bafkreieturbbn5csqoutgeggrb5sa3zloyxb4kqgz5pe4u7pi6dvlcpxiu",
-      "text": "The New York Knicks play basketball tonight. Relax and rejoice accordingly 🫡",
-      "published_at": "2026-12-10T16:47:06.583Z",
-      "url": "https://bsky.app/profile/did:plc:rwdjay3uyh4atcl5tlxsl2qe/post/3n4dddqgxtk2j",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:rwdjay3uyh4atcl5tlxsl2qe/bafkreihrhyjxgexj5iz4djl5x6gxspkpoautdgdfkt3ucu4kgxuvcptsw4",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 5,
-        "reposts": 0,
-        "likes": 10
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:rwdjay3uyh4atcl5tlxsl2qe/post/3n4dddqgxtk2j",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "4f34e350a33c3dca862e",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:vcumvue2gcsxexermtdg6cr7/app.bsky.feed.post/3n4dcwxztwc2b",
-      "author": "Tommy Beer",
-      "handle": "tommybeernba.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:vcumvue2gcsxexermtdg6cr7/bafkreifi5xitqwmihnc6t7jaskafbqemysh5klbfju44ks527gz43xw6pe",
-      "text": "🚨 New Words 🚨\n\nKnicks Trade Deadline Stock Watch: Searching for a Solution in the Middle\n\n15 potential trade targets: check whether their stock is rising or falling, and see how Leon Rose might address New York’s most pressing roster need.\n\ntommybeer.substack.com/p/knicks-tra...",
-      "published_at": "2026-12-10T16:39:58.342Z",
-      "url": "https://bsky.app/profile/did:plc:vcumvue2gcsxexermtdg6cr7/post/3n4dcwxztwc2b",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcumvue2gcsxexermtdg6cr7/bafkreigit2rn7c5q7ucewjjgxzusg5xyvxhgvdxuxxh2kvvqrl3sywugsy",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 3
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:vcumvue2gcsxexermtdg6cr7/post/3n4dcwxztwc2b",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "f3fc528cd3c31a669ca8",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:wcthfe6ptjk4im6m6k7ouh4k/app.bsky.feed.post/3n4dc74iav327",
-      "author": "Knicks Film School",
-      "handle": "knickfilmskool.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:wcthfe6ptjk4im6m6k7ouh4k/bafkreiaua7de7rkwqcwzge56kmoxfdzuu47lfisptlzntxq3td4u4ek4ki",
-      "text": "\"They could lose every game for the rest of the season & it wouldn't invalidate what they did in the playoffs.\"\n\n@JCMacriNBA & @TheCohencidence push back against the narrative that the Knicks slow start proves their championship run was a \"fluke.\"",
-      "published_at": "2026-12-10T16:26:37.682Z",
-      "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n4dc74iav327",
-      "image_url": "https://video.bsky.app/watch/did%3Aplc%3Awcthfe6ptjk4im6m6k7ouh4k/bafkreifwxacnsrbeprlretsx537vecxx7dnnfqgeq3oo55p6rctup2jlnm/thumbnail.jpg",
-      "video_url": "https://video.bsky.app/watch/did%3Aplc%3Awcthfe6ptjk4im6m6k7ouh4k/bafkreifwxacnsrbeprlretsx537vecxx7dnnfqgeq3oo55p6rctup2jlnm/playlist.m3u8",
-      "video_type": "application/vnd.apple.mpegurl",
-      "video_poster_url": "https://video.bsky.app/watch/did%3Aplc%3Awcthfe6ptjk4im6m6k7ouh4k/bafkreifwxacnsrbeprlretsx537vecxx7dnnfqgeq3oo55p6rctup2jlnm/thumbnail.jpg",
-      "video_alt": null,
-      "video_aspect_ratio": {
-        "height": 1920,
-        "width": 1080
-      },
-      "engagement": {
-        "replies": 1,
-        "reposts": 1,
-        "likes": 10
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n4dc74iav327",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "3ef8fd6560abb7daeb62",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:uwunrc4me5vby6eef4xymwbh/app.bsky.feed.post/3n4davzaegc2o",
-      "author": "🏆Knicks Forever🏆",
-      "handle": "wildstreet.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:uwunrc4me5vby6eef4xymwbh/bafkreihgu3g4vm3s5tnv7aexgok7tpumbozp3zbinbzeyeq5yo7hdomewe",
-      "text": "NEVER. WILL. GET. OLD. 🎉🏆🧡💙 #knickssky",
-      "published_at": "2026-12-10T16:03:38.566Z",
-      "url": "https://bsky.app/profile/did:plc:uwunrc4me5vby6eef4xymwbh/post/3n4davzaegc2o",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 2,
-        "reposts": 2,
-        "likes": 9
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:uwunrc4me5vby6eef4xymwbh/post/3n4davzaegc2o",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
       "id": "29f24d6fe305262e9b27",
       "type": "article",
       "source": "Hoops Rumors",
@@ -1320,44 +1263,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/amick-knicks-mcbride-widely-known-to-be-available.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "81cc80214c8e291d846d",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:w4rbb3ujmqyqpowtyl7d7zii/app.bsky.feed.post/3n4d6yogx2k24",
-      "author": "Knicks Numbers",
-      "handle": "knicksnumbers.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:w4rbb3ujmqyqpowtyl7d7zii/bafkreidkdfztt6s4fyhts6vzrp3oh2u726m2m7hfnihqp6aqs7n7hlhwtu",
-      "text": "December 10 Knicks Trivia! In New York's 138-129 win over Baltimore on Dec 10, 1966, which Knick dropped 26 points to lead the team? \n\nA) Dick Van Arsdale\nB) Walt Bellamy\nC) Willis Reed\nD) Dick Barnett\n\nVote below! #Knicks",
-      "published_at": "2026-12-10T15:29:20.426Z",
-      "url": "https://bsky.app/profile/did:plc:w4rbb3ujmqyqpowtyl7d7zii/post/3n4d6yogx2k24",
-      "image_url": "https://video.bsky.app/watch/did%3Aplc%3Aw4rbb3ujmqyqpowtyl7d7zii/bafkreid5u73kxa6hdnpxeovhoqltylxheyugsf5inlybp62c27gbz6wkre/thumbnail.jpg",
-      "video_url": "https://video.bsky.app/watch/did%3Aplc%3Aw4rbb3ujmqyqpowtyl7d7zii/bafkreid5u73kxa6hdnpxeovhoqltylxheyugsf5inlybp62c27gbz6wkre/playlist.m3u8",
-      "video_type": "application/vnd.apple.mpegurl",
-      "video_poster_url": "https://video.bsky.app/watch/did%3Aplc%3Aw4rbb3ujmqyqpowtyl7d7zii/bafkreid5u73kxa6hdnpxeovhoqltylxheyugsf5inlybp62c27gbz6wkre/thumbnail.jpg",
-      "video_alt": null,
-      "video_aspect_ratio": {
-        "height": 1350,
-        "width": 1080
-      },
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:w4rbb3ujmqyqpowtyl7d7zii/post/3n4d6yogx2k24",
-        "render_mode": "native_social_card"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1423,6 +1328,27 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.cbssports.com/nba/news/nba-power-rankings-stephen-curry-warriors-knicks-pacers/"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "ed2adfd5c96edcf76128",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Thursday Subscriber Chat",
+      "summary": "Plus the Knicks are back in action.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-10T12:15:50.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/thursday-subscriber-chat-00c",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/thursday-subscriber-chat-00c"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1630,9 +1556,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-might-have-sneakily-perfect-tradewith-jazz-pursue-01m9e7bsggvs",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-11T01:15:28.949Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-10T01:00:50.642Z"
+      "image_status": "available"
     },
     {
       "id": "d3bd52eafa732fdbd2ea",
@@ -2251,6 +2177,27 @@
       "image_checked_at": "2026-12-10T12:15:22.027Z"
     },
     {
+      "id": "361716410e8a3e548489",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "The Top 10 Moments of 2026",
+      "summary": "I needed to put a smile on my face.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-09T10:02:00.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/the-top-10-moments-of-2026",
+      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/a259e26b-b3cd-481b-8ace-b878d1468cf5_680x482.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/the-top-10-moments-of-2026"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "096dc398d47a7510f9e6",
       "type": "article",
       "source": "ESPN",
@@ -2756,6 +2703,27 @@
       "image_checked_at": "2026-12-10T15:15:20.050Z"
     },
     {
+      "id": "a0cabab6a2164123200a",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "The How & The Why",
+      "summary": "With the Knicks hovering around .500 and looking as blah as ever, what questions should we really be asking?",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-08T10:01:54.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/the-how-and-the-why",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!DavF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHY85itiXoAA_ZI7.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/the-how-and-the-why"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "87d323718c17daf2b826",
       "type": "social",
       "source": "Bluesky",
@@ -3202,6 +3170,27 @@
       "image_source": "source_feed"
     },
     {
+      "id": "7144edb4ac1c3e23fb44",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Rock Bottom?*",
+      "summary": "No, but for real this time. Like, really for real.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-07T10:02:34.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!7vFp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHY59cZXWoAA3pOb.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "4c947f47a0039ca10dca",
       "type": "article",
       "source": "Sports Illustrated",
@@ -3447,6 +3436,27 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-10T18:00:27.092Z"
+    },
+    {
+      "id": "56e76c33630aeef3be79",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Friday Subscriber Chat",
+      "summary": "Plus five stats that I don’t like.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-04T10:02:04.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-dad",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-dad"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     },
     {
       "id": "e0ff46a061d59706f608",
