@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T14:01:07.889Z",
+  "generated_at": "2026-12-11T14:15:20.218Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 120,
+    "item_count": 116,
     "game_count": 0,
-    "refresh_duration_ms": 4877,
+    "refresh_duration_ms": 4616,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,8 +28,9 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -49,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 4
+        "items": 2
       },
       {
         "source_key": "cbs_sports_nba",
@@ -91,27 +92,11 @@
       }
     ],
     "images": {
-      "available": 107,
+      "available": 103,
       "missing": 13,
-      "article_pages_checked": 0
+      "article_pages_checked": 3
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-11T14:01:07.889Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -137,7 +122,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 0,
-        "likes": 4
+        "likes": 6
       },
       "team": "NYK",
       "presentation": {
@@ -334,27 +319,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "4174a98913c13fdc0e59",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "THERE They Are",
-      "summary": "Behind a center who they’d be lost without, the Knicks finally dug deep.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-11T10:01:07.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/there-they-are",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!5YC6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-7_2131219073686032385.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/there-they-are"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "31e8d80961ab39a9b274",
       "type": "article",
       "source": "ESPN",
@@ -453,7 +417,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 1,
-        "likes": 10
+        "likes": 11
       },
       "team": "NYK",
       "presentation": {
@@ -549,7 +513,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 13
+        "likes": 14
       },
       "team": "NYK",
       "presentation": {
@@ -764,9 +728,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 0,
+        "replies": 1,
         "reposts": 0,
-        "likes": 3
+        "likes": 4
       },
       "team": "NYK",
       "presentation": {
@@ -810,27 +774,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:4kxaujevio7kizmcshgxvseq/post/3n4efbv6xx22i",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "1108f83ba49525c52b30",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Knicks rally for much-needed win over Hornets to snap five-game losing streak",
-      "summary": "In their limp start to a championship defense, the Knicks nearly broke new ground for rock bottom.",
-      "author": null,
-      "published_at": "2026-12-11T02:53:15.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-rally-much-needed-win-025315490.html",
-      "image_url": "https://media.zenfs.com/en/ny_post_sports_articles_389/bf9d9acd9a7b4df90ebee375c5cab542.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/knicks-rally-much-needed-win-025315490.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -945,28 +888,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "d8ab975267d7f805c12d",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Knicks end 5-game losing streak with fourth-quarter surge in 114-103 comeback win",
-      "summary": "Charlotte held a 10-point lead with just under eight minutes remaining in the game before the Knicks staged their big rally.",
-      "author": "Ian Casselberry",
-      "published_at": "2026-12-11T02:47:33.000Z",
-      "url": "https://sports.yahoo.com/nba/article/knicks-end-5-game-losing-streak-with-fourth-quarter-surge-in-114-103-comeback-win-043635087.html",
-      "image_url": "https://s.yimg.com/lo/mysterio/api/3ef3706ddc2f624bf8fb1813246eff9e53ef8d69f51273f946d20056d771d1cb/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F1e5d60f9-c620-4d25-986b-e9ce0888d5e8",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/article/knicks-end-5-game-losing-streak-with-fourth-quarter-surge-in-114-103-comeback-win-043635087.html"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-11T04:45:19.474Z"
     },
     {
       "id": "94ad3225f8ec44c88337",
@@ -1567,27 +1488,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.cbssports.com/nba/news/nba-power-rankings-stephen-curry-warriors-knicks-pacers/"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "ed2adfd5c96edcf76128",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Thursday Subscriber Chat",
-      "summary": "Plus the Knicks are back in action.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-10T12:15:50.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/thursday-subscriber-chat-00c",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/thursday-subscriber-chat-00c"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -2415,27 +2315,6 @@
       "image_checked_at": "2026-12-11T12:30:24.054Z"
     },
     {
-      "id": "361716410e8a3e548489",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "The Top 10 Moments of 2026",
-      "summary": "I needed to put a smile on my face.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-09T10:02:00.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/the-top-10-moments-of-2026",
-      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/a259e26b-b3cd-481b-8ace-b878d1468cf5_680x482.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/the-top-10-moments-of-2026"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "a939ea7139cf4d8a6065",
       "type": "social",
       "source": "Bluesky",
@@ -2920,27 +2799,6 @@
       "image_checked_at": "2026-12-10T15:15:20.050Z"
     },
     {
-      "id": "a0cabab6a2164123200a",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "The How & The Why",
-      "summary": "With the Knicks hovering around .500 and looking as blah as ever, what questions should we really be asking?",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-08T10:01:54.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/the-how-and-the-why",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!DavF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHY85itiXoAA_ZI7.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/the-how-and-the-why"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "87d323718c17daf2b826",
       "type": "social",
       "source": "Bluesky",
@@ -3387,27 +3245,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "7144edb4ac1c3e23fb44",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Rock Bottom?*",
-      "summary": "No, but for real this time. Like, really for real.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-07T10:02:34.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!7vFp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHY59cZXWoAA3pOb.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "4c947f47a0039ca10dca",
       "type": "article",
       "source": "Sports Illustrated",
@@ -3563,6 +3400,75 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-11T13:00:28.149Z"
+    },
+    {
+      "id": "38b043018d34da9c9bda",
+      "type": "article",
+      "source": "Sports Illustrated",
+      "source_key": "sports_illustrated_knicks",
+      "title": "Knicks’ Andre Drummond Return Tease Carries a New Weight to It",
+      "summary": "The Knicks will be thrilled to welcome back their backup big man from a head injury, but the return of Andre Drummond is more complicated than that.",
+      "author": "Matthew Miranda",
+      "published_at": "2026-12-05T01:00:00.000Z",
+      "url": "https://www.si.com/nba/knicks/onsi/knicks-andre-drummond-return-tease-carries-new-weight-to-it-01m91cag4kr2",
+      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_95,w_2558,h_1438/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m91khynm2b2e0xb74s.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://www.si.com/nba/knicks/onsi/knicks-andre-drummond-return-tease-carries-new-weight-to-it-01m91cag4kr2",
+        "render_mode": "article_preview"
+      },
+      "image_checked_at": "2026-12-11T14:15:19.821Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
+      "id": "02fc3e9f6db3b26149f4",
+      "type": "article",
+      "source": "Sports Illustrated",
+      "source_key": "sports_illustrated_knicks",
+      "title": "Knicks’ 4 Biggest Needs Are Even Clearer After Rough December Start",
+      "summary": "The Knicks need to fix their backup center minutes, improve three-point defense, regain their rebounding edge, and pick up the pace to get back on track in December.",
+      "author": "Kento Kato",
+      "published_at": "2026-12-04T21:00:01.000Z",
+      "url": "https://www.si.com/nba/knicks/onsi/knicks-4-biggest-needs-even-clearer-after-rough-december-start-01m90xvn7wxy",
+      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_47,w_4901,h_2756/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m9185qwc9v71c0xc04.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://www.si.com/nba/knicks/onsi/knicks-4-biggest-needs-even-clearer-after-rough-december-start-01m90xvn7wxy",
+        "render_mode": "article_preview"
+      },
+      "image_checked_at": "2026-12-11T14:15:19.821Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
+      "id": "5b567bb12b7e162eed9c",
+      "type": "article",
+      "source": "Sports Illustrated",
+      "source_key": "sports_illustrated_knicks",
+      "title": "3 Things We’ve Learned About the Knicks in Their 10 Losses This Year",
+      "summary": "After losing their 10th game of the season, a chance to take stock of what's stood out in the Knicks' losses so far",
+      "author": "Matthew Miranda",
+      "published_at": "2026-12-04T17:00:01.000Z",
+      "url": "https://www.si.com/nba/knicks/onsi/3-things-weve-learned-about-knicks-their-10-losses-this-year-01m90v3a7kx1",
+      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_85,w_7570,h_4258/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m90v672kygjdg2h5bj.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://www.si.com/nba/knicks/onsi/3-things-weve-learned-about-knicks-their-10-losses-this-year-01m90v3a7kx1",
+        "render_mode": "article_preview"
+      },
+      "image_checked_at": "2026-12-11T14:15:19.822Z",
+      "image_source": "og:image",
+      "image_status": "available"
     }
   ],
   "clusters": []
