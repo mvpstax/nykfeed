@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T13:00:54.852Z",
+  "generated_at": "2026-12-11T13:15:42.357Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 117,
     "game_count": 0,
-    "refresh_duration_ms": 5377,
+    "refresh_duration_ms": 27774,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 0
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -94,25 +95,9 @@
     "images": {
       "available": 103,
       "missing": 14,
-      "article_pages_checked": 3
+      "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-11T13:00:54.852Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -173,7 +158,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 12
+        "likes": 13
       },
       "team": "NYK",
       "presentation": {
@@ -342,7 +327,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 1,
-        "likes": 6
+        "likes": 8
       },
       "team": "NYK",
       "presentation": {
@@ -3434,9 +3419,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/backup-pg-turning-from-knicks-strength-into-potential-concern-01m914ybm1yh",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-11T13:00:28.149Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-11T13:00:28.149Z"
     },
     {
       "id": "38b043018d34da9c9bda",
@@ -3480,9 +3465,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-4-biggest-needs-even-clearer-after-rough-december-start-01m90xvn7wxy",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-11T13:00:28.150Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-11T13:00:28.150Z"
     },
     {
       "id": "5b567bb12b7e162eed9c",
@@ -3503,9 +3488,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/3-things-weve-learned-about-knicks-their-10-losses-this-year-01m90v3a7kx1",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-11T13:00:28.151Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-11T13:00:28.151Z"
     }
   ],
   "clusters": []
