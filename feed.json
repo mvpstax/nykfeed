@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T04:31:16.564Z",
+  "generated_at": "2026-12-11T04:45:19.773Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,14 +17,14 @@
     ]
   },
   "meta": {
-    "item_count": 118,
+    "item_count": 117,
     "game_count": 0,
-    "refresh_duration_ms": 29333,
+    "refresh_duration_ms": 3333,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
         "ok": true,
-        "items": 18
+        "items": 19
       },
       {
         "source_key": "knicks_film_school",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 6
+        "items": 5
       },
       {
         "source_key": "cbs_sports_nba",
@@ -59,9 +59,8 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": false,
-        "items": 0,
-        "error": "This operation was aborted"
+        "ok": true,
+        "items": 0
       },
       {
         "source_key": "official_knicks_articles",
@@ -72,7 +71,7 @@
       {
         "source_key": "bluesky_knicks_feed",
         "ok": true,
-        "items": 30
+        "items": 29
       },
       {
         "source_key": "bluesky_courtside_knicks",
@@ -93,30 +92,72 @@
       }
     ],
     "images": {
-      "available": 101,
-      "missing": 17,
-      "article_pages_checked": 0
+      "available": 102,
+      "missing": 15,
+      "article_pages_checked": 2
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-11T04:31:16.564Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "39bc632e619c79c98678",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:uwunrc4me5vby6eef4xymwbh/app.bsky.feed.post/3n4el2nztyk25",
+      "author": "🏆Knicks Forever🏆",
+      "handle": "wildstreet.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:uwunrc4me5vby6eef4xymwbh/bafkreihgu3g4vm3s5tnv7aexgok7tpumbozp3zbinbzeyeq5yo7hdomewe",
+      "text": "Josh. ShamWow. Co-DPOG 💪🏽💪🏽\n🏆🧡💙 #knickssky",
+      "published_at": "2026-12-11T04:37:51.740Z",
+      "url": "https://bsky.app/profile/did:plc:uwunrc4me5vby6eef4xymwbh/post/3n4el2nztyk25",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:uwunrc4me5vby6eef4xymwbh/bafkreibzn6enkcalqkmg6ho63hliugrskodvk7ulsella52we253g4mxra",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:uwunrc4me5vby6eef4xymwbh/post/3n4el2nztyk25",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "61f9da128d8648c7eb5c",
+      "type": "article",
+      "source": "Sports Illustrated",
+      "source_key": "sports_illustrated_knicks",
+      "title": "5 Things the Knicks’ Box Score From Hornets Win Won’t Tell You",
+      "summary": "The Knicks broke their losing streak on Thursday against the Hornets, and there's a few things that stand out beyond the box score.",
+      "author": "Kento Kato",
+      "published_at": "2026-12-11T04:33:15.000Z",
+      "url": "https://www.si.com/nba/knicks/onsi/5-things-knicks-box-score-hornets-win-wont-tell-you-01m9hhp5n9w9",
+      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_520,w_2667,h_1500/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m9hnc3v0z30r6n5mzg.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://www.si.com/nba/knicks/onsi/5-things-knicks-box-score-hornets-win-wont-tell-you-01m9hhp5n9w9",
+        "render_mode": "article_preview"
+      },
+      "image_checked_at": "2026-12-11T04:45:19.474Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
     {
       "id": "6b92e20f73f72a55ce53",
       "type": "social",
@@ -304,7 +345,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 0,
-        "likes": 6
+        "likes": 7
       },
       "team": "NYK",
       "presentation": {
@@ -554,26 +595,26 @@
       "image_source": "source_feed"
     },
     {
-      "id": "bf75bc88f873666eda4e",
+      "id": "d8ab975267d7f805c12d",
       "type": "article",
       "source": "Yahoo Sports",
       "source_key": "yahoo_sports_nba",
-      "title": "Knicks end 5-game losing streak with 4th-quarter surge in 114-103 comeback win",
+      "title": "Knicks end 5-game losing streak with fourth-quarter surge in 114-103 comeback win",
       "summary": "Charlotte held a 10-point lead with just under eight minutes remaining in the game before the Knicks staged their big rally.",
       "author": "Ian Casselberry",
       "published_at": "2026-12-11T02:47:33.000Z",
-      "url": "https://sports.yahoo.com/nba/article/knicks-end-5-game-losing-streak-with-4th-quarter-surge-in-114-103-comeback-win-024733251.html",
+      "url": "https://sports.yahoo.com/nba/article/knicks-end-5-game-losing-streak-with-fourth-quarter-surge-in-114-103-comeback-win-043635087.html",
       "image_url": "https://s.yimg.com/lo/mysterio/api/3ef3706ddc2f624bf8fb1813246eff9e53ef8d69f51273f946d20056d771d1cb/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F1e5d60f9-c620-4d25-986b-e9ce0888d5e8",
       "team": "NYK",
       "presentation": {
         "open_mode": "drawer",
         "embed_attempt": true,
         "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/article/knicks-end-5-game-losing-streak-with-4th-quarter-surge-in-114-103-comeback-win-024733251.html"
+        "url": "https://sports.yahoo.com/nba/article/knicks-end-5-game-losing-streak-with-fourth-quarter-surge-in-114-103-comeback-win-043635087.html"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-11T04:45:19.474Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-11T03:00:50.095Z"
+      "image_status": "available"
     },
     {
       "id": "94ad3225f8ec44c88337",
@@ -939,7 +980,7 @@
       "engagement": {
         "replies": 2,
         "reposts": 0,
-        "likes": 6
+        "likes": 7
       },
       "team": "NYK",
       "presentation": {
@@ -1193,74 +1234,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "98c2a7ded8842be6b68e",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:fhtjzzv4thojnf4k5q6k2blv/app.bsky.feed.post/3n4eecngdcc2v",
-      "author": "Ainslie Binder",
-      "handle": "ainslieb.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:fhtjzzv4thojnf4k5q6k2blv/bafkreiek6urhwgdeyr4snotk4gdyxnl5qpw5aabasnzhbz22lrvcbk43oe",
-      "text": "Nice to win a home game! 🤭 #Knicks #NYON #NewYorkForever",
-      "published_at": "2026-12-11T02:37:03.348Z",
-      "url": "https://bsky.app/profile/did:plc:fhtjzzv4thojnf4k5q6k2blv/post/3n4eecngdcc2v",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 2
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:fhtjzzv4thojnf4k5q6k2blv/post/3n4eecngdcc2v",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
-      "id": "cff2ed45ac1f283bb524",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:qof4zqprgyiouvvslujfmjtn/app.bsky.feed.post/3n4eecdwcrs22",
-      "author": "Bobby B 🏆🏆",
-      "handle": "rudeboynyk.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:qof4zqprgyiouvvslujfmjtn/bafkreiavdivaktqjuj5x6m2vrqbybyfcnvoqsifm6zualisgnyg3e5n2hq",
-      "text": "The Knicks finally stopped the bleeding! 🙏🏾",
-      "published_at": "2026-12-11T02:36:53.387Z",
-      "url": "https://bsky.app/profile/did:plc:qof4zqprgyiouvvslujfmjtn/post/3n4eecdwcrs22",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 4
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:qof4zqprgyiouvvslujfmjtn/post/3n4eecdwcrs22",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
       "id": "b73379dbe588556c931e",
       "type": "article",
       "source": "Yahoo Sports",
@@ -1382,27 +1355,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://basketball.realgm.com/wiretap/288692/Which-Early-Season-Metrics-Offer-the-Strongest-Clues-About-the-NBA-Finalists"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "379c3b24da827ac13c76",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Knicks shopping Miles McBride in trade situation complicated by cap concerns",
-      "summary": "Sources have said for months that it’s unlikely he gets an extension with the Knicks.",
-      "author": null,
-      "published_at": "2026-12-10T18:21:00.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-shopping-miles-mcbride-trade-182100149.html",
-      "image_url": "https://media.zenfs.com/en/ny_post_sports_articles_389/370e9dd8fb045fbcf3c1367395563f6b.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/knicks-shopping-miles-mcbride-trade-182100149.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
