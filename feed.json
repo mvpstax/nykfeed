@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T00:15:51.621Z",
+  "generated_at": "2026-12-11T00:30:57.019Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 113,
+    "item_count": 119,
     "game_count": 0,
-    "refresh_duration_ms": 4312,
+    "refresh_duration_ms": 28521,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,9 +28,8 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": false,
-        "items": 0,
-        "error": "HTTP 403"
+        "ok": true,
+        "items": 20
       },
       {
         "source_key": "hoops_rumors",
@@ -59,8 +58,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 0
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -71,7 +71,7 @@
       {
         "source_key": "bluesky_knicks_feed",
         "ok": true,
-        "items": 29
+        "items": 30
       },
       {
         "source_key": "bluesky_courtside_knicks",
@@ -92,30 +92,118 @@
       }
     ],
     "images": {
-      "available": 108,
-      "missing": 5,
+      "available": 113,
+      "missing": 6,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-11T00:15:51.621Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "184d56c4dfbb69d6d8fb",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:ck7aajho5ziqo6lrs64rm4oc/app.bsky.feed.post/3n4e4slym4l2s",
+      "author": "New York Post ",
+      "handle": "nypost.com",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreidiskj7ofw6y7wdvzqtkt4woyd35sgapyfxkl53nmd7okjbsfcdpm",
+      "text": "Andre Drummond is out of the concussion 'darkness' and adjusting to his Knicks task",
+      "published_at": "2026-12-11T00:22:48.737Z",
+      "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n4e4slym4l2s",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreih37pzh3xh4dgbjphblujzswyvw3syotknzassbh3wqr26l6g7vhm",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n4e4slym4l2s",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "32ca0fb7fe4d45070461",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:ck7aajho5ziqo6lrs64rm4oc/app.bsky.feed.post/3n4e4oiloai2b",
+      "author": "New York Post ",
+      "handle": "nypost.com",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreidiskj7ofw6y7wdvzqtkt4woyd35sgapyfxkl53nmd7okjbsfcdpm",
+      "text": "It's been six months since OG Anunoby's miracle tip-in - vibes couldn't be more different for Knicks",
+      "published_at": "2026-12-11T00:20:30.777Z",
+      "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n4e4oiloai2b",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreig5kld4rold5zfuizvhnilhxzplcflega5iot2uybnoqc4scjbrfy",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n4e4oiloai2b",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "4d5cfa50942b8281487f",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:jrfb3vuymngqw3pq4247uhqw/app.bsky.feed.post/3n4e4hrdwbk2l",
+      "author": "CHAMP Jared 🏆🇦🇮🇰🇳",
+      "handle": "jaradx1467.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:jrfb3vuymngqw3pq4247uhqw/bafkreigae4ci5r7yfubdba3vglv2aj54hewcki6d2bwp3kiuwnmzfhfwtu",
+      "text": "Good start for the Knicks so far",
+      "published_at": "2026-12-11T00:16:45.298Z",
+      "url": "https://bsky.app/profile/did:plc:jrfb3vuymngqw3pq4247uhqw/post/3n4e4hrdwbk2l",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:jrfb3vuymngqw3pq4247uhqw/post/3n4e4hrdwbk2l",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
     {
       "id": "2c6cefc525310ba7e4e1",
       "type": "social",
@@ -138,7 +226,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 0
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -172,7 +260,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 1
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -1323,6 +1411,27 @@
       "image_source": "source_feed"
     },
     {
+      "id": "ed2adfd5c96edcf76128",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Thursday Subscriber Chat",
+      "summary": "Plus the Knicks are back in action.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-10T12:15:50.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/thursday-subscriber-chat-00c",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/thursday-subscriber-chat-00c"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "36acf383b1b1c85cc31d",
       "type": "article",
       "source": "Sports Illustrated",
@@ -1362,76 +1471,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.espn.com/nba/story/_/id/50733807/new-york-knicks-karl-anthony-towns-contract-mindset"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "cbd27a2defbb5e8973d0",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:vq76kvbhxplwtmmbi5om6p3v/app.bsky.feed.post/3n4cs6sktus2x",
-      "author": "Matt 🎙️🏀💙🧡",
-      "handle": "mattraytalk.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:vq76kvbhxplwtmmbi5om6p3v/bafkreifmzp37nn7mzdipc7c3aj2uqto7pzvgdqa4fpt47hzagx2rikdmom",
-      "text": "The #Knicks play today. But do they?!!!!!!",
-      "published_at": "2026-12-10T11:40:07.425Z",
-      "url": "https://bsky.app/profile/did:plc:vq76kvbhxplwtmmbi5om6p3v/post/3n4cs6sktus2x",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vq76kvbhxplwtmmbi5om6p3v/bafkreifus7ts7u2ptiix2drwetxwevfwpal7qmoh3tyz6ssz56xkzbko3e",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 5
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:vq76kvbhxplwtmmbi5om6p3v/post/3n4cs6sktus2x",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "cb913ee4087cd3e92f08",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:ck7aajho5ziqo6lrs64rm4oc/app.bsky.feed.post/3n4crbtni7i2z",
-      "author": "New York Post ",
-      "handle": "nypost.com",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreidiskj7ofw6y7wdvzqtkt4woyd35sgapyfxkl53nmd7okjbsfcdpm",
-      "text": "The Knicks' start has been troubling - here's how they turn things around",
-      "published_at": "2026-12-10T11:23:55.184Z",
-      "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n4crbtni7i2z",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreihwy74lljto7doqsknqb2rycvmlf3xnm5iboly2qs6ynmeqkg3pzm",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n4crbtni7i2z",
-        "render_mode": "native_social_card"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -2216,6 +2255,27 @@
       "image_checked_at": "2026-12-10T12:15:22.027Z"
     },
     {
+      "id": "361716410e8a3e548489",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "The Top 10 Moments of 2026",
+      "summary": "I needed to put a smile on my face.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-09T10:02:00.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/the-top-10-moments-of-2026",
+      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/a259e26b-b3cd-481b-8ace-b878d1468cf5_680x482.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/the-top-10-moments-of-2026"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "096dc398d47a7510f9e6",
       "type": "article",
       "source": "ESPN",
@@ -2721,6 +2781,27 @@
       "image_checked_at": "2026-12-10T15:15:20.050Z"
     },
     {
+      "id": "a0cabab6a2164123200a",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "The How & The Why",
+      "summary": "With the Knicks hovering around .500 and looking as blah as ever, what questions should we really be asking?",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-08T10:01:54.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/the-how-and-the-why",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!DavF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHY85itiXoAA_ZI7.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/the-how-and-the-why"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "87d323718c17daf2b826",
       "type": "social",
       "source": "Bluesky",
@@ -3167,6 +3248,27 @@
       "image_source": "source_feed"
     },
     {
+      "id": "7144edb4ac1c3e23fb44",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Rock Bottom?*",
+      "summary": "No, but for real this time. Like, really for real.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-07T10:02:34.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!7vFp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHY59cZXWoAA3pOb.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "4c947f47a0039ca10dca",
       "type": "article",
       "source": "Sports Illustrated",
@@ -3412,6 +3514,27 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-10T18:00:27.092Z"
+    },
+    {
+      "id": "56e76c33630aeef3be79",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Friday Subscriber Chat",
+      "summary": "Plus five stats that I don’t like.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-04T10:02:04.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-dad",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-dad"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     },
     {
       "id": "e0ff46a061d59706f608",
