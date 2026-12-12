@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-12T21:45:42.807Z",
+  "generated_at": "2026-12-12T22:00:50.867Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 116,
+    "item_count": 115,
     "game_count": 0,
-    "refresh_duration_ms": 6351,
+    "refresh_duration_ms": 30185,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,30 +93,37 @@
       }
     ],
     "images": {
-      "available": 101,
+      "available": 100,
       "missing": 15,
       "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-12T21:45:42.807Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "4b8eec03b0a123329e7c",
+      "type": "article",
+      "source": "Sports Illustrated",
+      "source_key": "sports_illustrated_knicks",
+      "title": "2 Ugly Side Effects Knicks Are Seeing From Mitchell Robinson Split",
+      "summary": "The Knicks are missing Mitchell Robinson more than ever. Andre Drummond's offensive struggles and defensive limitations have exposed a major weakness in New York's rotation.",
+      "author": "Kento Kato",
+      "published_at": "2026-12-12T22:00:00.000Z",
+      "url": "https://www.si.com/nba/knicks/onsi/2-ugly-side-effects-knicks-are-seeing-mitchell-robinson-split-01m9k6ty3znk",
+      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_75,w_4793,h_2696/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m9nayhyqn2hz8fs28j.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://www.si.com/nba/knicks/onsi/2-ugly-side-effects-knicks-are-seeing-mitchell-robinson-split-01m9k6ty3znk",
+        "render_mode": "article_preview"
+      },
+      "image_checked_at": "2026-12-12T22:00:50.449Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
     {
       "id": "3666aeb0bd62dc866936",
       "type": "social",
@@ -483,27 +491,6 @@
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
-    },
-    {
-      "id": "2a93650c13e76a1d842d",
-      "type": "article",
-      "source": "FOX Sports",
-      "source_key": "fox_sports_nba",
-      "title": "How To Bet Today's Best Games: Knicks-Heat, Kansas-UConn, More — Dec. 12",
-      "summary": "Check out how to bet Saturday in the NBA and men's college hoops.",
-      "author": null,
-      "published_at": "2026-12-12T15:19:07.000Z",
-      "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12",
-      "image_url": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/128/72/stokes-1211.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "7a804f393be0b4be54b3",
@@ -3390,29 +3377,6 @@
       "image_checked_at": "2026-12-11T23:15:23.702Z"
     },
     {
-      "id": "d5c7369247735e7df66f",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "3 Ways Knicks’ 5-Game Losing Streak Has Surprised Us the Most",
-      "summary": "The New York Knicks continue to compile the strangest title defense in NBA history, losing five straight to teams picked to finish far below them.",
-      "author": "Matthew Miranda",
-      "published_at": "2026-12-07T21:03:23.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/3-ways-knicks-5-game-losing-streak-has-surprised-us-the-most-01m991az62cy",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_5533,h_3112/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m991czam4sta1edr2d.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/3-ways-knicks-5-game-losing-streak-has-surprised-us-the-most-01m991az62cy",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-12T17:15:21.485Z"
-    },
-    {
       "id": "9283bcb1ce74eb697593",
       "type": "article",
       "source": "ESPN",
@@ -3494,9 +3458,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-towns-drummond-anunoby-brunson-diawara-dadiet.html"
       },
-      "image_checked_at": "2026-12-12T21:45:23.027Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-12T21:45:23.027Z"
     }
   ],
   "clusters": []
