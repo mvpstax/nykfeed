@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-12T15:15:40.064Z",
+  "generated_at": "2026-12-12T15:30:52.236Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 112,
+    "item_count": 116,
     "game_count": 0,
-    "refresh_duration_ms": 5315,
+    "refresh_duration_ms": 28783,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,9 +28,8 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": false,
-        "items": 0,
-        "error": "HTTP 403"
+        "ok": true,
+        "items": 20
       },
       {
         "source_key": "hoops_rumors",
@@ -40,7 +39,7 @@
       {
         "source_key": "realgm",
         "ok": true,
-        "items": 5
+        "items": 4
       },
       {
         "source_key": "espn",
@@ -59,8 +58,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 0
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,30 +92,83 @@
       }
     ],
     "images": {
-      "available": 96,
+      "available": 100,
       "missing": 16,
-      "article_pages_checked": 0
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-12T15:15:40.064Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "a7be057821b5b239a347",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:ck7aajho5ziqo6lrs64rm4oc/app.bsky.feed.post/3n4i7qslqwn2u",
+      "author": "New York Post ",
+      "handle": "nypost.com",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreidiskj7ofw6y7wdvzqtkt4woyd35sgapyfxkl53nmd7okjbsfcdpm",
+      "text": "The 'reset' that helped Jalen Brunson find a much-needed Knicks spark during incosistent stretch",
+      "published_at": "2026-12-12T15:26:08.474Z",
+      "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n4i7qslqwn2u",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreigacp4eehc5mdibnmxhpjpgxzksvtjrcoejibtqwk6bt2n2qexsry",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n4i7qslqwn2u",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "533b70fa5f2220c82940",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:uwunrc4me5vby6eef4xymwbh/app.bsky.feed.post/3n4i7jf3zh22w",
+      "author": "🏆Knicks Forever🏆",
+      "handle": "wildstreet.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:uwunrc4me5vby6eef4xymwbh/bafkreihgu3g4vm3s5tnv7aexgok7tpumbozp3zbinbzeyeq5yo7hdomewe",
+      "text": "“Clarkson remains out with plantar fasciitis, which I always find suspicious when he leaps off the bench to celebrate a teammate’s shot.” \n\nIncreasingly ridiculous takes from this outlet. Since when does celebrating a shot require the same fitness as playing an NBA game? DO BETTER.🤦🏽‍♀️ #knickssky",
+      "published_at": "2026-12-12T15:21:59.746Z",
+      "url": "https://bsky.app/profile/did:plc:uwunrc4me5vby6eef4xymwbh/post/3n4i7jf3zh22w",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:uwunrc4me5vby6eef4xymwbh/post/3n4i7jf3zh22w",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
     {
       "id": "7a804f393be0b4be54b3",
       "type": "article",
@@ -1296,78 +1349,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "5c7bae3be67e5b152a3e",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:wcthfe6ptjk4im6m6k7ouh4k/app.bsky.feed.post/3n4fxhsejht2f",
-      "author": "Knicks Film School",
-      "handle": "knickfilmskool.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:wcthfe6ptjk4im6m6k7ouh4k/bafkreiaua7de7rkwqcwzge56kmoxfdzuu47lfisptlzntxq3td4u4ek4ki",
-      "text": "\"It was a tour de force performance from the Knicks' best player... Karl-Anthony Towns\"\n\n@JCMacriNBA praises the Knicks big man for his performance (33pts, 10rbs, 6asts, 3stls, 2blks) vs the Hornets, to help lead the defending champs snapping their 5-game losing streak.",
-      "published_at": "2026-12-11T17:52:37.115Z",
-      "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n4fxhsejht2f",
-      "image_url": "https://video.bsky.app/watch/did%3Aplc%3Awcthfe6ptjk4im6m6k7ouh4k/bafkreigpqoejhkb3mwufwmhji4ubfdtswwibww6fkmfloqe2sswm5n26za/thumbnail.jpg",
-      "video_url": "https://video.bsky.app/watch/did%3Aplc%3Awcthfe6ptjk4im6m6k7ouh4k/bafkreigpqoejhkb3mwufwmhji4ubfdtswwibww6fkmfloqe2sswm5n26za/playlist.m3u8",
-      "video_type": "application/vnd.apple.mpegurl",
-      "video_poster_url": "https://video.bsky.app/watch/did%3Aplc%3Awcthfe6ptjk4im6m6k7ouh4k/bafkreigpqoejhkb3mwufwmhji4ubfdtswwibww6fkmfloqe2sswm5n26za/thumbnail.jpg",
-      "video_alt": null,
-      "video_aspect_ratio": {
-        "height": 1920,
-        "width": 1080
-      },
-      "engagement": {
-        "replies": 1,
-        "reposts": 2,
-        "likes": 11
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n4fxhsejht2f",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "7679f51eeab229309a49",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:o27xjpfc7mco63bmn62nzs42/app.bsky.feed.post/3n4fvchyx3c2y",
-      "author": "SYDNEY",
-      "handle": "sydneyandsports.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:o27xjpfc7mco63bmn62nzs42/bafkreihq4gf63xhjw3m2mgqizy2ynt7pb5nljbulajgzrtpsifsagfxf6y",
-      "text": "During our title run, a lot of people mentioned how similar the Knicks were to the '23 Nuggets. I often check in on the Nuggets because Jokic is one of the few stars I like and respect. Also an AG fan. Interestingly enough, Nuggets FO/ownership have seemingly botched everything since winning.",
-      "published_at": "2026-12-11T17:13:51.015Z",
-      "url": "https://bsky.app/profile/did:plc:o27xjpfc7mco63bmn62nzs42/post/3n4fvchyx3c2y",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 2,
-        "reposts": 0,
-        "likes": 3
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:o27xjpfc7mco63bmn62nzs42/post/3n4fvchyx3c2y",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
       "id": "7a2a4a7b0ed89d9cd9e8",
       "type": "article",
       "source": "Sports Illustrated",
@@ -1412,6 +1393,27 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-11T17:00:25.305Z"
+    },
+    {
+      "id": "4174a98913c13fdc0e59",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "THERE They Are",
+      "summary": "Behind a center who they’d be lost without, the Knicks finally dug deep.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-11T10:01:07.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/there-they-are",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!5YC6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-7_2131219073686032385.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/there-they-are"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     },
     {
       "id": "31e8d80961ab39a9b274",
@@ -1671,27 +1673,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "461b3531affbab6aa237",
-      "type": "article",
-      "source": "RealGM",
-      "source_key": "realgm",
-      "title": "Karl-Anthony Towns Wants To Keep Knicks Together Amid Contract Impasse",
-      "summary": "Karl-Anthony Towns says he wants to stay with the New York Knicks, even with his contract situation unresolved. The Knicks' latest offer to the star big man was a four-year deal worth about $200 million, sources told ESPN's Shams Charania. Towns holds a $61 million player option for next season, which he must decide upon in June. The Knicks' offer would mean a pay cut from his current annual salary, and it is below the value of his option. Towns is prepared to lower his contract for the 2027-28 season in exchange for a long-term deal. The two sides reached an impasse before training camp. Owner James Dolan and the team then announced that contract talks would be put off until after the season. Towns told ESPN he is not letting the uncertainty affect him. \"The money doesn't validate me,\" said Towns. \"Of course, I want to get my value, as we all know. As I should. I want to do what's best for this team. I want to keep this team together. \"I'm rich in life, man. I'm on some Bob Marley s---. I feel blessed. I just want to do my job at a high level and make New York proud, defend the championship at all costs. \"And the summer will be the summer.\" Towns said that winning last season's title did not change how he sees himself. \"It was more about letting go of getting that validation,\" said Towns. \"Winning a championship, but it never validated me. I thought it would, but I'd already come to peace with what I could provide this world. \"I came to peace with that, well before the chip. The chip was great, but I've already internally accepted me loving myself, and I got to a whole other level of loving myself when I got engaged.\" Towns got engaged last Christmas and married Jordyn Woods-Towns over the summer. Her support has helped Towns handle the contract uncertainty with a clear head. The 31-year-old said his outlook on expectations has changed with age. \"The expectations for me have always been high,\" said Towns. \"I've always been a big fish [in big ponds]. When you get older, you start thinking a little differently.\" Towns also talked about how he handles self-doubt and criticism. \"Do we all at any time feel 100% comfortable in our skin?\" said Towns. \"But what do we do? We set reminders for yourself, that you're a bad motherf---er. And sometimes you feel like you're dwindling and things ain't the way you want it to be. \"But to be able to have that mental toughness, that mental dexterity ... is it constructive criticism I need to [listen to] and be better? I think at 31, it becomes less personal.\" Towns' strong play could strengthen his position in free agency if he declines the option. He leads the NBA with 13.3 rebounds per game and is averaging 21.4 points while shooting 54% from the field. The defending champion Knicks have struggled to a 12-11 start and have lost five straight games.",
-      "author": null,
-      "published_at": "2026-12-10T15:01:49.000Z",
-      "url": "https://basketball.realgm.com/wiretap/288685/Karl-Anthony-Towns-Wants-To-Keep-Knicks-Together-Amid-Contract-Impasse",
-      "image_url": "https://basketball.realgm.com/images/nba/4.2/wiretap/photos/2006/Towns_Karlanthony_nyk_260420.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://basketball.realgm.com/wiretap/288685/Karl-Anthony-Towns-Wants-To-Keep-Knicks-Together-Amid-Contract-Impasse"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "37e182e681907d615b63",
       "type": "article",
       "source": "Sports Illustrated",
@@ -1731,6 +1712,27 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.cbssports.com/nba/news/nba-power-rankings-stephen-curry-warriors-knicks-pacers/"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "ed2adfd5c96edcf76128",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Thursday Subscriber Chat",
+      "summary": "Plus the Knicks are back in action.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-10T12:15:50.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/thursday-subscriber-chat-00c",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/thursday-subscriber-chat-00c"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -2418,9 +2420,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/and-ones-franchise-valuations-vegas-injuries-bal.html"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-12T15:30:52.039Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-11T15:30:22.853Z"
+      "image_status": "available"
     },
     {
       "id": "1eeba48d9f05f26579e3",
@@ -2514,6 +2516,27 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-11T17:00:25.699Z"
+    },
+    {
+      "id": "361716410e8a3e548489",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "The Top 10 Moments of 2026",
+      "summary": "I needed to put a smile on my face.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-09T10:02:00.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/the-top-10-moments-of-2026",
+      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/a259e26b-b3cd-481b-8ace-b878d1468cf5_680x482.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/the-top-10-moments-of-2026"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     },
     {
       "id": "a939ea7139cf4d8a6065",
@@ -2979,6 +3002,27 @@
       "image_checked_at": "2026-12-11T17:00:26.020Z"
     },
     {
+      "id": "a0cabab6a2164123200a",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "The How & The Why",
+      "summary": "With the Knicks hovering around .500 and looking as blah as ever, what questions should we really be asking?",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-08T10:01:54.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/the-how-and-the-why",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!DavF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHY85itiXoAA_ZI7.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/the-how-and-the-why"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "87d323718c17daf2b826",
       "type": "social",
       "source": "Bluesky",
@@ -3329,6 +3373,27 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.espn.com/nba/story/_/id/50710141/wiz-get-caporn-first-win-hand-knicks-5th-straight-loss"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "7144edb4ac1c3e23fb44",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Rock Bottom?*",
+      "summary": "No, but for real this time. Like, really for real.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-07T10:02:34.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!7vFp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHY59cZXWoAA3pOb.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678"
       },
       "image_status": "available",
       "image_source": "source_feed"
