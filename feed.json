@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-12T17:15:42.690Z",
+  "generated_at": "2026-12-12T17:30:45.149Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 114,
+    "item_count": 113,
     "game_count": 0,
-    "refresh_duration_ms": 7826,
+    "refresh_duration_ms": 28893,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,30 +93,48 @@
       }
     ],
     "images": {
-      "available": 98,
-      "missing": 16,
-      "article_pages_checked": 14
+      "available": 96,
+      "missing": 17,
+      "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-12T17:15:42.690Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "ad0e5d427ab82e81aa27",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:q3pz3drqilxuhvslc3vfwe4d/app.bsky.feed.post/3n4ifz5flts2w",
+      "author": "Knicks Chill Guy",
+      "handle": "coolguyknicks.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:q3pz3drqilxuhvslc3vfwe4d/bafkreiay5stzetjtoougeo4cdsm2buux6pigflz62yxp2hb5fh7essl4ly",
+      "text": "I miss OG Anunoby almost as much as the Knicks have the last few weeks",
+      "published_at": "2026-12-12T17:18:10.993Z",
+      "url": "https://bsky.app/profile/did:plc:q3pz3drqilxuhvslc3vfwe4d/post/3n4ifz5flts2w",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 1
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:q3pz3drqilxuhvslc3vfwe4d/post/3n4ifz5flts2w",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
     {
       "id": "70e286b0cf8576e3e429",
       "type": "article",
@@ -205,27 +224,6 @@
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
-    },
-    {
-      "id": "2a93650c13e76a1d842d",
-      "type": "article",
-      "source": "FOX Sports",
-      "source_key": "fox_sports_nba",
-      "title": "How To Bet Today's Best Games: Knicks-Heat, Kansas-UConn, More — Dec. 12",
-      "summary": "Check out how to bet Saturday in the NBA and men's college hoops.",
-      "author": null,
-      "published_at": "2026-12-12T15:19:07.000Z",
-      "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12",
-      "image_url": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/128/72/stokes-1211.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "7a804f393be0b4be54b3",
@@ -1358,41 +1356,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "5ea8f09170d141902f7c",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:wcthfe6ptjk4im6m6k7ouh4k/app.bsky.feed.post/3n4g2g4nngf2z",
-      "author": "Knicks Film School",
-      "handle": "knickfilmskool.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:wcthfe6ptjk4im6m6k7ouh4k/bafkreiaua7de7rkwqcwzge56kmoxfdzuu47lfisptlzntxq3td4u4ek4ki",
-      "text": "On today's edition of KFS After School, @JeffJSays & @shawnwithaW_ recap the past week of Knicks hoops, celebrate the end of the team's 5-game losing streak, look ahead to Saturday night's showdown in Miami & much more! \n\nWatch here or on YouTube (link below) at 2:30PM ET!",
-      "published_at": "2026-12-11T18:45:22.019Z",
-      "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n4g2g4nngf2z",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wcthfe6ptjk4im6m6k7ouh4k/bafkreia3odkb56deuonfhbizwb7jgmw5edvmewelyp33k4qn5zm4ppnjqu",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 4
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n4g2g4nngf2z",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "0db629a6e9eb604d5380",
       "type": "social",
       "source": "Bluesky",
@@ -1446,9 +1409,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/3-insights-knicks-close-win-over-hornets-gave-us-thursday-01m9jxf92wsw",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-12T17:15:20.380Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-12T17:15:20.380Z"
     },
     {
       "id": "8ffd25ac38c5c7417d5f",
@@ -1469,9 +1432,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/josh-hart-just-reminded-knicks-how-valuable-he-is-vs-hornets-01m9hj3rweef",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-12T17:15:20.381Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-12T17:15:20.381Z"
     },
     {
       "id": "31e8d80961ab39a9b274",
@@ -1534,9 +1497,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/5-things-knicks-box-score-hornets-win-wont-tell-you-01m9hhp5n9w9",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-12T17:15:20.382Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-12T17:15:20.382Z"
     },
     {
       "id": "e15078e43e1719cc0aa0",
@@ -1684,9 +1647,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/james-wiseman-knicks-future-likely-beyond-any-saving-now-01m9fz511y5g",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-12T17:15:20.774Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-12T17:15:20.774Z"
     },
     {
       "id": "7eff24522bb546350e3b",
@@ -1749,9 +1712,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/one-utterly-wrong-conclusion-being-drawn-amid-knicks-struggles-01m9fnmf67k1",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-12T17:15:20.790Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-12T17:15:20.790Z"
     },
     {
       "id": "ea4300ea08761c0adf5b",
@@ -1793,9 +1756,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/jordan-clarkson-knicks-return-could-be-bigger-than-most-realize-01m9cn9ph9dp",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-12T17:15:20.833Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-12T17:15:20.833Z"
     },
     {
       "id": "9fca54f7d5b4ef4e6b23",
@@ -1977,9 +1940,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-might-have-sneakily-perfect-tradewith-jazz-pursue-01m9e7bsggvs",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-12T17:15:20.895Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-12T17:15:20.895Z"
     },
     {
       "id": "d3bd52eafa732fdbd2ea",
@@ -2344,9 +2307,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/mason-plumlee-release-news-hits-knicks-desk-perfect-time-01m9dtp3bxz0",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-12T17:15:21.137Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-12T17:15:21.137Z"
     },
     {
       "id": "ec5579f937c332f57d1f",
@@ -2550,9 +2513,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-tyler-kolek-benching-doing-more-harm-than-good-01m9bqt9tca3",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-12T17:15:21.184Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-12T17:15:21.184Z"
     },
     {
       "id": "a939ea7139cf4d8a6065",
@@ -2735,9 +2698,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/5-two-way-centers-knicks-could-sign-for-breath-fresh-air-01m8z44hrbkq",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-12T17:15:21.212Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-12T17:15:21.212Z"
     },
     {
       "id": "3bec0a9e5ebaf721158d",
@@ -2828,9 +2791,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-last-game-exposed-inexcusable-execution-flaw-01m9bh1x3fe8",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-12T17:15:21.295Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-12T17:15:21.295Z"
     },
     {
       "id": "de5e01286e91ddf1ed91",
@@ -3013,9 +2976,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/4-ugly-knicks-trends-lay-bare-their-issues-during-current-skid-01m99ttd8n51",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-12T17:15:21.352Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-12T17:15:21.352Z"
     },
     {
       "id": "87d323718c17daf2b826",
@@ -3324,9 +3287,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/3-ways-knicks-5-game-losing-streak-has-surprised-us-the-most-01m991az62cy",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-12T17:15:21.485Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-12T17:15:21.485Z"
     },
     {
       "id": "878dd2302760b71a87a9",
@@ -3347,9 +3310,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/3-winners-3-losers-knicks-loss-wizards-01m98hj4pn2k",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-12T17:15:21.514Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-12T17:15:21.514Z"
     },
     {
       "id": "9283bcb1ce74eb697593",
