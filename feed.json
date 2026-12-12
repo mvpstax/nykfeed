@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-12T04:30:40.991Z",
+  "generated_at": "2026-12-12T04:45:48.065Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 113,
+    "item_count": 114,
     "game_count": 0,
-    "refresh_duration_ms": 5289,
+    "refresh_duration_ms": 29580,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 2
+        "items": 3
       },
       {
         "source_key": "cbs_sports_nba",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 0
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,31 +93,49 @@
       }
     ],
     "images": {
-      "available": 97,
+      "available": 98,
       "missing": 16,
-      "article_pages_checked": 2
+      "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-12T04:30:40.991Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": false,
-        "error": "HTTP 503"
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "9d31e5ff34a979bf1398",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:w4rbb3ujmqyqpowtyl7d7zii/app.bsky.feed.post/3n4h3j5qe422i",
+      "author": "Knicks Numbers",
+      "handle": "knicksnumbers.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:w4rbb3ujmqyqpowtyl7d7zii/bafkreidkdfztt6s4fyhts6vzrp3oh2u726m2m7hfnihqp6aqs7n7hlhwtu",
+      "text": "36-17 in Q4 & 27 pts off 17 TOVs snapped the 5-game skid — but NYK still missed our defensive keys vs. CHA.\n\nIs 15-8 Miami (Giannis & Bam) a trap tomorrow on ABC without OG?\n\nFull Hornets receipts + Heat preview 👇\nyoutu.be/Nm6xXZR2iLQ",
+      "published_at": "2026-12-12T04:37:37.320Z",
+      "url": "https://bsky.app/profile/did:plc:w4rbb3ujmqyqpowtyl7d7zii/post/3n4h3j5qe422i",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:w4rbb3ujmqyqpowtyl7d7zii/bafkreibakaa4zzifxmd7nlxuwcu4h65jnwvanlygvvspvw7m4yx4mfnvxy",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:w4rbb3ujmqyqpowtyl7d7zii/post/3n4h3j5qe422i",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "2dfbcf30e0c173fe7602",
       "type": "social",
@@ -137,7 +156,7 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 0,
+        "replies": 1,
         "reposts": 0,
         "likes": 2
       },
@@ -172,8 +191,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 1,
-        "reposts": 0,
-        "likes": 3
+        "reposts": 1,
+        "likes": 4
       },
       "team": "NYK",
       "presentation": {
@@ -206,8 +225,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 0,
-        "reposts": 0,
-        "likes": 7
+        "reposts": 1,
+        "likes": 8
       },
       "team": "NYK",
       "presentation": {
@@ -278,8 +297,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 0,
-        "reposts": 0,
-        "likes": 1
+        "reposts": 1,
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -312,8 +331,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 1,
-        "reposts": 0,
-        "likes": 3
+        "reposts": 1,
+        "likes": 4
       },
       "team": "NYK",
       "presentation": {
@@ -346,8 +365,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 0,
-        "reposts": 0,
-        "likes": 0
+        "reposts": 1,
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -381,7 +400,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 1
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -414,8 +433,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 0,
-        "reposts": 0,
-        "likes": 1
+        "reposts": 1,
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -550,8 +569,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 0,
-        "reposts": 0,
-        "likes": 0
+        "reposts": 1,
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -562,6 +581,27 @@
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
+    },
+    {
+      "id": "e7b611f8607347adee7c",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Knicks face Miles McBride trade challenge amid tough center search",
+      "summary": "Knicks’ trade plans starting to look murkier as season progresses",
+      "author": null,
+      "published_at": "2026-12-12T01:58:31.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-face-miles-mcbride-trade-015831830.html",
+      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/73d9788ca802c9c90e3787fffc25c620.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/knicks-face-miles-mcbride-trade-015831830.html"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     },
     {
       "id": "ac7a75f41d1789123440",
@@ -748,7 +788,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -893,9 +933,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 1,
+        "replies": 2,
         "reposts": 0,
-        "likes": 1
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -1079,7 +1119,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 2,
-        "likes": 8
+        "likes": 9
       },
       "team": "NYK",
       "presentation": {
@@ -1114,7 +1154,7 @@
       "engagement": {
         "replies": 2,
         "reposts": 0,
-        "likes": 2
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -1290,41 +1330,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "4256276eba337b23255c",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:vcumvue2gcsxexermtdg6cr7/app.bsky.feed.post/3n4fmx7nnpc26",
-      "author": "Tommy Beer",
-      "handle": "tommybeernba.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:vcumvue2gcsxexermtdg6cr7/bafkreifi5xitqwmihnc6t7jaskafbqemysh5klbfju44ks527gz43xw6pe",
-      "text": "🚨 New Words 🚨\n\nAdversity Is a Privilege\n\n​Behind another masterful performance from Karl-Anthony Towns and a rediscovered competitive edge, the Knicks snap their five-game losing streak in Charlotte.\n\n📬 Freshly Delivered to Inboxes 📬\n\ntommybeer.substack.com/p/adversity-...",
-      "published_at": "2026-12-11T14:44:23.225Z",
-      "url": "https://bsky.app/profile/did:plc:vcumvue2gcsxexermtdg6cr7/post/3n4fmx7nnpc26",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcumvue2gcsxexermtdg6cr7/bafkreihzygh7de6cze3hvvkrmk2youm2pw6f6n5ker76he3iyjcg33l6ly",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 1,
-        "reposts": 2,
-        "likes": 6
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:vcumvue2gcsxexermtdg6cr7/post/3n4fmx7nnpc26",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "8ffd25ac38c5c7417d5f",
       "type": "article",
       "source": "Sports Illustrated",
@@ -1430,9 +1435,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/injury-notes-mobley-markkanen-wemby-harper-anunoby-more.html"
       },
-      "image_checked_at": "2026-12-12T04:30:21.449Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-12T04:30:21.449Z"
     },
     {
       "id": "cbe85bdeff9936d15308",
@@ -3351,9 +3356,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-towns-drummond-anunoby-brunson-diawara-dadiet.html"
       },
-      "image_checked_at": "2026-12-12T04:30:21.450Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-12T04:30:21.450Z"
     },
     {
       "id": "0ce8f438ca76a5bb91e1",
