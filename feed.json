@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-12T00:46:01.021Z",
+  "generated_at": "2026-12-12T01:00:27.353Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 113,
     "game_count": 0,
-    "refresh_duration_ms": 28057,
+    "refresh_duration_ms": 5380,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -59,9 +59,8 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": false,
-        "items": 0,
-        "error": "This operation was aborted"
+        "ok": true,
+        "items": 0
       },
       {
         "source_key": "official_knicks_articles",
@@ -95,28 +94,35 @@
     "images": {
       "available": 108,
       "missing": 5,
-      "article_pages_checked": 0
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-12T00:46:01.021Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "ac7a75f41d1789123440",
+      "type": "article",
+      "source": "Sports Illustrated",
+      "source_key": "sports_illustrated_knicks",
+      "title": "Mike Brown Might’ve Teased Knicks’ Top Trade Target on Thursday",
+      "summary": "Mike Brown's glowing comments about Moussa Diabate have reignited speculation about the Knicks' interest in the Hornets center as New York searches for a backup big man.",
+      "author": "Kento Kato",
+      "published_at": "2026-12-12T01:00:00.000Z",
+      "url": "https://www.si.com/nba/knicks/onsi/mike-brown-mightve-teased-knicks-top-trade-target-thursday-01m9k3e8ksez",
+      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_5455,h_3068/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m9kkw7r4y44x5czd15.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://www.si.com/nba/knicks/onsi/mike-brown-mightve-teased-knicks-top-trade-target-thursday-01m9k3e8ksez",
+        "render_mode": "article_preview"
+      },
+      "image_checked_at": "2026-12-12T01:00:27.132Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
     {
       "id": "a9830953f04dc20c066a",
       "type": "social",
@@ -3397,29 +3403,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-11T17:00:26.245Z"
-    },
-    {
-      "id": "38b043018d34da9c9bda",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "Knicks’ Andre Drummond Return Tease Carries a New Weight to It",
-      "summary": "The Knicks will be thrilled to welcome back their backup big man from a head injury, but the return of Andre Drummond is more complicated than that.",
-      "author": "Matthew Miranda",
-      "published_at": "2026-12-05T01:00:00.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/knicks-andre-drummond-return-tease-carries-new-weight-to-it-01m91cag4kr2",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_95,w_2558,h_1438/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m91khynm2b2e0xb74s.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/knicks-andre-drummond-return-tease-carries-new-weight-to-it-01m91cag4kr2",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-11T17:00:26.268Z"
     }
   ],
   "clusters": []
