@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-12T13:46:02.675Z",
+  "generated_at": "2026-12-12T14:00:31.052Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 112,
     "game_count": 0,
-    "refresh_duration_ms": 28327,
+    "refresh_duration_ms": 4827,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,9 +28,8 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": false,
-        "items": 0,
-        "error": "HTTP 403"
+        "ok": true,
+        "items": 20
       },
       {
         "source_key": "hoops_rumors",
@@ -39,8 +38,9 @@
       },
       {
         "source_key": "realgm",
-        "ok": true,
-        "items": 5
+        "ok": false,
+        "items": 0,
+        "error": "terminated"
       },
       {
         "source_key": "espn",
@@ -59,9 +59,8 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": false,
-        "items": 0,
-        "error": "This operation was aborted"
+        "ok": true,
+        "items": 0
       },
       {
         "source_key": "official_knicks_articles",
@@ -97,23 +96,7 @@
       "missing": 16,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-12T13:46:02.675Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -1148,27 +1131,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "df96038f31d39adbe6f4",
-      "type": "article",
-      "source": "RealGM",
-      "source_key": "realgm",
-      "title": "Julius Randle Buzz Grows As Kings Weigh Domantas Sabonis Swap",
-      "summary": "There is talk around the league that Brooklyn Nets forward Julius Randle could be traded to the Sacramento Kings, ESPN's Tim MacMahon reports. The trade would reunite Randle with Kings general manager Scott Perry. Perry was in the New York Knicks' front office for most of Randle's time with that franchise. In that scenario, Randle would be the centerpiece of a package for center Domantas Sabonis. Sabonis will be on a $48.6 million expiring contract next season. The Kings have shopped Sabonis on the trade market for the past year. Brooklyn could see that contract as a plus. The Nets are known to be chasing a trade for a star, and a large expiring deal next season could help them build one. \"They're just going to keep putting the money further out until they can find somebody they can really go get,\" said a West executive. Randle, a three-time All-Star, is putting up strong numbers for a Brooklyn team that is outside of playoff contention. Randle holds a $35.8 million player option and could become a free agent. One West executive believes Randle could be open to a new deal. \"I wouldn't be surprised if Randle would listen to the idea of opting out and taking a haircut on salary to assure himself more guaranteed money [long term],\" said a West executive. \"That could positively affect his value if a team knew he'd be willing to redo his deal.\"",
-      "author": null,
-      "published_at": "2026-12-11T19:27:18.000Z",
-      "url": "https://basketball.realgm.com/wiretap/288782/Julius-Randle-Buzz-Grows-As-Kings-Weigh-Domantas-Sabonis-Swap",
-      "image_url": "https://basketball.realgm.com/images/nba/4.2/wiretap/photos/2006/Randle_Julius_bkn_261104.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://basketball.realgm.com/wiretap/288782/Julius-Randle-Buzz-Grows-As-Kings-Weigh-Domantas-Sabonis-Swap"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "5ea8f09170d141902f7c",
       "type": "social",
       "source": "Bluesky",
@@ -1392,6 +1354,27 @@
       "image_checked_at": "2026-12-11T17:00:25.305Z"
     },
     {
+      "id": "4174a98913c13fdc0e59",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "THERE They Are",
+      "summary": "Behind a center who they’d be lost without, the Knicks finally dug deep.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-11T10:01:07.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/there-they-are",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!5YC6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-7_2131219073686032385.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/there-they-are"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "31e8d80961ab39a9b274",
       "type": "article",
       "source": "ESPN",
@@ -1408,27 +1391,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "http://www.espn.com/nba/preview?gameId=401910094"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "bec7cc2ed46af285b0a2",
-      "type": "article",
-      "source": "RealGM",
-      "source_key": "realgm",
-      "title": "Nets Trade Michael Porter Jr., Terance Mann, Draft Picks To Pelicans For Trey Murphy III, Jordan Poole",
-      "summary": "The Brooklyn Nets traded Michael Porter Jr., Terance Mann, two first-round picks and two second-round picks to the New Orleans Pelicans for Trey Murphy III and Jordan Poole on Thursday night. The two first-round picks include a top-16 protected pick in 2027 that originally belonged to the Knicks and the least favorable 2029 pick between the Suns, Rockets, and Mavs. One of the second-round picks is via the Lakers in 2027, with the other second-round pick from the Nets. The Nets also defeated the Pelicans 121-116 in overtime on Thursday night before the trade was finalized. Murphy had made it clear to the Pelicans over the past month that he wanted to play elsewhere. Marc Stein of The Stein Line adds that the Pelicans are also looking to re-sign Porter to a contract extension.",
-      "author": null,
-      "published_at": "2026-12-11T05:07:18.000Z",
-      "url": "https://basketball.realgm.com/wiretap/288694/Nets-Trade-Michael-Porter-Jr-Terance-Mann-Draft-Picks-To-Pelicans-For-Trey-Murphy-III-Jordan-Poole",
-      "image_url": "https://basketball.realgm.com/images/nba/4.2/wiretap/photos/2006/Murphy_Trey_nop_260626.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://basketball.realgm.com/wiretap/288694/Nets-Trade-Michael-Porter-Jr-Terance-Mann-Draft-Picks-To-Pelicans-For-Trey-Murphy-III-Jordan-Poole"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1542,48 +1504,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "25e4d7b8cb24176589f1",
-      "type": "article",
-      "source": "RealGM",
-      "source_key": "realgm",
-      "title": "Victor Wembanyama Plans To Play In NBA Cup Final Despite Knee Bruise",
-      "summary": "San Antonio Spurs star Victor Wembanyama is questionable for Friday's NBA Cup final against the Boston Celtics with a left knee bruise. Wembanyama said on Thursday that he plans to play anyway. \"I intend to play every game of my career, so, yeah,\" said Wembanyama. The 22-year-old did not appear to be heading to practice after his news conference at Hinkle Fieldhouse in Indianapolis. Spurs coach Mitch Johnson made it clear the team will not let the stakes of the final affect its decision. \"We will not risk or sacrifice their greater good or well-being long term,\" said Johnson. \"We will not sacrifice or risk the fact that we have a lot of games and months left of the season for one night. So as excited as we are to be here and as enthusiastic as we are to experience this in a very competitive game against a high-level team, we will not make any decisions that will be determined or influenced by those circumstances.\" Dylan Harper is also questionable with a right ankle sprain. Keldon Johnson will miss extended time with a hamstring injury . San Antonio is the first team to reach the NBA Cup final in back-to-back seasons. The Spurs lost to the New York Knicks 124-113 in last year's final and then fell to New York in five games in the NBA Finals. Wembanyama said the game carries real weight for the team, including the prize money for staff and two-way players. \"This game matters,\" said Wembanyama. \"I love basketball. I love competing at the highest level. And I feel like I also want the staff and the two-way ... players to get the Cup money as well.\" Wembanyama did not call it revenge for last season's losses. \"I would say it's bigger than this,\" said Wembanyama. \"There are new challenges every year, (the Cup final) is going to be different. That's not what I would call it (revenge), but it matters.\"",
-      "author": null,
-      "published_at": "2026-12-10T21:47:44.000Z",
-      "url": "https://basketball.realgm.com/wiretap/288693/Victor-Wembanyama-Plans-To-Play-In-NBA-Cup-Final-Despite-Knee-Bruise",
-      "image_url": "https://basketball.realgm.com/images/nba/4.2/wiretap/photos/2006/Wembanyama_Victor_sas_260226.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://basketball.realgm.com/wiretap/288693/Victor-Wembanyama-Plans-To-Play-In-NBA-Cup-Final-Despite-Knee-Bruise"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "bb7f13fea5dca5a04ad5",
-      "type": "article",
-      "source": "RealGM",
-      "source_key": "realgm",
-      "title": "Which Early-Season Metrics Offer the Strongest Clues About the NBA Finalists?",
-      "summary": "Early win-loss records can be distorted by close games, weaker schedules, or short stretches of exceptional shooting. Possession-adjusted efficiency and supporting Four Factors metrics offer a better indication of which teams have the statistical profile to reach the 2027 NBA Finals. A strong record in November means considerably more when the underlying numbers support it. These metrics also feed into prediction models that simulate regular-season standings and potential playoff matchups. Sports betting markets account for similar performance indicators when calculating conference and championship probabilities. The odds for potential NBA finalists on sites like the Betsson sports betting platform reflect assessments of team efficiency, roster strength, and projected results. However, with most of the 2026-27 schedule still ahead, the sustainability of those early performances remains the biggest question. Net Rating Is a Stronger Starting Point Than Win Percentage A team sitting near the top of its conference with a modest point differential deserves more scrutiny than one consistently winning by double digits. Both might have similar records through the opening month, but the underlying performances suggest different trajectories over an 82-game season. Net rating helps establish that distinction by measuring the difference between offensive and defensive production per 100 possessions. Adjusting for pace allows analysts to compare teams without giving faster offenses an artificial statistical advantage. Schedule strength adds another dimension to the comparison. A favorable opening schedule can inflate efficiency numbers, particularly when several opponents are dealing with injuries or defensive problems. The more revealing stretch will come when early conference leaders face stronger opposition on the road. Maintaining a high net rating through those matchups would strengthen their case as potential finalists. The Four Factors Show What Is Behind a Team's Winning Record Net rating establishes how well a team is performing, but the Four Factors explain where that advantage comes from. Developed by basketball analyst Dean Oliver, the framework breaks possession efficiency into four statistical components that influence the outcome of games. Effective field goal percentage (eFG%): Measures shooting efficiency while accounting for the additional value of three-pointers. Turnover percentage (TOV%): Shows how frequently possessions end without a shot due to turnovers. Offensive rebounding percentage (OREB%): Measures how effectively teams recover available rebounds following missed shots. Free-throw rate (FTr): Establishes how frequently teams reach the free-throw line relative to their field goal attempts. Around Week 5 of the 2026-27 season, an Average Four Factor Index (aFFI) of approximately 56.28 emerged as a statistical dividing point between early contenders and the rest of the league in one assessment. Teams performing well across multiple categories have more ways to win games, particularly when facing the same opponent repeatedly during a playoff series. Defensive Rating Can Expose Weaknesses in High-Scoring Contenders Some of the NBA's most productive regular-season offenses encounter problems once the playoffs begin. Transition opportunities become harder to generate, opponents target defensive mismatches more frequently, and coaching staffs have several games to exploit the same weaknesses. That makes defensive rating one of the more revealing statistics when assessing potential finalists. A team allowing relatively few points per 100 possessions can remain competitive even when its offense has an inefficient night. San Antonio offers an interesting case early in the 2026-27 campaign. Victor Wembanyama is averaging 3.83 blocks per game , giving the Spurs a defensive presence capable of changing how opponents approach possessions around the basket. His impact, however, extends beyond recorded blocks. Opposing guards may abandon drives, centers may settle for shots farther from the rim, and offenses may redirect possessions toward the perimeter. The Spurs still need to defend those perimeter attempts effectively. Strong rim protection loses some of its value when opponents consistently generate uncontested corner threes or recover missed shots. For San Antonio and other Western Conference contenders, opponent effective field goal percentage, defensive rebounding, and half-court defensive efficiency will help establish how well their defenses might hold up across seven games. Half-Court Scoring Is a Better Test of Playoff Readiness Offensive rating can establish which teams score most efficiently, but it does not necessarily explain how that production will translate into postseason basketball. An offense generating a substantial percentage of its points in transition faces a different challenge when opponents consistently get back and organize their defense. Half-court possessions become particularly revealing against teams capable of switching screens, protecting the paint, and limiting open perimeter attempts. Three-point dependency also deserves attention. A team converting above its established shooting averages during the opening month could see its offensive rating decline without making any significant tactical changes. The ability to generate efficient possessions when perimeter shots are not falling is a stronger indication of offensive depth. Offensive rebounding gives teams another route to scoring, while consistent rim pressure can generate free throws and put opposing defenders into foul trouble. Both reduce the pressure on outside shooters to maintain exceptional conversion rates. Analysts should also monitor how frequently leading offenses generate assisted baskets against organized defenses. Heavy dependence on difficult isolation attempts can become problematic when opponents repeatedly send help toward the same scorer. First-Month Projections Point Toward Competitive Conference Races The first month of the 2026-27 season has already produced some separation in projected regular-season standings. However, the expected win totals suggest that neither conference has an overwhelming leader. A first-month standings projection published by Yahoo Sports placed the following franchises at the top of each conference. Western Conference: San Antonio Spurs: 57.4 projected wins. Houston Rockets: 54.2 projected wins. Oklahoma City Thunder: 52.9 projected wins. Eastern Conference: Boston Celtics: 55.1 projected wins. Detroit Pistons: 52.2 projected wins. New York Knicks: 51.1 projected wins. San Antonio holds a projected advantage of 3.2 wins over Houston, while just four wins separate Boston and New York. With most of the schedule remaining, those margins leave considerable room for movement. Finishing first rather than third could determine home-court advantage in a conference semifinal or final. However, a 57-win projection does not automatically make San Antonio a stronger postseason team than Oklahoma City. Regular-season forecasting rewards consistency across a long schedule, whereas playoff basketball places greater emphasis on specific matchups, rotation quality, and tactical adjustments. Star Production Needs to Hold Up Against Different Defensive Schemes Several of the NBA's leading players are producing exceptional numbers through the opening weeks of the 2026-27 season. Their scoring and defensive contributions will naturally influence how their respective teams are evaluated throughout the championship race. Among the standout individual averages are: Luka Dončić: 36.6 points per game . Shai Gilgeous-Alexander: 32.1 points per game. Victor Wembanyama: 30.7 points and 3.83 blocks per game. Giannis Antetokounmpo: 28.4 points and 12.69 rebounds per game. The next question is how effectively that production translates against different defensive schemes. High-volume scorers face more aggressive help coverage during the playoffs, forcing them to make quicker decisions and rely more heavily on their supporting cast. Clutch Numbers Deserve Attention but Not Too Much Weight Winning close games is often presented as evidence that a team is ready for postseason basketball. Through the first month of an NBA season, however, clutch records can be among the more misleading statistical indicators. The NBA defines clutch situations as possessions during the final five minutes of the fourth quarter or overtime when the scoring margin is five points or fewer. At this stage of the season, some teams may have played relatively few possessions under those conditions. A handful of difficult three-pointers or missed opposing free throws can therefore have a disproportionate effect on clutch ratings. Rather than focusing exclusively on close-game records, analysts should examine the quality of possessions leading to those results. Late-game turnover percentage, shot selection, and half-court execution provide more information about a team's decision-making under pressure. Defensive execution matters equally, particularly when opponents attempt to isolate weaker defenders through repeated screening actions. By February and March, larger clutch samples should make it easier to distinguish repeatable late-game execution from the variance influencing November's results. Recent Championship History Makes a Wider Contender Field Worth Considering Between 2000 and 2018, only eight different NBA franchises won a championship. Four of those teams won just once, leaving the other four responsible for 15 titles across that period. Previous championship success was often a reasonable starting point when identifying the following season's contenders. The distribution of championships has become considerably less concentrated since 2018. That shift makes current team efficiency more informative than simply looking at which franchises have recently reached the Finals. A team projected to finish third or fourth in its conference could still develop a stronger postseason profile than the regular-season leader. Improvements in defensive efficiency, lineup combinations, or half-court scoring can change the balance of a potential playoff matchup without immediately producing a dramatic change in the standings. For the 2027 Finals race, net rating supported by balanced Four Factors numbers remains the strongest early statistical combination. Defensive efficiency and lineup performance can then help narrow the field further. November's numbers have established an initial group of contenders. The next several months will reveal which teams can sustain those possession advantages against stronger schedules, changing rotations, and opponents increasingly familiar with their offensive and defensive schemes.",
-      "author": null,
-      "published_at": "2026-12-10T21:33:42.000Z",
-      "url": "https://basketball.realgm.com/wiretap/288692/Which-Early-Season-Metrics-Offer-the-Strongest-Clues-About-the-NBA-Finalists",
-      "image_url": "https://basketball.realgm.com/images/nba/4.2/wiretap/photos/2006/Doncic_Luka_lal_250327.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://basketball.realgm.com/wiretap/288692/Which-Early-Season-Metrics-Offer-the-Strongest-Clues-About-the-NBA-Finalists"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "6a9574aca9621fb2eb07",
       "type": "article",
       "source": "Sports Illustrated",
@@ -1649,27 +1569,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "461b3531affbab6aa237",
-      "type": "article",
-      "source": "RealGM",
-      "source_key": "realgm",
-      "title": "Karl-Anthony Towns Wants To Keep Knicks Together Amid Contract Impasse",
-      "summary": "Karl-Anthony Towns says he wants to stay with the New York Knicks, even with his contract situation unresolved. The Knicks' latest offer to the star big man was a four-year deal worth about $200 million, sources told ESPN's Shams Charania. Towns holds a $61 million player option for next season, which he must decide upon in June. The Knicks' offer would mean a pay cut from his current annual salary, and it is below the value of his option. Towns is prepared to lower his contract for the 2027-28 season in exchange for a long-term deal. The two sides reached an impasse before training camp. Owner James Dolan and the team then announced that contract talks would be put off until after the season. Towns told ESPN he is not letting the uncertainty affect him. \"The money doesn't validate me,\" said Towns. \"Of course, I want to get my value, as we all know. As I should. I want to do what's best for this team. I want to keep this team together. \"I'm rich in life, man. I'm on some Bob Marley s---. I feel blessed. I just want to do my job at a high level and make New York proud, defend the championship at all costs. \"And the summer will be the summer.\" Towns said that winning last season's title did not change how he sees himself. \"It was more about letting go of getting that validation,\" said Towns. \"Winning a championship, but it never validated me. I thought it would, but I'd already come to peace with what I could provide this world. \"I came to peace with that, well before the chip. The chip was great, but I've already internally accepted me loving myself, and I got to a whole other level of loving myself when I got engaged.\" Towns got engaged last Christmas and married Jordyn Woods-Towns over the summer. Her support has helped Towns handle the contract uncertainty with a clear head. The 31-year-old said his outlook on expectations has changed with age. \"The expectations for me have always been high,\" said Towns. \"I've always been a big fish [in big ponds]. When you get older, you start thinking a little differently.\" Towns also talked about how he handles self-doubt and criticism. \"Do we all at any time feel 100% comfortable in our skin?\" said Towns. \"But what do we do? We set reminders for yourself, that you're a bad motherf---er. And sometimes you feel like you're dwindling and things ain't the way you want it to be. \"But to be able to have that mental toughness, that mental dexterity ... is it constructive criticism I need to [listen to] and be better? I think at 31, it becomes less personal.\" Towns' strong play could strengthen his position in free agency if he declines the option. He leads the NBA with 13.3 rebounds per game and is averaging 21.4 points while shooting 54% from the field. The defending champion Knicks have struggled to a 12-11 start and have lost five straight games.",
-      "author": null,
-      "published_at": "2026-12-10T15:01:49.000Z",
-      "url": "https://basketball.realgm.com/wiretap/288685/Karl-Anthony-Towns-Wants-To-Keep-Knicks-Together-Amid-Contract-Impasse",
-      "image_url": "https://basketball.realgm.com/images/nba/4.2/wiretap/photos/2006/Towns_Karlanthony_nyk_260420.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://basketball.realgm.com/wiretap/288685/Karl-Anthony-Towns-Wants-To-Keep-Knicks-Together-Amid-Contract-Impasse"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "37e182e681907d615b63",
       "type": "article",
       "source": "Sports Illustrated",
@@ -1709,6 +1608,27 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.cbssports.com/nba/news/nba-power-rankings-stephen-curry-warriors-knicks-pacers/"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "ed2adfd5c96edcf76128",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Thursday Subscriber Chat",
+      "summary": "Plus the Knicks are back in action.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-10T12:15:50.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/thursday-subscriber-chat-00c",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/thursday-subscriber-chat-00c"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -2494,6 +2414,27 @@
       "image_checked_at": "2026-12-11T17:00:25.699Z"
     },
     {
+      "id": "361716410e8a3e548489",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "The Top 10 Moments of 2026",
+      "summary": "I needed to put a smile on my face.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-09T10:02:00.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/the-top-10-moments-of-2026",
+      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/a259e26b-b3cd-481b-8ace-b878d1468cf5_680x482.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/the-top-10-moments-of-2026"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "a939ea7139cf4d8a6065",
       "type": "social",
       "source": "Bluesky",
@@ -2957,6 +2898,27 @@
       "image_checked_at": "2026-12-11T17:00:26.020Z"
     },
     {
+      "id": "a0cabab6a2164123200a",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "The How & The Why",
+      "summary": "With the Knicks hovering around .500 and looking as blah as ever, what questions should we really be asking?",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-08T10:01:54.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/the-how-and-the-why",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!DavF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHY85itiXoAA_ZI7.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/the-how-and-the-why"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "87d323718c17daf2b826",
       "type": "social",
       "source": "Bluesky",
@@ -3307,6 +3269,27 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.espn.com/nba/story/_/id/50710141/wiz-get-caporn-first-win-hand-knicks-5th-straight-loss"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "7144edb4ac1c3e23fb44",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Rock Bottom?*",
+      "summary": "No, but for real this time. Like, really for real.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-07T10:02:34.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!7vFp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHY59cZXWoAA3pOb.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678"
       },
       "image_status": "available",
       "image_source": "source_feed"
