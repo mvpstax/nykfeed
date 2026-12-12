@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-12T21:30:46.150Z",
+  "generated_at": "2026-12-12T21:45:23.165Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 120,
+    "item_count": 116,
     "game_count": 0,
-    "refresh_duration_ms": 2093,
+    "refresh_duration_ms": 6351,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,8 +28,9 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -91,30 +92,84 @@
       }
     ],
     "images": {
-      "available": 103,
-      "missing": 17,
-      "article_pages_checked": 0
+      "available": 101,
+      "missing": 15,
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-12T21:30:46.150Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "3666aeb0bd62dc866936",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:ck7aajho5ziqo6lrs64rm4oc/app.bsky.feed.post/3n4iuayxba323",
+      "author": "New York Post ",
+      "handle": "nypost.com",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreidiskj7ofw6y7wdvzqtkt4woyd35sgapyfxkl53nmd7okjbsfcdpm",
+      "text": "Knicks vs. Heat prediction, best bets: Giannis Antetokounmpo defends home court Saturday",
+      "published_at": "2026-12-12T21:33:06.902Z",
+      "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n4iuayxba323",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreiamawryvfh4bosyz3kdzj2w56xw3gda46zpdcjjryo7p5sp76pmse",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n4iuayxba323",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "ed665e1dfbae2eafd2a1",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:ck7aajho5ziqo6lrs64rm4oc/app.bsky.feed.post/3n4iu4vu2ra2y",
+      "author": "New York Post ",
+      "handle": "nypost.com",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreidiskj7ofw6y7wdvzqtkt4woyd35sgapyfxkl53nmd7okjbsfcdpm",
+      "text": "Betr promo code NYPBONUS: Get up to $200 back in bonus, four no-sweat tokens, plus a free pick for Knicks vs. Heat",
+      "published_at": "2026-12-12T21:30:49.488Z",
+      "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n4iu4vu2ra2y",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreig6tosiur5rrrrxxh44vwfmmislicrmdqnhrgpk3hqb53wopvqyd4",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n4iu4vu2ra2y",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "2f2d1652db1e1137c0c7",
       "type": "article",
@@ -1420,74 +1475,6 @@
       "image_checked_at": "2026-12-12T21:15:29.389Z"
     },
     {
-      "id": "5f76b4d503751f195a41",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:mlc6pzuop5takh7fw432vmq7/app.bsky.feed.post/3n4gbt5twhk2k",
-      "author": "David Goodman",
-      "handle": "dgoodmantrublu.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:mlc6pzuop5takh7fw432vmq7/bafkreievdnmx4zkmnb5nto6lwa6gb4qb6vot4pdrxzzqyqmfsgw6wk36hq",
-      "text": "Truly what a shit place this has become. The only thing of value is the Knicks community. I would delete this place without a 2nd thought if that community did not exist.",
-      "published_at": "2026-12-11T20:57:55.695Z",
-      "url": "https://bsky.app/profile/did:plc:mlc6pzuop5takh7fw432vmq7/post/3n4gbt5twhk2k",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:mlc6pzuop5takh7fw432vmq7/post/3n4gbt5twhk2k",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
-      "id": "d995dd9283850963d661",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:4kxaujevio7kizmcshgxvseq/app.bsky.feed.post/3n4g67s7pyk2d",
-      "author": "KingFitch Channel 1🤴🏿🏀💙🗽🌁🇺🇸🦺",
-      "handle": "kingfitch1990.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:4kxaujevio7kizmcshgxvseq/bafkreiblc65uqbd6ispskdb456h63npok4n63ghfzfrq2y3iw5caa2vk6i",
-      "text": "Happy 36th birthday 🎂 to me. #Lakers and #Knicks Fitch since 1996 as seen.",
-      "published_at": "2026-12-11T19:53:24.737Z",
-      "url": "https://bsky.app/profile/did:plc:4kxaujevio7kizmcshgxvseq/post/3n4g67s7pyk2d",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 3,
-        "reposts": 0,
-        "likes": 4
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:4kxaujevio7kizmcshgxvseq/post/3n4g67s7pyk2d",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
       "id": "df96038f31d39adbe6f4",
       "type": "article",
       "source": "RealGM",
@@ -1588,27 +1575,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-12T17:15:20.381Z"
-    },
-    {
-      "id": "4174a98913c13fdc0e59",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "THERE They Are",
-      "summary": "Behind a center who they’d be lost without, the Knicks finally dug deep.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-11T10:01:07.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/there-they-are",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!5YC6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-7_2131219073686032385.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/there-they-are"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "31e8d80961ab39a9b274",
@@ -1907,27 +1873,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.cbssports.com/nba/news/nba-power-rankings-stephen-curry-warriors-knicks-pacers/"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "ed2adfd5c96edcf76128",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Thursday Subscriber Chat",
-      "summary": "Plus the Knicks are back in action.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-10T12:15:50.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/thursday-subscriber-chat-00c",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/thursday-subscriber-chat-00c"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -2713,27 +2658,6 @@
       "image_checked_at": "2026-12-12T17:15:21.184Z"
     },
     {
-      "id": "361716410e8a3e548489",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "The Top 10 Moments of 2026",
-      "summary": "I needed to put a smile on my face.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-09T10:02:00.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/the-top-10-moments-of-2026",
-      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/a259e26b-b3cd-481b-8ace-b878d1468cf5_680x482.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/the-top-10-moments-of-2026"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "a939ea7139cf4d8a6065",
       "type": "social",
       "source": "Bluesky",
@@ -3197,27 +3121,6 @@
       "image_checked_at": "2026-12-12T17:15:21.352Z"
     },
     {
-      "id": "a0cabab6a2164123200a",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "The How & The Why",
-      "summary": "With the Knicks hovering around .500 and looking as blah as ever, what questions should we really be asking?",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-08T10:01:54.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/the-how-and-the-why",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!DavF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHY85itiXoAA_ZI7.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/the-how-and-the-why"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "87d323718c17daf2b826",
       "type": "social",
       "source": "Bluesky",
@@ -3515,27 +3418,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "7144edb4ac1c3e23fb44",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Rock Bottom?*",
-      "summary": "No, but for real this time. Like, really for real.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-07T10:02:34.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!7vFp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHY59cZXWoAA3pOb.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "01a3938aba05a903c0e5",
       "type": "article",
       "source": "ESPN",
@@ -3577,6 +3459,28 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-11T23:45:24.265Z"
+    },
+    {
+      "id": "06a08eb224d0ed4beba9",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Knicks Notes: Towns, Drummond, Anunoby, Brunson, Diawara, Dadiet",
+      "summary": "The Knicks should have their top two centers back for Sunday’s home game against Washington, writes Jared Schwartz of The New York Post. Karl-Anthony Towns and Andre Drummond are both off the injury report and were able to practice on Saturday. Towns sat out Wednesday’s loss at Milwaukee with right Achilles soreness, while Drummond has […]",
+      "author": "Arthur Hill",
+      "published_at": "2026-12-06T03:48:46.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-towns-drummond-anunoby-brunson-diawara-dadiet.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/10/Karl-Anthony-Towns-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-towns-drummond-anunoby-brunson-diawara-dadiet.html"
+      },
+      "image_checked_at": "2026-12-12T21:45:23.027Z",
+      "image_source": "og:image",
+      "image_status": "available"
     }
   ],
   "clusters": []
