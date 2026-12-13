@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-13T17:00:50.942Z",
+  "generated_at": "2026-12-13T17:15:45.489Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 112,
+    "item_count": 111,
     "game_count": 0,
-    "refresh_duration_ms": 3989,
+    "refresh_duration_ms": 30097,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,30 +93,56 @@
       }
     ],
     "images": {
-      "available": 95,
+      "available": 94,
       "missing": 17,
-      "article_pages_checked": 0
+      "article_pages_checked": 9
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-13T17:00:50.942Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "f4447045e906619988b7",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "Mike Brown remains optimistic as Knicks' struggles against East's elite mount",
+      "summary": "The defending champion Knicks fell to 1-6 against the East's top six teams with Saturday's loss to Miami, but coach Mike Brown remains confident the team will \"figure it out.\"",
+      "author": "Vincent Goodwill",
+      "published_at": "2026-12-13T16:54:04.000Z",
+      "url": "https://www.espn.com/nba/story/_/id/50767822/brown-optimistic-knicks-struggles-east-elite-mount",
+      "image_url": "https://a.espncdn.com/photo/2026/1213/r1759337_600x400_3-2.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.espn.com/nba/story/_/id/50767822/brown-optimistic-knicks-struggles-east-elite-mount"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "9fca54f7d5b4ef4e6b23",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "What Karl-Anthony Towns' past can tell us about his Knicks future",
+      "summary": "As contract uncertainty looms, will Karl-Anthony Towns' play propel him to a new Knicks deal? There's still a lot to figure out.",
+      "author": "Vincent Goodwill",
+      "published_at": "2026-12-13T16:53:56.000Z",
+      "url": "https://www.espn.com/nba/story/_/id/50733807/new-york-knicks-karl-anthony-towns-contract-mindset",
+      "image_url": "https://a.espncdn.com/photo/2026/1209/nba_kat-owning-his-role_16x9.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.espn.com/nba/story/_/id/50733807/new-york-knicks-karl-anthony-towns-contract-mindset"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "5d99fe9db570a3bf6d35",
       "type": "social",
@@ -140,8 +167,8 @@
       },
       "engagement": {
         "replies": 0,
-        "reposts": 0,
-        "likes": 0
+        "reposts": 1,
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -176,7 +203,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 9
+        "likes": 11
       },
       "team": "NYK",
       "presentation": {
@@ -503,27 +530,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:koh3mxmkaou5mkvy6wgj6lk7/post/3n4k32f3b322e",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "f4447045e906619988b7",
-      "type": "article",
-      "source": "ESPN",
-      "source_key": "espn",
-      "title": "Mike Brown remains optimistic as Knicks' struggles against East's elite mount",
-      "summary": "The defending champion Knicks fell to 1-6 against the East's top six teams with Saturday's loss to Miami, but coach Mike Brown remains confident the team will \"figure it out.\"",
-      "author": "Vincent Goodwill",
-      "published_at": "2026-12-13T08:50:57.000Z",
-      "url": "https://www.espn.com/nba/story/_/id/50767822/brown-optimistic-knicks-struggles-east-elite-mount",
-      "image_url": "https://a.espncdn.com/photo/2026/1213/r1759337_600x400_3-2.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.espn.com/nba/story/_/id/50767822/brown-optimistic-knicks-struggles-east-elite-mount"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1406,27 +1412,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "2a93650c13e76a1d842d",
-      "type": "article",
-      "source": "FOX Sports",
-      "source_key": "fox_sports_nba",
-      "title": "How To Bet Today's Best Games: Knicks-Heat, Kansas-UConn, More — Dec. 12",
-      "summary": "Check out how to bet Saturday in the NBA and men's college hoops.",
-      "author": null,
-      "published_at": "2026-12-12T15:19:07.000Z",
-      "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12",
-      "image_url": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/128/72/stokes-1211.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "7a804f393be0b4be54b3",
       "type": "article",
       "source": "Sports Illustrated",
@@ -1628,9 +1613,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/3-insights-knicks-close-win-over-hornets-gave-us-thursday-01m9jxf92wsw",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-13T17:15:43.829Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-12T17:15:20.380Z"
+      "image_status": "available"
     },
     {
       "id": "8ffd25ac38c5c7417d5f",
@@ -1651,9 +1636,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/josh-hart-just-reminded-knicks-how-valuable-he-is-vs-hornets-01m9hj3rweef",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-13T17:15:43.830Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-12T17:15:20.381Z"
+      "image_status": "available"
     },
     {
       "id": "31e8d80961ab39a9b274",
@@ -1716,9 +1701,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/5-things-knicks-box-score-hornets-win-wont-tell-you-01m9hhp5n9w9",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-13T17:15:43.830Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-12T17:15:20.382Z"
+      "image_status": "available"
     },
     {
       "id": "e15078e43e1719cc0aa0",
@@ -1803,9 +1788,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/james-wiseman-knicks-future-likely-beyond-any-saving-now-01m9fz511y5g",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-13T17:15:44.329Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-12T17:15:20.774Z"
+      "image_status": "available"
     },
     {
       "id": "7eff24522bb546350e3b",
@@ -1868,9 +1853,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/one-utterly-wrong-conclusion-being-drawn-amid-knicks-struggles-01m9fnmf67k1",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-13T17:15:44.399Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-12T17:15:20.790Z"
+      "image_status": "available"
     },
     {
       "id": "ea4300ea08761c0adf5b",
@@ -1912,30 +1897,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/jordan-clarkson-knicks-return-could-be-bigger-than-most-realize-01m9cn9ph9dp",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-13T17:15:44.432Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-12T17:15:20.833Z"
-    },
-    {
-      "id": "9fca54f7d5b4ef4e6b23",
-      "type": "article",
-      "source": "ESPN",
-      "source_key": "espn",
-      "title": "What Karl-Anthony Towns' past can tell us about his Knicks future",
-      "summary": "As contract uncertainty looms, will Karl-Anthony Towns' play propel him to a new Knicks deal? There's still a lot to figure out.",
-      "author": "Vincent Goodwill",
-      "published_at": "2026-12-10T11:41:30.000Z",
-      "url": "https://www.espn.com/nba/story/_/id/50733807/new-york-knicks-karl-anthony-towns-contract-mindset",
-      "image_url": "https://a.espncdn.com/photo/2026/1209/nba_kat-owning-his-role_16x9.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.espn.com/nba/story/_/id/50733807/new-york-knicks-karl-anthony-towns-contract-mindset"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
+      "image_status": "available"
     },
     {
       "id": "4cb28b589d6299e0ada8",
@@ -2096,9 +2060,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-might-have-sneakily-perfect-tradewith-jazz-pursue-01m9e7bsggvs",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-13T17:15:44.889Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-12T17:15:20.895Z"
+      "image_status": "available"
     },
     {
       "id": "d3bd52eafa732fdbd2ea",
@@ -2463,9 +2427,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/mason-plumlee-release-news-hits-knicks-desk-perfect-time-01m9dtp3bxz0",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-13T17:15:44.937Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-12T17:15:21.137Z"
+      "image_status": "available"
     },
     {
       "id": "ec5579f937c332f57d1f",
@@ -2669,9 +2633,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-tyler-kolek-benching-doing-more-harm-than-good-01m9bqt9tca3",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-13T17:15:44.981Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-12T17:15:21.184Z"
+      "image_status": "available"
     },
     {
       "id": "a939ea7139cf4d8a6065",
