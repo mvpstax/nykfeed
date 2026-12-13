@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-13T07:00:27.263Z",
+  "generated_at": "2026-12-13T07:15:20.151Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 105,
+    "item_count": 107,
     "game_count": 0,
-    "refresh_duration_ms": 5064,
+    "refresh_duration_ms": 4877,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 7
+        "items": 8
       },
       {
         "source_key": "cbs_sports_nba",
@@ -71,7 +71,7 @@
       {
         "source_key": "bluesky_knicks_feed",
         "ok": true,
-        "items": 18
+        "items": 19
       },
       {
         "source_key": "bluesky_courtside_knicks",
@@ -92,14 +92,48 @@
       }
     ],
     "images": {
-      "available": 94,
-      "missing": 11,
+      "available": 95,
+      "missing": 12,
       "article_pages_checked": 0
     },
     "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "b4b8784067c02b2f7514",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:gl7b4xy3wt2mq2gfsyzco3jn/app.bsky.feed.post/3n4juh6wr522c",
+      "author": "🇵🇸🏳️‍⚧️🏳️‍🌈 #NoAI #FuckICE | Max Kämmerer",
+      "handle": "kaumlaut.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:gl7b4xy3wt2mq2gfsyzco3jn/bafkreify3hnxwswphg7eb3mupd4nn3slixviexq3fbxejmotvypkq4icom",
+      "text": "I don't need to see another Drummond or Wiseman minute, absolutely down with those guys.\n\nBrunson just has to make more shots. We win this if we get average Brunson.\n\nMiami defense was hell.\n\n#knicksSky",
+      "published_at": "2026-12-13T07:09:14.485Z",
+      "url": "https://bsky.app/profile/did:plc:gl7b4xy3wt2mq2gfsyzco3jn/post/3n4juh6wr522c",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:gl7b4xy3wt2mq2gfsyzco3jn/post/3n4juh6wr522c",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
     {
       "id": "bba3f77d8705937a223d",
       "type": "social",
@@ -277,6 +311,27 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://sports.yahoo.com/nba/articles/knicks-starting-lineup-underwhelms-again-054605513.html"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "3b7c2ea2dbb8c26510f4",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Houston Rockets vs. Chicago Bulls game preview",
+      "summary": "Houston continues this mini-road trip tonight in Chicago against the Bulls. After tonight, they head back to Houston to take on the New York Knicks. The schedule was been such an interesting topic so far. Last season, the Rockets had a front-loaded (for the most part) schedule and were on the road for much longer […]",
+      "author": null,
+      "published_at": "2026-12-13T05:00:00.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/houston-rockets-vs-chicago-bulls-050000141.html",
+      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/b630e7baabf8f4153fb4aacca6aa0ffe.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/houston-rockets-vs-chicago-bulls-050000141.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
