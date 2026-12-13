@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-13T14:15:51.619Z",
+  "generated_at": "2026-12-13T14:30:21.210Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 115,
+    "item_count": 109,
     "game_count": 0,
-    "refresh_duration_ms": 4423,
+    "refresh_duration_ms": 3257,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,8 +28,9 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -39,7 +40,7 @@
       {
         "source_key": "realgm",
         "ok": true,
-        "items": 3
+        "items": 2
       },
       {
         "source_key": "espn",
@@ -70,7 +71,7 @@
       {
         "source_key": "bluesky_knicks_feed",
         "ok": true,
-        "items": 23
+        "items": 24
       },
       {
         "source_key": "bluesky_courtside_knicks",
@@ -91,30 +92,49 @@
       }
     ],
     "images": {
-      "available": 101,
+      "available": 95,
       "missing": 14,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-13T14:15:51.619Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "4cdf1b90616de6fe4c6f",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:zboiz63swilxlltwv3i6yyro/app.bsky.feed.post/3n4kmsdmyac2k",
+      "author": "Posting and Toasting",
+      "handle": "postingandtoasting.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:zboiz63swilxlltwv3i6yyro/bafkreieyhtesn35kzprlelnytk23ujr5d3qlww2fjxif37yu2t6d4wiv2a",
+      "text": "Knicks Week Preview: December 13–19, 2026\nwww.postingandtoasting.com/knicks-game-...",
+      "published_at": "2026-12-13T14:24:58.317Z",
+      "url": "https://bsky.app/profile/did:plc:zboiz63swilxlltwv3i6yyro/post/3n4kmsdmyac2k",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zboiz63swilxlltwv3i6yyro/bafkreia3eynafb67tuamtgulyogf3t5legtgptllwdpiy3fd3fvqcjrzia",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:zboiz63swilxlltwv3i6yyro/post/3n4kmsdmyac2k",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "78daecffe1aefeaa895e",
       "type": "social",
@@ -148,27 +168,6 @@
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
-    },
-    {
-      "id": "47ad3d456a473fd3164a",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Untenable",
-      "summary": "The Knicks are dealing with two unfortunate realities right now, neither of which are sustainable if they want to be a serious threat to repeat.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-13T10:00:54.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/untenable",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!B4tu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHZZHvwqWEAAXEcN.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/untenable"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "1c8a56d37270a1b20cdb",
@@ -1530,27 +1529,6 @@
       "image_checked_at": "2026-12-12T17:15:20.381Z"
     },
     {
-      "id": "4174a98913c13fdc0e59",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "THERE They Are",
-      "summary": "Behind a center who they’d be lost without, the Knicks finally dug deep.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-11T10:01:07.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/there-they-are",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!5YC6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-7_2131219073686032385.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/there-they-are"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "31e8d80961ab39a9b274",
       "type": "article",
       "source": "ESPN",
@@ -1680,27 +1658,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "25e4d7b8cb24176589f1",
-      "type": "article",
-      "source": "RealGM",
-      "source_key": "realgm",
-      "title": "Victor Wembanyama Plans To Play In NBA Cup Final Despite Knee Bruise",
-      "summary": "San Antonio Spurs star Victor Wembanyama is questionable for Friday's NBA Cup final against the Boston Celtics with a left knee bruise. Wembanyama said on Thursday that he plans to play anyway. \"I intend to play every game of my career, so, yeah,\" said Wembanyama. The 22-year-old did not appear to be heading to practice after his news conference at Hinkle Fieldhouse in Indianapolis. Spurs coach Mitch Johnson made it clear the team will not let the stakes of the final affect its decision. \"We will not risk or sacrifice their greater good or well-being long term,\" said Johnson. \"We will not sacrifice or risk the fact that we have a lot of games and months left of the season for one night. So as excited as we are to be here and as enthusiastic as we are to experience this in a very competitive game against a high-level team, we will not make any decisions that will be determined or influenced by those circumstances.\" Dylan Harper is also questionable with a right ankle sprain. Keldon Johnson will miss extended time with a hamstring injury . San Antonio is the first team to reach the NBA Cup final in back-to-back seasons. The Spurs lost to the New York Knicks 124-113 in last year's final and then fell to New York in five games in the NBA Finals. Wembanyama said the game carries real weight for the team, including the prize money for staff and two-way players. \"This game matters,\" said Wembanyama. \"I love basketball. I love competing at the highest level. And I feel like I also want the staff and the two-way ... players to get the Cup money as well.\" Wembanyama did not call it revenge for last season's losses. \"I would say it's bigger than this,\" said Wembanyama. \"There are new challenges every year, (the Cup final) is going to be different. That's not what I would call it (revenge), but it matters.\"",
-      "author": null,
-      "published_at": "2026-12-10T21:47:44.000Z",
-      "url": "https://basketball.realgm.com/wiretap/288693/Victor-Wembanyama-Plans-To-Play-In-NBA-Cup-Final-Despite-Knee-Bruise",
-      "image_url": "https://basketball.realgm.com/images/nba/4.2/wiretap/photos/2006/Wembanyama_Victor_sas_260226.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://basketball.realgm.com/wiretap/288693/Victor-Wembanyama-Plans-To-Play-In-NBA-Cup-Final-Despite-Knee-Bruise"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "6a9574aca9621fb2eb07",
       "type": "article",
       "source": "Sports Illustrated",
@@ -1805,27 +1762,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.cbssports.com/nba/news/nba-power-rankings-stephen-curry-warriors-knicks-pacers/"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "ed2adfd5c96edcf76128",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Thursday Subscriber Chat",
-      "summary": "Plus the Knicks are back in action.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-10T12:15:50.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/thursday-subscriber-chat-00c",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/thursday-subscriber-chat-00c"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -2611,27 +2547,6 @@
       "image_checked_at": "2026-12-12T17:15:21.184Z"
     },
     {
-      "id": "361716410e8a3e548489",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "The Top 10 Moments of 2026",
-      "summary": "I needed to put a smile on my face.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-09T10:02:00.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/the-top-10-moments-of-2026",
-      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/a259e26b-b3cd-481b-8ace-b878d1468cf5_680x482.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/the-top-10-moments-of-2026"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "a939ea7139cf4d8a6065",
       "type": "social",
       "source": "Bluesky",
@@ -3049,27 +2964,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "a0cabab6a2164123200a",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "The How & The Why",
-      "summary": "With the Knicks hovering around .500 and looking as blah as ever, what questions should we really be asking?",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-08T10:01:54.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/the-how-and-the-why",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!DavF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHY85itiXoAA_ZI7.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/the-how-and-the-why"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "87d323718c17daf2b826",
       "type": "social",
       "source": "Bluesky",
@@ -3304,27 +3198,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.espn.com/nba/story/_/id/50710141/wiz-get-caporn-first-win-hand-knicks-5th-straight-loss"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "7144edb4ac1c3e23fb44",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Rock Bottom?*",
-      "summary": "No, but for real this time. Like, really for real.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-07T10:02:34.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!7vFp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHY59cZXWoAA3pOb.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/rock-bottom-678"
       },
       "image_status": "available",
       "image_source": "source_feed"
