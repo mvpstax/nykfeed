@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-14T01:45:55.521Z",
+  "generated_at": "2026-12-14T02:00:53.114Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 107,
+    "item_count": 104,
     "game_count": 0,
-    "refresh_duration_ms": 5322,
+    "refresh_duration_ms": 28401,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 3
+        "items": 2
       },
       {
         "source_key": "cbs_sports_nba",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,27 +93,11 @@
       }
     ],
     "images": {
-      "available": 92,
+      "available": 89,
       "missing": 15,
-      "article_pages_checked": 0
+      "article_pages_checked": 2
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-14T01:45:55.521Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -906,7 +891,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 2,
-        "likes": 11
+        "likes": 12
       },
       "team": "NYK",
       "presentation": {
@@ -1122,27 +1107,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n4jpw7wt622r",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "4c9cc68200532af720cb",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Knicks starting lineup underwhelms — again — despite OG Anunoby’s return",
-      "summary": "Despite the starting lineup’s high salary and reputation, the Knicks are just 6-7 when they all play.",
-      "author": null,
-      "published_at": "2026-12-13T05:46:05.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-starting-lineup-underwhelms-again-054605513.html",
-      "image_url": "https://media.zenfs.com/en/ny_post_sports_articles_389/a208e38e4ed6d42c0835bd497e5b0e90.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/knicks-starting-lineup-underwhelms-again-054605513.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1495,27 +1459,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n4iigdn22g2s",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "2a93650c13e76a1d842d",
-      "type": "article",
-      "source": "FOX Sports",
-      "source_key": "fox_sports_nba",
-      "title": "How To Bet Today's Best Games: Knicks-Heat, Kansas-UConn, More — Dec. 12",
-      "summary": "Check out how to bet Saturday in the NBA and men's college hoops.",
-      "author": null,
-      "published_at": "2026-12-12T15:19:07.000Z",
-      "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12",
-      "image_url": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/128/72/stokes-1211.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -2366,9 +2309,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/new-york-notes-wolf-demin-hart-anunoby-brunson.html"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-14T02:00:52.917Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-13T01:45:41.598Z"
+      "image_status": "available"
     },
     {
       "id": "433c9c420fd67a8377ff",
@@ -2802,9 +2745,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-leonard-davis-green-edgecombe-hart.html"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-14T02:00:52.917Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-13T01:45:41.598Z"
+      "image_status": "available"
     },
     {
       "id": "1dd8187f64a0209e149d",
@@ -3238,27 +3181,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.espn.com/nba/story/_/id/50710141/wiz-get-caporn-first-win-hand-knicks-5th-straight-loss"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "01a3938aba05a903c0e5",
-      "type": "article",
-      "source": "ESPN",
-      "source_key": "espn",
-      "title": "Washington Wizards vs. New York Knicks: Game Highlights",
-      "summary": "Washington Wizards vs. New York Knicks: Game Highlights",
-      "author": null,
-      "published_at": "2026-12-07T01:48:56.000Z",
-      "url": "https://www.espn.com/video/clip/_/id/50709995/game-highlights",
-      "image_url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/10267162-570c-4585-a196-6a429930aaa9/10267162-570c-4585-a196-6a429930aaa9.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.espn.com/video/clip/_/id/50709995/game-highlights"
       },
       "image_status": "available",
       "image_source": "source_feed"
