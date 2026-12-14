@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ready",
-  "generated_at": "2026-12-13T18:04:09.954Z",
+  "generated_at": "2026-12-14T04:40:41.426Z",
   "source": "ESPN; Highlightly when reported",
   "game": {
     "id": "espn:401910111",
@@ -75,7 +75,7 @@
             "position": "G",
             "jersey": "11",
             "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3934672.png",
-            "availability": null
+            "availability": "Day-To-Day"
           },
           {
             "id": "3147657",
@@ -114,6 +114,16 @@
       "availability": {
         "reported": true,
         "players": [
+          {
+            "id": "3934672",
+            "name": "Jalen Brunson",
+            "position": "G",
+            "jersey": "11",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3934672.png",
+            "status": "Day-To-Day",
+            "detail": "Wrist · Arm",
+            "reported_at": "2026-12-14T02:54Z"
+          },
           {
             "id": "4431823",
             "name": "Miles McBride",
@@ -194,30 +204,30 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
       "color": "#ce0e2d",
       "stats": {
-        "games": 24,
-        "boxes": 24,
+        "games": 25,
+        "boxes": 25,
         "wins": 19,
-        "losses": 5,
-        "points": 118.75,
-        "allowed": 109.29166666666667,
-        "fg": 49.73417109714838,
-        "three": 38.48069738480697,
-        "rebounds": 44.708333333333336,
-        "assists": 28.958333333333332,
-        "turnovers": 14.5,
+        "losses": 6,
+        "points": 118.28,
+        "allowed": 109.52,
+        "fg": 49.72222222222222,
+        "three": 37.74038461538461,
+        "rebounds": 44.32,
+        "assists": 29.08,
+        "turnovers": 14.48,
         "factors": {
-          "efg": 57.20154664088932,
-          "tov": 12.939881607520006,
-          "orb": 31.71987641606591,
-          "ftr": 23.34461092315128,
-          "three_rate": 38.8110198163364,
-          "fta_rate": 29.917834702754956,
-          "games": 24,
+          "efg": 56.99074074074074,
+          "tov": 12.92617085398426,
+          "orb": 31.428571428571427,
+          "ftr": 22.916666666666668,
+          "three_rate": 38.51851851851852,
+          "fta_rate": 29.305555555555557,
+          "games": 25,
           "samples": {
-            "efg": 24,
-            "tov": 24,
-            "orb": 24,
-            "ftr": 24
+            "efg": 25,
+            "tov": 25,
+            "orb": 25,
+            "ftr": 25
           },
           "definition_version": 1
         }
@@ -228,14 +238,6 @@
         "method": "Estimated from starts and minutes in 3 recent games. Out and doubtful players excluded. Not a reported lineup.",
         "players": [
           {
-            "id": "4871144",
-            "name": "Alperen Sengun",
-            "position": "C",
-            "jersey": "28",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4871144.png",
-            "availability": null
-          },
-          {
             "id": "3202",
             "name": "Kevin Durant",
             "position": "F",
@@ -244,11 +246,11 @@
             "availability": null
           },
           {
-            "id": "4432639",
-            "name": "Jabari Smith Jr.",
-            "position": "F",
-            "jersey": "10",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4432639.png",
+            "id": "4871144",
+            "name": "Alperen Sengun",
+            "position": "C",
+            "jersey": "28",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4871144.png",
             "availability": null
           },
           {
@@ -257,6 +259,14 @@
             "position": "G",
             "jersey": "1",
             "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4684740.png",
+            "availability": null
+          },
+          {
+            "id": "4432639",
+            "name": "Jabari Smith Jr.",
+            "position": "F",
+            "jersey": "10",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4432639.png",
             "availability": null
           },
           {
@@ -273,8 +283,17 @@
         "reported": true,
         "players": []
       },
-      "rest_days": 3,
+      "rest_days": 0,
       "recent": [
+        {
+          "id": "401910101",
+          "date": "2026-12-13T23:00Z",
+          "points": 107,
+          "allowed": 115,
+          "home": false,
+          "opponent": "CHI",
+          "result": "L"
+        },
         {
           "id": "401937117",
           "date": "2026-12-11T03:30Z",
@@ -310,19 +329,10 @@
           "home": true,
           "opponent": "LAL",
           "result": "W"
-        },
-        {
-          "id": "401910050",
-          "date": "2026-11-29T01:30Z",
-          "points": 131,
-          "allowed": 93,
-          "home": true,
-          "opponent": "PHI",
-          "result": "W"
         }
       ],
       "home_record": "13–1",
-      "away_record": "6–4"
+      "away_record": "6–5"
     }
   },
   "meta": {
