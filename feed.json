@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-14T07:00:50.423Z",
+  "generated_at": "2026-12-14T07:15:19.055Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 106,
+    "item_count": 105,
     "game_count": 0,
-    "refresh_duration_ms": 5494,
+    "refresh_duration_ms": 5004,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -45,12 +45,12 @@
       {
         "source_key": "espn",
         "ok": true,
-        "items": 42
+        "items": 43
       },
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 2
+        "items": 1
       },
       {
         "source_key": "cbs_sports_nba",
@@ -92,30 +92,35 @@
       }
     ],
     "images": {
-      "available": 93,
+      "available": 92,
       "missing": 13,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-14T07:00:50.423Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "fa26e2e78832f8d2ef0f",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "Houston takes home win streak into matchup with New York",
+      "summary": "New York Knicks (13-12, seventh in the Eastern Conference) vs. Houston Rockets (19-6, second in the Western Conference)",
+      "author": null,
+      "published_at": "2026-12-14T07:03:36.000Z",
+      "url": "http://www.espn.com/nba/preview?gameId=401910111",
+      "image_url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910111.png?templateId=espn.applewatch.awayhome.1",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "http://www.espn.com/nba/preview?gameId=401910111"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "4bae4e2dfdaa1c1f047e",
       "type": "social",
@@ -795,27 +800,6 @@
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
-    },
-    {
-      "id": "f0496a79ea1040ac6dab",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Knicks Bulletin: ‘I have the utmost faith in him’",
-      "summary": "It seems like New York lost for a sixth time in seven attempts. Good thing is caught me asleep. Perks of overnight tips! Here’s what we got from after yet another loss featuring a trademarked fake comeback, as the Knicks went to bed still boasting a .500-plus record. Mike Brown On having his regular starting […]",
-      "author": null,
-      "published_at": "2026-12-13T15:30:00.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-utmost-faith-him-153000529.html",
-      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/0bb9406dbcdfd613319005a7697993af.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-utmost-faith-him-153000529.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "dd56b82479932230ba86",
@@ -1751,27 +1735,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-13T17:15:43.830Z"
-    },
-    {
-      "id": "31e8d80961ab39a9b274",
-      "type": "article",
-      "source": "ESPN",
-      "source_key": "espn",
-      "title": "Miami takes home win streak into matchup with New York",
-      "summary": "New York Knicks (13-11, sixth in the Eastern Conference) vs. Miami Heat (15-8, third in the Eastern Conference)",
-      "author": null,
-      "published_at": "2026-12-11T07:04:39.000Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401910094",
-      "image_url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910094.png?templateId=espn.applewatch.awayhome.1",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "http://www.espn.com/nba/preview?gameId=401910094"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "61f9da128d8648c7eb5c",
