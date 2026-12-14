@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-14T19:00:48.380Z",
+  "generated_at": "2026-12-14T19:15:22.707Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 113,
+    "item_count": 119,
     "game_count": 0,
-    "refresh_duration_ms": 3780,
+    "refresh_duration_ms": 2510,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,9 +28,8 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": false,
-        "items": 0,
-        "error": "HTTP 403"
+        "ok": true,
+        "items": 20
       },
       {
         "source_key": "hoops_rumors",
@@ -92,27 +91,11 @@
       }
     ],
     "images": {
-      "available": 104,
+      "available": 110,
       "missing": 9,
-      "article_pages_checked": 0
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-14T19:00:48.380Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -138,7 +121,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 0,
-        "likes": 2
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -187,6 +170,28 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
+    },
+    {
+      "id": "41452673d6072bb15c3e",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Mitchell Robinson: Knicks ‘Kicked Me Out’ Of New York",
+      "summary": "11:55 am: Josh Hart did a FaceTime call with Robinson on Monday with media present and Robinson admitted he was “trolling” with his comments about his exit from New York, tweets James L. Edwards III of The Athletic. “We love Mitch. … He knows we love him,” Hart said. 7:59 am: The game took place at […]",
+      "author": "Arthur Hill",
+      "published_at": "2026-12-14T17:55:18.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/mitchell-robinson-knicks-kicked-me-out-of-new-york.html",
+      "image_url": "https://www.hoopsrumors.com/files/2026/12/mitchell-robinson-celtics-scaled-e1797255225362-185x300.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/mitchell-robinson-knicks-kicked-me-out-of-new-york.html"
+      },
+      "image_status": "available",
+      "image_source": "source_feed",
+      "cluster_id": "cluster_6ae3ffd30a9c"
     },
     {
       "id": "250be1bd1e64f553fc53",
@@ -629,7 +634,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -963,28 +968,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "41452673d6072bb15c3e",
-      "type": "article",
-      "source": "Hoops Rumors",
-      "source_key": "hoops_rumors",
-      "title": "Mitchell Robinson: Knicks ‘Kicked Me Out’ Of New York",
-      "summary": "The game took place at Barclays Center rather than Madison Square Garden, but Celtics center Mitchell Robinson played in New York City on Sunday for the first time since leaving the Knicks in free agency — then had plenty to say afterward. According to Jared Schwartz of The New York Post (subscriber link), Robinson repeatedly […]",
-      "author": "Arthur Hill",
-      "published_at": "2026-12-14T13:59:18.000Z",
-      "url": "https://www.hoopsrumors.com/2026/12/mitchell-robinson-knicks-kicked-me-out-of-new-york.html",
-      "image_url": "https://www.hoopsrumors.com/files/2026/12/mitchell-robinson-celtics-scaled-e1797255225362-185x300.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.hoopsrumors.com/2026/12/mitchell-robinson-knicks-kicked-me-out-of-new-york.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed",
-      "cluster_id": "cluster_6ae3ffd30a9c"
-    },
-    {
       "id": "7260f0dc9d56a0e79b9d",
       "type": "social",
       "source": "Bluesky",
@@ -1097,6 +1080,27 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-14T12:00:33.149Z"
+    },
+    {
+      "id": "9bc4d3546fdd557d48ba",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Y.E.Yang",
+      "summary": "Seeing Jalen Brunson come up small on Saturday night reminded me of a sports memory I wish I could forget, but there’s reason to believe a turnaround will happen sooner than we think.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-14T10:01:59.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/yeyang",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!UXsL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F01f08b38-509c-4a12-9700-b237079656ac_1158x1032.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/yeyang"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     },
     {
       "id": "fa26e2e78832f8d2ef0f",
@@ -1470,9 +1474,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/jalen-brunson-s-shooting-decline-remains-knicks-concern-loss-heat-01m9q037gxd5",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-14T19:15:22.345Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-13T19:00:24.611Z"
+      "image_status": "available"
     },
     {
       "id": "f5c4e1408b3139b01d49",
@@ -1573,6 +1577,27 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-14T15:30:48.023Z"
+    },
+    {
+      "id": "47ad3d456a473fd3164a",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Untenable",
+      "summary": "The Knicks are dealing with two unfortunate realities right now, neither of which are sustainable if they want to be a serious threat to repeat.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-13T10:00:54.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/untenable",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!B4tu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHZZHvwqWEAAXEcN.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/untenable"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     },
     {
       "id": "c59b40d07f0cfd14e57a",
@@ -2005,6 +2030,27 @@
       "image_checked_at": "2026-12-14T17:15:45.295Z"
     },
     {
+      "id": "4174a98913c13fdc0e59",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "THERE They Are",
+      "summary": "Behind a center who they’d be lost without, the Knicks finally dug deep.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-11T10:01:07.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/there-they-are",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!5YC6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-7_2131219073686032385.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/there-they-are"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "61f9da128d8648c7eb5c",
       "type": "article",
       "source": "Sports Illustrated",
@@ -2196,6 +2242,27 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.cbssports.com/nba/news/nba-power-rankings-stephen-curry-warriors-knicks-pacers/"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "ed2adfd5c96edcf76128",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Thursday Subscriber Chat",
+      "summary": "Plus the Knicks are back in action.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-10T12:15:50.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/thursday-subscriber-chat-00c",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/thursday-subscriber-chat-00c"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -2868,6 +2935,27 @@
       "image_source": "source_feed"
     },
     {
+      "id": "361716410e8a3e548489",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "The Top 10 Moments of 2026",
+      "summary": "I needed to put a smile on my face.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-09T10:02:00.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/the-top-10-moments-of-2026",
+      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/a259e26b-b3cd-481b-8ace-b878d1468cf5_680x482.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/the-top-10-moments-of-2026"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "a939ea7139cf4d8a6065",
       "type": "social",
       "source": "Bluesky",
@@ -3262,6 +3350,27 @@
       "image_source": "source_feed"
     },
     {
+      "id": "a0cabab6a2164123200a",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "The How & The Why",
+      "summary": "With the Knicks hovering around .500 and looking as blah as ever, what questions should we really be asking?",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-08T10:01:54.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/the-how-and-the-why",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!DavF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHY85itiXoAA_ZI7.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/the-how-and-the-why"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "87d323718c17daf2b826",
       "type": "social",
       "source": "Bluesky",
@@ -3413,14 +3522,14 @@
   "clusters": [
     {
       "id": "cluster_6ae3ffd30a9c",
-      "lead_item_id": "36ad004cff0f5649260e",
+      "lead_item_id": "41452673d6072bb15c3e",
       "item_ids": [
-        "36ad004cff0f5649260e",
-        "41452673d6072bb15c3e"
+        "41452673d6072bb15c3e",
+        "36ad004cff0f5649260e"
       ],
       "source_count": 2,
-      "updated_at": "2026-12-14T14:41:04.000Z",
-      "title": "Mitchell Robinson: Knicks 'Kicked Me Out Of New York'",
+      "updated_at": "2026-12-14T17:55:18.000Z",
+      "title": "Mitchell Robinson: Knicks ‘Kicked Me Out’ Of New York",
       "event_type": "other",
       "entities": []
     }
