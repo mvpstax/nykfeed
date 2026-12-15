@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-15T15:30:50.604Z",
+  "generated_at": "2026-12-15T15:45:18.538Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 117,
     "game_count": 0,
-    "refresh_duration_ms": 4986,
+    "refresh_duration_ms": 3857,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 6
+        "items": 5
       },
       {
         "source_key": "cbs_sports_nba",
@@ -94,28 +94,69 @@
     "images": {
       "available": 103,
       "missing": 14,
-      "article_pages_checked": 0
+      "article_pages_checked": 2
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-15T15:30:50.604Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "da48bc96a69a119cf787",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:6y3zulpfknfey5qemwhc4frl/app.bsky.feed.post/3n4prwpzrsk2u",
+      "author": "James L. Edwards III",
+      "handle": "jledwardsiii.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:6y3zulpfknfey5qemwhc4frl/bafkreifhtnxhta5dy2tekna4lqrvlxjwyim4e2fvat5bxdfhr7o5qqjmze",
+      "text": "Wrote about Tyler Kolek, who is doing the little things in an offense that make a big difference.  \n\n(Features a good Josh Hart story about JJ Redick)\n\nFree:\n\nwww.nytimes.com/athletic/786...",
+      "published_at": "2026-12-15T15:40:12.939Z",
+      "url": "https://bsky.app/profile/did:plc:6y3zulpfknfey5qemwhc4frl/post/3n4prwpzrsk2u",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6y3zulpfknfey5qemwhc4frl/bafkreieg6dy2sn2ce5oan562agbatpg4ivraea3egy4yeso4bmcxsiz5my",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:6y3zulpfknfey5qemwhc4frl/post/3n4prwpzrsk2u",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "87f65ef537de8d6db84b",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Stein’s Latest: Pacers, Knicks, Murphy, Bucks, Konchar",
+      "summary": "Within his latest NBA rumor round-up, Marc Stein of The Stein Line (Substack link) says he has been told “quite emphatically” that the Pacers don’t expect to field trade offers for forward Pascal Siakam or guard Andrew Nembhard during the 2026/27 season. To this point, Jarace Walker and Ben Sheppard – who are in the […]",
+      "author": "Luke Adams",
+      "published_at": "2026-12-15T15:35:59.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/steins-latest-pacers-knicks-murphy-bucks-konchar.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/12/Pascal-Siakam-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/steins-latest-pacers-knicks-murphy-bucks-konchar.html"
+      },
+      "image_checked_at": "2026-12-15T15:45:18.166Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
     {
       "id": "7cd77c2da9809670a380",
       "type": "article",
@@ -180,9 +221,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 0,
+        "replies": 1,
         "reposts": 0,
-        "likes": 2
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -217,7 +258,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 5
+        "likes": 6
       },
       "team": "NYK",
       "presentation": {
@@ -250,7 +291,7 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 0,
+        "replies": 1,
         "reposts": 0,
         "likes": 1
       },
@@ -466,7 +507,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 1,
-        "likes": 4
+        "likes": 5
       },
       "team": "NYK",
       "presentation": {
@@ -706,7 +747,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 1,
-        "likes": 1
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -1354,63 +1395,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "10c46c2228812393a47e",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:qkbkgv6tgnvbyw2xfh2iaqny/app.bsky.feed.post/3n4okxmoa4c2f",
-      "author": "Kate",
-      "handle": "katec111.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:qkbkgv6tgnvbyw2xfh2iaqny/bafkreiebfvqzijpr72zklbeylkttpmmfsyhutvo6xqimhgkzvaoshkkfle",
-      "text": "Have the Knicks finally found themselves?!  That was a great win!\n\nFabulous game from Mikal\n\nSweet dreams #KnicksSky\n💙🧡",
-      "published_at": "2026-12-15T04:02:47.036Z",
-      "url": "https://bsky.app/profile/did:plc:qkbkgv6tgnvbyw2xfh2iaqny/post/3n4okxmoa4c2f",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:qkbkgv6tgnvbyw2xfh2iaqny/bafkreig5belhvk3wbdyfqpooyme7l2jkbbkqlreom5edmc4asn7cvvytje",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 2,
-        "reposts": 0,
-        "likes": 9
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:qkbkgv6tgnvbyw2xfh2iaqny/post/3n4okxmoa4c2f",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "99f82711b31f0dd168b0",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Rockets head coach Ime Udoka gets tossed early in second quarter vs. Knicks for arguing with refs",
-      "summary": "Udoka was ejected after coming on the court to speak to the officials, picking up 2 quick technical fouls.",
-      "author": "Kari Anderson",
-      "published_at": "2026-12-15T02:46:51.000Z",
-      "url": "https://sports.yahoo.com/nba/article/rockets-head-coach-ime-udoka-gets-tossed-early-in-second-quarter-vs-knicks-for-arguing-with-refs-024651053.html",
-      "image_url": "https://s.yimg.com/lo/mysterio/api/d9f746c7047a819e1eb566a6b378c33bb1aefbd0c590e283687c150582b8056c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F7578f40e-f65a-487c-9346-9b39b605966c",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/article/rockets-head-coach-ime-udoka-gets-tossed-early-in-second-quarter-vs-knicks-for-arguing-with-refs-024651053.html"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-15T03:00:26.077Z"
-    },
-    {
       "id": "759c3db2cd54431a75a1",
       "type": "social",
       "source": "Bluesky",
@@ -1905,9 +1889,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/3-biggest-knicks-takeaways-tough-loss-heat-01m9ndpgwj7d",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-15T15:45:18.166Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-14T15:30:48.023Z"
+      "image_status": "available"
     },
     {
       "id": "2bd234696f516547426e",
