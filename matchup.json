@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ready",
-  "generated_at": "2026-12-14T21:43:44.950Z",
+  "generated_at": "2026-12-15T04:06:54.076Z",
   "source": "ESPN; Highlightly when reported",
   "game": {
     "id": "espn:401910111",
@@ -65,24 +65,16 @@
         }
       },
       "lineup": {
-        "status": "estimated",
-        "source": "Estimate from ESPN game logs",
-        "method": "Estimated from starts and minutes in 3 recent games. Out and doubtful players excluded. Not a reported lineup.",
+        "status": "reported",
+        "source": "ESPN",
+        "method": "Starters marked by the data provider. Check availability for late changes.",
         "players": [
           {
-            "id": "3934672",
-            "name": "Jalen Brunson",
-            "position": "G",
-            "jersey": "11",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3934672.png",
-            "availability": "Day-To-Day"
-          },
-          {
-            "id": "3147657",
-            "name": "Mikal Bridges",
-            "position": "G",
-            "jersey": "25",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3147657.png",
+            "id": "3934719",
+            "name": "OG Anunoby",
+            "position": "F",
+            "jersey": "8",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3934719.png",
             "availability": null
           },
           {
@@ -102,11 +94,19 @@
             "availability": null
           },
           {
-            "id": "3914044",
-            "name": "Landry Shamet",
+            "id": "3147657",
+            "name": "Mikal Bridges",
             "position": "G",
-            "jersey": "44",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3914044.png",
+            "jersey": "25",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3147657.png",
+            "availability": null
+          },
+          {
+            "id": "3934672",
+            "name": "Jalen Brunson",
+            "position": "G",
+            "jersey": "11",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3934672.png",
             "availability": null
           }
         ]
@@ -120,29 +120,19 @@
             "position": "G",
             "jersey": "2",
             "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4431823.png",
-            "status": "Out",
+            "status": "Day-To-Day",
             "detail": "Groin · Groin",
-            "reported_at": "2026-12-14T18:39Z"
+            "reported_at": "2026-12-15T04:00Z"
           },
           {
-            "id": "6585",
-            "name": "Andre Drummond",
-            "position": "C",
-            "jersey": "0",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/6585.png",
+            "id": "5289900",
+            "name": "Mohamed Diawara",
+            "position": "F",
+            "jersey": "51",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/5289900.png",
             "status": "Day-To-Day",
-            "detail": "Illness",
-            "reported_at": "2026-12-14T16:32Z"
-          },
-          {
-            "id": "3934672",
-            "name": "Jalen Brunson",
-            "position": "G",
-            "jersey": "11",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3934672.png",
-            "status": "Day-To-Day",
-            "detail": "Wrist · Arm",
-            "reported_at": "2026-12-14T02:54Z"
+            "detail": "Calf · Leg",
+            "reported_at": "2026-12-15T03:35Z"
           },
           {
             "id": "2528426",
@@ -243,9 +233,9 @@
         }
       },
       "lineup": {
-        "status": "estimated",
-        "source": "Estimate from ESPN game logs",
-        "method": "Estimated from starts and minutes in 3 recent games. Out and doubtful players excluded. Not a reported lineup.",
+        "status": "reported",
+        "source": "ESPN",
+        "method": "Starters marked by the data provider. Check availability for late changes.",
         "players": [
           {
             "id": "3202",
@@ -253,22 +243,6 @@
             "position": "F",
             "jersey": "7",
             "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3202.png",
-            "availability": null
-          },
-          {
-            "id": "4871144",
-            "name": "Alperen Sengun",
-            "position": "C",
-            "jersey": "28",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4871144.png",
-            "availability": "Day-To-Day"
-          },
-          {
-            "id": "4684740",
-            "name": "Amen Thompson",
-            "position": "G",
-            "jersey": "1",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4684740.png",
             "availability": null
           },
           {
@@ -286,12 +260,38 @@
             "jersey": "17",
             "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4433192.png",
             "availability": null
+          },
+          {
+            "id": "2990992",
+            "name": "Marcus Smart",
+            "position": "G",
+            "jersey": "36",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/2990992.png",
+            "availability": null
+          },
+          {
+            "id": "4684740",
+            "name": "Amen Thompson",
+            "position": "G",
+            "jersey": "1",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4684740.png",
+            "availability": null
           }
         ]
       },
       "availability": {
         "reported": true,
         "players": [
+          {
+            "id": "4871144",
+            "name": "Alperen Sengun",
+            "position": "C",
+            "jersey": "28",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4871144.png",
+            "status": "Out",
+            "detail": "Illness",
+            "reported_at": "2026-12-15T00:36Z"
+          },
           {
             "id": "2991230",
             "name": "Fred VanVleet",
@@ -301,16 +301,6 @@
             "status": "Out",
             "detail": "Knee · Leg",
             "reported_at": "2026-12-14T19:12Z"
-          },
-          {
-            "id": "4871144",
-            "name": "Alperen Sengun",
-            "position": "C",
-            "jersey": "28",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4871144.png",
-            "status": "Day-To-Day",
-            "detail": "Illness",
-            "reported_at": "2026-12-14T19:09Z"
           }
         ]
       },
