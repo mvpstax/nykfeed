@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-15T04:30:20.879Z",
+  "generated_at": "2026-12-15T04:45:18.999Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 114,
+    "item_count": 116,
     "game_count": 0,
-    "refresh_duration_ms": 3367,
+    "refresh_duration_ms": 5679,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 7
+        "items": 8
       },
       {
         "source_key": "cbs_sports_nba",
@@ -71,7 +71,7 @@
       {
         "source_key": "bluesky_knicks_feed",
         "ok": true,
-        "items": 26
+        "items": 27
       },
       {
         "source_key": "bluesky_courtside_knicks",
@@ -92,14 +92,91 @@
       }
     ],
     "images": {
-      "available": 93,
+      "available": 95,
       "missing": 21,
-      "article_pages_checked": 0
+      "article_pages_checked": 1
     },
     "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "782219ef873c253ce496",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:ck7aajho5ziqo6lrs64rm4oc/app.bsky.feed.post/3n4omt7jqi32c",
+      "author": "New York Post ",
+      "handle": "nypost.com",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreidiskj7ofw6y7wdvzqtkt4woyd35sgapyfxkl53nmd7okjbsfcdpm",
+      "text": "Mikal Bridges, Landry Shamet play unlikely heroes as Knicks hold off Rockets for needed win",
+      "published_at": "2026-12-15T04:36:06.224Z",
+      "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n4omt7jqi32c",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreidyqdbzdgj3sl4pvuknehcqxssve7ldw52fyaxjin27rr2u6weory",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n4omt7jqi32c",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "4aefae68d8c7ea9a1e1f",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "Mikal Bridges scores season-best 30 points as the Knicks beat the Rockets 113-107",
+      "summary": "— Mikal Bridges scored a season-high 30 points and the New York Knicks held on for a 113-107 win over the Houston Rockets on Monday night.",
+      "author": null,
+      "published_at": "2026-12-15T04:34:33.000Z",
+      "url": "http://www.espn.com/nba/recap?gameId=401910111",
+      "image_url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910111.png?templateId=espn.applewatch.awayhome.1",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "http://www.espn.com/nba/recap?gameId=401910111"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "d2fe46108cf24da8c1ae",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Mikal Bridges, Landry Shamet play unlikely heroes as Knicks hold off Rockets for needed win",
+      "summary": "The Knicks (14-12) certainly needed the good vibes, as they entered the evening as losers of six of their previous seven.",
+      "author": null,
+      "published_at": "2026-12-15T04:33:56.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/mikal-bridges-landry-shamet-play-043356843.html",
+      "image_url": "https://media.zenfs.com/en/ny_post_sports_articles_389/2b4eaf5d69d73ad13fa2c73c26e726f1.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/mikal-bridges-landry-shamet-play-043356843.html"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "cf69ea86d898c007a2b8",
       "type": "social",
@@ -120,9 +197,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 0,
+        "replies": 3,
         "reposts": 0,
-        "likes": 0
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -156,7 +233,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 1,
-        "likes": 2
+        "likes": 4
       },
       "team": "NYK",
       "presentation": {
@@ -212,7 +289,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 1,
-        "likes": 1
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -369,7 +446,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 3
+        "likes": 4
       },
       "team": "NYK",
       "presentation": {
@@ -437,7 +514,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 1,
-        "likes": 14
+        "likes": 16
       },
       "team": "NYK",
       "presentation": {
@@ -471,7 +548,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 1,
-        "likes": 24
+        "likes": 27
       },
       "team": "NYK",
       "presentation": {
@@ -609,7 +686,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 13
+        "likes": 14
       },
       "team": "NYK",
       "presentation": {
@@ -643,7 +720,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 0,
-        "likes": 4
+        "likes": 5
       },
       "team": "NYK",
       "presentation": {
@@ -711,7 +788,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 3
+        "likes": 4
       },
       "team": "NYK",
       "presentation": {
@@ -882,7 +959,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 8
+        "likes": 9
       },
       "team": "NYK",
       "presentation": {
@@ -1701,27 +1778,6 @@
       "image_checked_at": "2026-12-14T15:30:48.023Z"
     },
     {
-      "id": "c59b40d07f0cfd14e57a",
-      "type": "article",
-      "source": "ESPN",
-      "source_key": "espn",
-      "title": "Antetokounmpo scores 23, Heat hold off Knicks 104-98 and send NBA champs to 6th loss in 7 games",
-      "summary": "— Giannis Antetokounmpo scored 23 points, including a huge 3-pointer for Miami with 2:01 left to halt a New York rally, and the Heat beat the Knicks 104-98 on Saturday night to drop the defending NBA champions to 1-6 in their last seven games.",
-      "author": null,
-      "published_at": "2026-12-13T04:14:33.000Z",
-      "url": "http://www.espn.com/nba/recap?gameId=401910094",
-      "image_url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910094.png?templateId=espn.applewatch.awayhome.1",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "http://www.espn.com/nba/recap?gameId=401910094"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "2bd234696f516547426e",
       "type": "article",
       "source": "ESPN",
@@ -2150,9 +2206,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/injury-notes-mobley-markkanen-wemby-harper-anunoby-more.html"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-15T04:45:18.849Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-14T04:30:24.418Z"
+      "image_status": "available"
     },
     {
       "id": "8f083053d50742296c98",
