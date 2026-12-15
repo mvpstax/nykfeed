@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-15T17:15:53.000Z",
+  "generated_at": "2026-12-15T17:30:47.859Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 120,
+    "item_count": 114,
     "game_count": 0,
-    "refresh_duration_ms": 4851,
+    "refresh_duration_ms": 29494,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,8 +28,9 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -39,7 +40,7 @@
       {
         "source_key": "realgm",
         "ok": true,
-        "items": 6
+        "items": 7
       },
       {
         "source_key": "espn",
@@ -49,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 5
+        "items": 6
       },
       {
         "source_key": "cbs_sports_nba",
@@ -58,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -91,30 +93,71 @@
       }
     ],
     "images": {
-      "available": 108,
+      "available": 102,
       "missing": 12,
-      "article_pages_checked": 0
+      "article_pages_checked": 5
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-15T17:15:53.000Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "2bb254c736ce4f7346d5",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Jalen Brunson wins AP Male Athlete of the Year after leading Knicks to first championship since 1973",
+      "summary": "Jalen Brunson has been voted The Associated Press Male Athlete of the Year. Brunson became just the sixth NBA player to win an award that’s been given annually since 1931.",
+      "author": null,
+      "published_at": "2026-12-15T17:21:55.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/jalen-brunson-wins-ap-male-172155635.html",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/c5e32dd95203341193bcc7e63f1a2c3c306f4b0d37045cd8b3508eb98ae34c73/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnbcsports.com%2F4ccf0ed364ca66b9f6852d31535f5101.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/jalen-brunson-wins-ap-male-172155635.html"
+      },
+      "image_checked_at": "2026-12-15T17:30:47.042Z",
+      "image_source": "og:image",
+      "image_status": "available",
+      "cluster_id": "cluster_57f834d696a3"
+    },
+    {
+      "id": "1afeb62b74cd13800c62",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:omoh4bmyqkhij7chmanfwgtx/app.bsky.feed.post/3n4pxbwydys2i",
+      "author": "Mattie Moss's Glasses",
+      "handle": "yolandasolomon.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:omoh4bmyqkhij7chmanfwgtx/bafkreicohzv5oplxomoqqtby4mty3yrpigvi7iezkwc723hypa4v6uokty",
+      "text": "The Knicks have no problem beating teams with mediocre big men. If Sengun was healthy that would've been another loss. We need a new backup center immediately #Knicks",
+      "published_at": "2026-12-15T17:15:58.036Z",
+      "url": "https://bsky.app/profile/did:plc:omoh4bmyqkhij7chmanfwgtx/post/3n4pxbwydys2i",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:omoh4bmyqkhij7chmanfwgtx/post/3n4pxbwydys2i",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
     {
       "id": "24a4d4711fcdd1c84477",
       "type": "article",
@@ -171,6 +214,27 @@
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
+    },
+    {
+      "id": "7ddf67817a5721c1e3d5",
+      "type": "article",
+      "source": "RealGM",
+      "source_key": "realgm",
+      "title": "Sixers Linked To Jalen Smith, Moussa Cisse As Trade Season Opens",
+      "summary": "The Philadelphia 76ers are monitoring Chicago Bulls big man Jalen Smith and Dallas Mavericks center Moussa Cisse in their search for a backup behind Joel Embiid, league sources told The Philadelphia Inquirer. Most players who signed new contracts became eligible to be traded on Tuesday, Jan. 15 ahead of the Feb. 11 deadline. Chicago could ask for a first-round pick in any deal for Smith, one source said. Cisse could become available because of a possible roster crunch in Dallas. The Mavericks' coaching staff likes two-way guard Walter Clayton Jr. If Dallas converts Clayton to a standard NBA contract, Cisse could be moved and would likely draw interest from several teams. Philadelphia has relied on Adem Bona and small-ball options such as Jabari Walker and Dominick Barlow since Ariel Hukporti tore his Achilles in the preseason. League sources said the 76ers don't see that as a long-term answer for a team with championship hopes. One source estimated that at least eight and as many as 12 teams could be shopping for a backup center, including contenders such as the Los Angeles Lakers, New York Knicks and San Antonio Spurs. Philadelphia has one open roster spot and is hard-capped at the first apron, about $1.8 million below the limit. The 76ers would need to send out matching salary in any trade. The Stepien Rule also limits the 76ers' ability to trade first-round picks. Their 2033 first-rounder is the only one they can currently dea l.",
+      "author": null,
+      "published_at": "2026-12-15T16:26:09.000Z",
+      "url": "https://basketball.realgm.com/wiretap/288851/Sixers-Linked-To-Jalen-Smith-Moussa-Cisse-As-Trade-Season-Opens",
+      "image_url": "https://basketball.realgm.com/images/nba/4.2/wiretap/photos/2006/Smith_Jalen_chi_241028.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://basketball.realgm.com/wiretap/288851/Sixers-Linked-To-Jalen-Smith-Moussa-Cisse-As-Trade-Season-Opens"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     },
     {
       "id": "576e14f27d845ea97ecf",
@@ -318,7 +382,8 @@
         "url": "https://www.espn.com/nba/story/_/id/50789260/knicks-star-jalen-brunson-wins-ap-male-athlete-year"
       },
       "image_status": "available",
-      "image_source": "source_feed"
+      "image_source": "source_feed",
+      "cluster_id": "cluster_57f834d696a3"
     },
     {
       "id": "4dada70ddbab3c037d77",
@@ -559,7 +624,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 2,
-        "likes": 11
+        "likes": 12
       },
       "team": "NYK",
       "presentation": {
@@ -658,27 +723,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:4kxaujevio7kizmcshgxvseq/post/3n4p7nmhick2z",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "17e568d98448c499909d",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Championship Mettle",
-      "summary": "Against a team that is no picnic to play against, the Knicks reminded us what they’re all about.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-15T10:00:45.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/championship-mettle",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!hNqv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHZjWS97WUAECliB.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/championship-mettle"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1387,40 +1431,6 @@
       "image_status": "not_provided"
     },
     {
-      "id": "4954561d24a6fb8347e2",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:fhtjzzv4thojnf4k5q6k2blv/app.bsky.feed.post/3n4ol2os3p22h",
-      "author": "Ainslie Binder",
-      "handle": "ainslieb.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:fhtjzzv4thojnf4k5q6k2blv/bafkreiek6urhwgdeyr4snotk4gdyxnl5qpw5aabasnzhbz22lrvcbk43oe",
-      "text": "Mikal with a banger. A banged up #Knicks win in Houston!! #NYON #NewYorkForever",
-      "published_at": "2026-12-15T04:04:29.920Z",
-      "url": "https://bsky.app/profile/did:plc:fhtjzzv4thojnf4k5q6k2blv/post/3n4ol2os3p22h",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 3
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:fhtjzzv4thojnf4k5q6k2blv/post/3n4ol2os3p22h",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
       "id": "759c3db2cd54431a75a1",
       "type": "social",
       "source": "Bluesky",
@@ -1694,27 +1704,6 @@
       "image_checked_at": "2026-12-15T12:00:36.208Z"
     },
     {
-      "id": "9bc4d3546fdd557d48ba",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Y.E.Yang",
-      "summary": "Seeing Jalen Brunson come up small on Saturday night reminded me of a sports memory I wish I could forget, but there’s reason to believe a turnaround will happen sooner than we think.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-14T10:01:59.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/yeyang",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!UXsL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F01f08b38-509c-4a12-9700-b237079656ac_1158x1032.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/yeyang"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "45f07e9b0e7fa374a23b",
       "type": "article",
       "source": "Hoops Rumors",
@@ -1941,27 +1930,6 @@
       "image_checked_at": "2026-12-15T15:45:18.166Z"
     },
     {
-      "id": "47ad3d456a473fd3164a",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Untenable",
-      "summary": "The Knicks are dealing with two unfortunate realities right now, neither of which are sustainable if they want to be a serious threat to repeat.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-13T10:00:54.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/untenable",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!B4tu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHZZHvwqWEAAXEcN.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/untenable"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "2bd234696f516547426e",
       "type": "article",
       "source": "ESPN",
@@ -2116,27 +2084,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n4iigdn22g2s",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "2a93650c13e76a1d842d",
-      "type": "article",
-      "source": "FOX Sports",
-      "source_key": "fox_sports_nba",
-      "title": "How To Bet Today's Best Games: Knicks-Heat, Kansas-UConn, More — Dec. 12",
-      "summary": "Check out how to bet Saturday in the NBA and men's college hoops.",
-      "author": null,
-      "published_at": "2026-12-12T15:19:07.000Z",
-      "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12",
-      "image_url": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/128/72/stokes-1211.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -2322,9 +2269,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/3-insights-knicks-close-win-over-hornets-gave-us-thursday-01m9jxf92wsw",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-15T17:30:47.043Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-14T17:15:45.294Z"
+      "image_status": "available"
     },
     {
       "id": "8ffd25ac38c5c7417d5f",
@@ -2345,30 +2292,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/josh-hart-just-reminded-knicks-how-valuable-he-is-vs-hornets-01m9hj3rweef",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-15T17:30:47.044Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-14T17:15:45.295Z"
-    },
-    {
-      "id": "4174a98913c13fdc0e59",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "THERE They Are",
-      "summary": "Behind a center who they’d be lost without, the Knicks finally dug deep.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-11T10:01:07.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/there-they-are",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!5YC6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-7_2131219073686032385.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/there-they-are"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
+      "image_status": "available"
     },
     {
       "id": "61f9da128d8648c7eb5c",
@@ -2389,9 +2315,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/5-things-knicks-box-score-hornets-win-wont-tell-you-01m9hhp5n9w9",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-15T17:30:47.206Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-14T17:15:45.296Z"
+      "image_status": "available"
     },
     {
       "id": "e15078e43e1719cc0aa0",
@@ -2476,9 +2402,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/james-wiseman-knicks-future-likely-beyond-any-saving-now-01m9fz511y5g",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-15T17:30:47.389Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-14T17:15:45.611Z"
+      "image_status": "available"
     },
     {
       "id": "7eff24522bb546350e3b",
@@ -2518,27 +2444,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/amick-knicks-mcbride-widely-known-to-be-available.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "ed2adfd5c96edcf76128",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Thursday Subscriber Chat",
-      "summary": "Plus the Knicks are back in action.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-10T12:15:50.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/thursday-subscriber-chat-00c",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/thursday-subscriber-chat-00c"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -3190,27 +3095,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "361716410e8a3e548489",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "The Top 10 Moments of 2026",
-      "summary": "I needed to put a smile on my face.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-09T10:02:00.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/the-top-10-moments-of-2026",
-      "image_url": "https://substack-post-media.s3.amazonaws.com/public/images/a259e26b-b3cd-481b-8ace-b878d1468cf5_680x482.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/the-top-10-moments-of-2026"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "a939ea7139cf4d8a6065",
       "type": "social",
       "source": "Bluesky",
@@ -3476,31 +3360,24 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "d698b199a3c60c9356bb",
-      "type": "article",
-      "source": "Hoops Rumors",
-      "source_key": "hoops_rumors",
-      "title": "Atlantic Notes: Barnes, Knicks, Nets, Sixers",
-      "summary": "After scoring over 30 points in each of his previous four games, Raptors forward Scottie Barnes didn’t just reach that threshold for a fifth straight contest on Monday — he got there by halftime, pouring in 31 points in the first two quarters of Toronto’s win over Charlotte en route to a career-high 54 points. […]",
-      "author": "Luke Adams",
-      "published_at": "2026-12-08T17:17:34.000Z",
-      "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-barnes-knicks-nets-sixers.html",
-      "image_url": "https://cdn.hoopsrumors.com/files/2026/12/Scottie-Barnes-900x600.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-barnes-knicks-nets-sixers.html"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-14T18:30:22.794Z"
     }
   ],
   "clusters": [
+    {
+      "id": "cluster_57f834d696a3",
+      "lead_item_id": "2bb254c736ce4f7346d5",
+      "item_ids": [
+        "2bb254c736ce4f7346d5",
+        "7cd77c2da9809670a380"
+      ],
+      "source_count": 2,
+      "updated_at": "2026-12-15T17:21:55.000Z",
+      "title": "Jalen Brunson wins AP Male Athlete of the Year after leading Knicks to first championship since 1973",
+      "event_type": "result",
+      "entities": [
+        "jalen brunson"
+      ]
+    },
     {
       "id": "cluster_6ae3ffd30a9c",
       "lead_item_id": "41452673d6072bb15c3e",
