@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-15T14:45:42.081Z",
+  "generated_at": "2026-12-15T15:00:52.959Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,14 +17,14 @@
     ]
   },
   "meta": {
-    "item_count": 115,
+    "item_count": 116,
     "game_count": 0,
-    "refresh_duration_ms": 4642,
+    "refresh_duration_ms": 29342,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
         "ok": true,
-        "items": 16
+        "items": 17
       },
       {
         "source_key": "knicks_film_school",
@@ -45,7 +45,7 @@
       {
         "source_key": "espn",
         "ok": true,
-        "items": 42
+        "items": 43
       },
       {
         "source_key": "yahoo_sports_nba",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,30 +93,58 @@
       }
     ],
     "images": {
-      "available": 101,
+      "available": 102,
       "missing": 14,
-      "article_pages_checked": 0
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-15T14:45:42.081Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "4dada70ddbab3c037d77",
+      "type": "article",
+      "source": "Sports Illustrated",
+      "source_key": "sports_illustrated_knicks",
+      "title": "3 Knicks Were a Disappointment Despite Big Win vs. Rockets",
+      "summary": "The Knicks knocked off the Rockets on the road by a score of 113-107, but a few players on New York's side didn't step up.",
+      "author": "Shaz Ally",
+      "published_at": "2026-12-15T15:00:00.000Z",
+      "url": "https://www.si.com/nba/knicks/onsi/3-knicks-were-disappointment-despite-big-win-vs-rockets-01m9vykvze63",
+      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_3840,h_2160/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m9x10031h5tydp4z16.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://www.si.com/nba/knicks/onsi/3-knicks-were-disappointment-despite-big-win-vs-rockets-01m9vykvze63",
+        "render_mode": "article_preview"
+      },
+      "image_checked_at": "2026-12-15T15:00:52.632Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
+      "id": "7cd77c2da9809670a380",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "Brunson wins AP Male Athlete of Year after leading Knicks to 1st title since '73",
+      "summary": "Jalen Brunson became just the sixth NBA player to be voted The Associated Press Male Athlete of the Year after his outstanding play led the Knicks to their first championship since 1973.",
+      "author": null,
+      "published_at": "2026-12-15T14:58:25.000Z",
+      "url": "https://www.espn.com/nba/story/_/id/50789260/knicks-star-jalen-brunson-wins-ap-male-athlete-year",
+      "image_url": "https://a.espncdn.com/photo/2026/1122/r1749349_600x400_3-2.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.espn.com/nba/story/_/id/50789260/knicks-star-jalen-brunson-wins-ap-male-athlete-year"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "3e674dfaddc1dd3cee82",
       "type": "social",
@@ -138,7 +167,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 0
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -208,7 +237,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -311,7 +340,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 1,
-        "likes": 8
+        "likes": 9
       },
       "team": "NYK",
       "presentation": {
@@ -346,7 +375,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 3,
-        "likes": 16
+        "likes": 20
       },
       "team": "NYK",
       "presentation": {
@@ -401,7 +430,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 2
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -606,7 +635,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 7
+        "likes": 8
       },
       "team": "NYK",
       "presentation": {
@@ -697,7 +726,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 0,
-        "likes": 5
+        "likes": 6
       },
       "team": "NYK",
       "presentation": {
@@ -1999,27 +2028,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n4iigdn22g2s",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "2a93650c13e76a1d842d",
-      "type": "article",
-      "source": "FOX Sports",
-      "source_key": "fox_sports_nba",
-      "title": "How To Bet Today's Best Games: Knicks-Heat, Kansas-UConn, More — Dec. 12",
-      "summary": "Check out how to bet Saturday in the NBA and men's college hoops.",
-      "author": null,
-      "published_at": "2026-12-12T15:19:07.000Z",
-      "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12",
-      "image_url": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/128/72/stokes-1211.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12"
       },
       "image_status": "available",
       "image_source": "source_feed"
