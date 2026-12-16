@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T02:31:12.326Z",
+  "generated_at": "2026-12-16T02:45:18.861Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 106,
+    "item_count": 108,
     "game_count": 0,
-    "refresh_duration_ms": 28738,
+    "refresh_duration_ms": 5091,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 4
+        "items": 5
       },
       {
         "source_key": "cbs_sports_nba",
@@ -59,9 +59,8 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": false,
-        "items": 0,
-        "error": "This operation was aborted"
+        "ok": true,
+        "items": 1
       },
       {
         "source_key": "official_knicks_articles",
@@ -93,30 +92,70 @@
       }
     ],
     "images": {
-      "available": 97,
+      "available": 99,
       "missing": 9,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-16T02:31:12.326Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "b393f6fdc9d14fa05a1f",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:ck7aajho5ziqo6lrs64rm4oc/app.bsky.feed.post/3n4qwe6ccfj26",
+      "author": "New York Post ",
+      "handle": "nypost.com",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreidiskj7ofw6y7wdvzqtkt4woyd35sgapyfxkl53nmd7okjbsfcdpm",
+      "text": "Mo Diawara adds to growing list of Knicks injuries with calf strain",
+      "published_at": "2026-12-16T02:31:58.515Z",
+      "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n4qwe6ccfj26",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreifxdx72qqwn6qvfmk5g226aoktcnew23364ai4h66jdkqozn4porm",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n4qwe6ccfj26",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "dd4f95b45d5a72762840",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Mo Diawara adds to growing list of Knicks injuries with calf strain",
+      "summary": "The injury is testing the Knicks’ wing depth.",
+      "author": null,
+      "published_at": "2026-12-16T02:30:41.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/mo-diawara-adds-growing-list-023041291.html",
+      "image_url": "https://media.zenfs.com/en/ny_post_sports_articles_389/010f5882e2011fd0854417d80de79981.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/mo-diawara-adds-growing-list-023041291.html"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "98807ed6648691d4612e",
       "type": "social",
@@ -231,7 +270,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 0,
-        "likes": 3
+        "likes": 4
       },
       "team": "NYK",
       "presentation": {
@@ -1364,41 +1403,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "49ba53885ce9c4ebb629",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:n6xcp3cp7o5bxqo25gr4mvcy/app.bsky.feed.post/3n4onlssac224",
-      "author": "Tatted4lifefitness",
-      "handle": "tatted4life.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:n6xcp3cp7o5bxqo25gr4mvcy/bafkreifevni2wuoffrt3zs3acs7cy7detnypxvnjf5nuurz3cfn5feofwe",
-      "text": "Nice ! Win by our New York Knicks and  Big game by Mikal Bridges too 🫡🔥 #KnicksSky #NBASky #Knicks #KnicksFans #Knickswin #Knicksin5 #NYKnicks #Knickstape #NBASeason #NBA 🏀",
-      "published_at": "2026-12-15T04:49:52.026Z",
-      "url": "https://bsky.app/profile/did:plc:n6xcp3cp7o5bxqo25gr4mvcy/post/3n4onlssac224",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:n6xcp3cp7o5bxqo25gr4mvcy/bafkreidtgdgzjliyh2d7ngapecjtkzheevdzzcelxdgn2y7ekreqbz5hi4",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 2
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:n6xcp3cp7o5bxqo25gr4mvcy/post/3n4onlssac224",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "7dcb94474808b702024e",
       "type": "article",
       "source": "ESPN",
@@ -2073,6 +2077,27 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n4iigdn22g2s",
         "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "2a93650c13e76a1d842d",
+      "type": "article",
+      "source": "FOX Sports",
+      "source_key": "fox_sports_nba",
+      "title": "How To Bet Today's Best Games: Knicks-Heat, Kansas-UConn, More — Dec. 12",
+      "summary": "Check out how to bet Saturday in the NBA and men's college hoops.",
+      "author": null,
+      "published_at": "2026-12-12T15:19:07.000Z",
+      "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12",
+      "image_url": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/128/72/stokes-1211.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12"
       },
       "image_status": "available",
       "image_source": "source_feed"
