@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T18:45:58.995Z",
+  "generated_at": "2026-12-16T19:00:24.071Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 100,
+    "item_count": 101,
     "game_count": 0,
-    "refresh_duration_ms": 12712,
+    "refresh_duration_ms": 2974,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 5
+        "items": 6
       },
       {
         "source_key": "cbs_sports_nba",
@@ -92,30 +92,35 @@
       }
     ],
     "images": {
-      "available": 92,
+      "available": 93,
       "missing": 8,
-      "article_pages_checked": 0
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-16T18:45:58.995Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "a9d5f561bda8cd9d57cb",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Best Clutch Players of the 2026-27 NBA Season: Austin Reaves, Jalen Brunson, and more",
+      "summary": "Eric Samulski breaks down a litany of NBA stats to see who is the best clutch player and clutch team in the NBA",
+      "author": null,
+      "published_at": "2026-12-16T18:52:48.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/best-clutch-players-2026-27-185248758.html",
+      "image_url": "https://media.zenfs.com/en/nbcsports.com/1a7049cde8723d8e70917e0913f8ab92.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/best-clutch-players-2026-27-185248758.html"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "2cc17ad24d1bcfb57782",
       "type": "social",
@@ -509,16 +514,37 @@
       "image_source": "source_feed"
     },
     {
+      "id": "c6a39f7744ddbfbb9633",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Game Preview: Knicks at Pelicans, December 16, 2026",
+      "summary": "Two in a row to start a new streak?",
+      "author": null,
+      "published_at": "2026-12-16T16:30:35.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/game-preview-knicks-pelicans-december-163035744.html",
+      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/5b3f3a0364069d2d47bf292604e054a9.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/game-preview-knicks-pelicans-december-163035744.html"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "a3594e78ba325c398f29",
       "type": "article",
       "source": "Yahoo Sports",
       "source_key": "yahoo_sports_nba",
-      "title": "Knicks Injury Report: Who’s out against New Orleans",
+      "title": "Knicks Injury Report: Who's out against New Orleans",
       "summary": "Another addition to the injury report.",
-      "author": null,
+      "author": "Russell Richardson",
       "published_at": "2026-12-16T16:30:00.000Z",
       "url": "https://sports.yahoo.com/nba/articles/knicks-injury-report-against-orleans-163000122.html",
-      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/fbdc5cf036211a60d860d8de6654108e.jpg",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/b70bcb68252e5a1e8e510a1e71b4a3779f72059e835bcd7939a76f316140392a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2Ffbdc5cf036211a60d860d8de6654108e.jpg",
       "team": "NYK",
       "presentation": {
         "open_mode": "drawer",
@@ -526,8 +552,9 @@
         "fallback": "external_browser",
         "url": "https://sports.yahoo.com/nba/articles/knicks-injury-report-against-orleans-163000122.html"
       },
-      "image_status": "available",
-      "image_source": "source_feed"
+      "image_checked_at": "2026-12-16T19:00:23.986Z",
+      "image_source": "og:image",
+      "image_status": "available"
     },
     {
       "id": "7fdeb21275d82b5c5d6f",
@@ -742,7 +769,7 @@
       "engagement": {
         "replies": 2,
         "reposts": 1,
-        "likes": 7
+        "likes": 12
       },
       "team": "NYK",
       "presentation": {
@@ -954,27 +981,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n4qwe6ccfj26",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "dd4f95b45d5a72762840",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Mo Diawara adds to growing list of Knicks injuries with calf strain",
-      "summary": "The injury is testing the Knicks’ wing depth.",
-      "author": null,
-      "published_at": "2026-12-16T02:30:41.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/mo-diawara-adds-growing-list-023041291.html",
-      "image_url": "https://media.zenfs.com/en/ny_post_sports_articles_389/010f5882e2011fd0854417d80de79981.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/mo-diawara-adds-growing-list-023041291.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1472,7 +1478,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 1,
-        "likes": 8
+        "likes": 9
       },
       "team": "NYK",
       "presentation": {
