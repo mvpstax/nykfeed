@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T21:30:53.924Z",
+  "generated_at": "2026-12-16T21:45:42.623Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 98,
     "game_count": 0,
-    "refresh_duration_ms": 6198,
+    "refresh_duration_ms": 28362,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -71,7 +72,7 @@
       {
         "source_key": "bluesky_knicks_feed",
         "ok": true,
-        "items": 27
+        "items": 28
       },
       {
         "source_key": "bluesky_courtside_knicks",
@@ -92,30 +93,48 @@
       }
     ],
     "images": {
-      "available": 89,
-      "missing": 9,
+      "available": 88,
+      "missing": 10,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-16T21:30:53.924Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "0291a252e085bae04449",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:clxmwmbtstczv2oihd5hzsdz/app.bsky.feed.post/3n4sw42vhac2g",
+      "author": "knickerbacker.bsky.social",
+      "handle": "knickerbacker.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:clxmwmbtstczv2oihd5hzsdz/bafkreiasazolcf5qzcuxdcn7b4ztaudrojbihwg6kk6z2dindjlk6pl6ne",
+      "text": "My man @robertsilverman.bsky.social breathing a sigh of relief that the Knicks are annoying again:",
+      "published_at": "2026-12-16T21:32:46.280Z",
+      "url": "https://bsky.app/profile/did:plc:clxmwmbtstczv2oihd5hzsdz/post/3n4sw42vhac2g",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:clxmwmbtstczv2oihd5hzsdz/post/3n4sw42vhac2g",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
     {
       "id": "7d7f80c82f34e38abd2d",
       "type": "social",
@@ -1073,7 +1092,7 @@
       "engagement": {
         "replies": 2,
         "reposts": 1,
-        "likes": 15
+        "likes": 16
       },
       "team": "NYK",
       "presentation": {
@@ -2366,27 +2385,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n4iigdn22g2s",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "2a93650c13e76a1d842d",
-      "type": "article",
-      "source": "FOX Sports",
-      "source_key": "fox_sports_nba",
-      "title": "How To Bet Today's Best Games: Knicks-Heat, Kansas-UConn, More — Dec. 12",
-      "summary": "Check out how to bet Saturday in the NBA and men's college hoops.",
-      "author": null,
-      "published_at": "2026-12-12T15:19:07.000Z",
-      "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12",
-      "image_url": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/128/72/stokes-1211.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12"
       },
       "image_status": "available",
       "image_source": "source_feed"
