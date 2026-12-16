@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T17:30:50.241Z",
+  "generated_at": "2026-12-16T17:45:45.017Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 97,
     "game_count": 0,
-    "refresh_duration_ms": 5105,
+    "refresh_duration_ms": 29206,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 1
+        "items": 2
       },
       {
         "source_key": "cbs_sports_nba",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,30 +93,49 @@
       }
     ],
     "images": {
-      "available": 89,
-      "missing": 8,
-      "article_pages_checked": 0
+      "available": 90,
+      "missing": 7,
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-16T17:30:50.241Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "77b848a9110ac171d229",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:rxyiusciuniq4bcggehjmxvg/app.bsky.feed.post/3n4siscbup222",
+      "author": "Omar Zahran",
+      "handle": "omarzahran.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:rxyiusciuniq4bcggehjmxvg/bafkreifch3thfls64d6coznlndbl5llwg43dzccfrm7v6654rz3767br4e",
+      "text": "The Knicks have an issue at backup center, they also only have one tradeable first round pick at their disposal to upgrade that position. In my latest for Knicks Fan TV, I wrote about the calculus of the present vs the future and the decisions that come with keeping a title window open. More below 👇",
+      "published_at": "2026-12-16T17:34:39.839Z",
+      "url": "https://bsky.app/profile/did:plc:rxyiusciuniq4bcggehjmxvg/post/3n4siscbup222",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:rxyiusciuniq4bcggehjmxvg/bafkreihuml6afcw5qwfmssuaiihl6f7m7uj6ff6sljltucuacknt7z3beq",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:rxyiusciuniq4bcggehjmxvg/post/3n4siscbup222",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "d648ee6f1f8c0af71cd8",
       "type": "social",
@@ -137,8 +157,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 0,
-        "reposts": 0,
-        "likes": 0
+        "reposts": 1,
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -437,6 +457,27 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n4sd7ust7w2n",
         "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "b030ad9b72548cb58d75",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Knicks Bulletin: ‘I’ve never heard this before’",
+      "summary": "New York faces the Pelicans tonight, and I don’t really have a clue how this might go. It’s more than proven the Knicks can beat elite teams and fall to the worst of them, so yeah, probably expect a quadruple-double from Zion or a 50-point game by Bryce McGowens. That’s the world we live in […]",
+      "author": null,
+      "published_at": "2026-12-16T15:30:00.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-ve-never-heard-153000518.html",
+      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/123c2beb8827002eb1788641b6fb5c72.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-ve-never-heard-153000518.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1433,40 +1474,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "79b6522bcf25ff060d80",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:jsmgbe3bmfsogmseyxc2ynrr/app.bsky.feed.post/3n4pir4nyf226",
-      "author": "FrancineNewYorkForever🏒🏀⚾️",
-      "handle": "sportlover.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:jsmgbe3bmfsogmseyxc2ynrr/bafkreih4y6q3onpwfe22cjvircmfjxhv3rwsozmmiaxzgzfwkvngalpuiu",
-      "text": "Nice win Knicks",
-      "published_at": "2026-12-15T12:56:01.181Z",
-      "url": "https://bsky.app/profile/did:plc:jsmgbe3bmfsogmseyxc2ynrr/post/3n4pir4nyf226",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 2,
-        "reposts": 0,
-        "likes": 8
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:jsmgbe3bmfsogmseyxc2ynrr/post/3n4pir4nyf226",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
       "id": "a2e754e28f5212df6ed4",
       "type": "article",
       "source": "ESPN",
@@ -2102,27 +2109,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "2a93650c13e76a1d842d",
-      "type": "article",
-      "source": "FOX Sports",
-      "source_key": "fox_sports_nba",
-      "title": "How To Bet Today's Best Games: Knicks-Heat, Kansas-UConn, More — Dec. 12",
-      "summary": "Check out how to bet Saturday in the NBA and men's college hoops.",
-      "author": null,
-      "published_at": "2026-12-12T15:19:07.000Z",
-      "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12",
-      "image_url": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/128/72/stokes-1211.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "7a804f393be0b4be54b3",
       "type": "article",
       "source": "Sports Illustrated",
@@ -2303,9 +2289,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/3-insights-knicks-close-win-over-hornets-gave-us-thursday-01m9jxf92wsw",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-16T17:45:44.907Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-15T17:30:47.043Z"
+      "image_status": "available"
     },
     {
       "id": "e15078e43e1719cc0aa0",
