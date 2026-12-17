@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T02:31:06.541Z",
+  "generated_at": "2026-12-17T02:45:42.113Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 100,
+    "item_count": 93,
     "game_count": 0,
-    "refresh_duration_ms": 4112,
+    "refresh_duration_ms": 28544,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,8 +28,9 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -49,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 4
+        "items": 3
       },
       {
         "source_key": "cbs_sports_nba",
@@ -58,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -70,7 +72,7 @@
       {
         "source_key": "bluesky_knicks_feed",
         "ok": true,
-        "items": 25
+        "items": 26
       },
       {
         "source_key": "bluesky_courtside_knicks",
@@ -91,30 +93,120 @@
       }
     ],
     "images": {
-      "available": 84,
-      "missing": 16,
+      "available": 76,
+      "missing": 17,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-17T02:31:06.541Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "8bd4a91bafc6532a139a",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:y7diqeosrx637ffs6mlrdazi/app.bsky.feed.post/3n4thkxuuw22q",
+      "author": "🏆 J 🏆",
+      "handle": "bleedblueesq.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:y7diqeosrx637ffs6mlrdazi/bafkreih2mtkucahkpsnx3a464qyizhgvdqzxtulhulcxv3fa3cizn2tqba",
+      "text": "The only thing consistent about NBA officiating is the blatant disrespect of the Knicks.",
+      "published_at": "2026-12-17T02:45:20.048Z",
+      "url": "https://bsky.app/profile/did:plc:y7diqeosrx637ffs6mlrdazi/post/3n4thkxuuw22q",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:y7diqeosrx637ffs6mlrdazi/post/3n4thkxuuw22q",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
+    {
+      "id": "a06036d392047e628f1f",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:6zqqutzxhjnanhcpgntgrzne/app.bsky.feed.post/3n4thbovqdc2l",
+      "author": "Dookie Shatsworth",
+      "handle": "dookieshatsworth.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:6zqqutzxhjnanhcpgntgrzne/bafkreiato4sywpv762ideurjronq72epvphdaw67goerqi2bncvumild64",
+      "text": "Knicks doing too much complaining and not enough defending",
+      "published_at": "2026-12-17T02:40:08.649Z",
+      "url": "https://bsky.app/profile/did:plc:6zqqutzxhjnanhcpgntgrzne/post/3n4thbovqdc2l",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:6zqqutzxhjnanhcpgntgrzne/post/3n4thbovqdc2l",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
+    {
+      "id": "60988cdaf76ac5d03d8c",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:7okgq3dsknx6wmzaoltr3pe4/app.bsky.feed.post/3n4tgxlfa2k2x",
+      "author": "theSoreWinner",
+      "handle": "thesorewinner.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:7okgq3dsknx6wmzaoltr3pe4/bafkreidqr5kdqmnadsowlczvlg5rlonhgajkui7tk27rt34ljefbele4p4",
+      "text": "hart’s 5th three❔💥\n#KNICKS #KnicksBlueSkies #KnicksSky",
+      "published_at": "2026-12-17T02:34:29.414Z",
+      "url": "https://bsky.app/profile/did:plc:7okgq3dsknx6wmzaoltr3pe4/post/3n4tgxlfa2k2x",
+      "image_url": "https://video.bsky.app/watch/did%3Aplc%3A7okgq3dsknx6wmzaoltr3pe4/bafkreidkwzwrcmu7fw2rzzwc7wjgsovgsxcpvsvhsad4wqxbii3rypu62m/thumbnail.jpg",
+      "video_url": "https://video.bsky.app/watch/did%3Aplc%3A7okgq3dsknx6wmzaoltr3pe4/bafkreidkwzwrcmu7fw2rzzwc7wjgsovgsxcpvsvhsad4wqxbii3rypu62m/playlist.m3u8",
+      "video_type": "application/vnd.apple.mpegurl",
+      "video_poster_url": "https://video.bsky.app/watch/did%3Aplc%3A7okgq3dsknx6wmzaoltr3pe4/bafkreidkwzwrcmu7fw2rzzwc7wjgsovgsxcpvsvhsad4wqxbii3rypu62m/thumbnail.jpg",
+      "video_alt": null,
+      "video_aspect_ratio": {
+        "height": 360,
+        "width": 640
+      },
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 2
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:7okgq3dsknx6wmzaoltr3pe4/post/3n4tgxlfa2k2x",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "7fb78543afdc4e28cf85",
       "type": "social",
@@ -683,6 +775,27 @@
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
+    },
+    {
+      "id": "c2da2210ad5d9a7cdefd",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Game Discussion Thread: Knicks at Pelicans, December 16, 2026",
+      "summary": "The Knicks look to string together a couple of wins.",
+      "author": null,
+      "published_at": "2026-12-17T00:30:00.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/game-discussion-thread-knicks-pelicans-003000306.html",
+      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/00b1abe29419417b329aa02b13dc21d2.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/game-discussion-thread-knicks-pelicans-003000306.html"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     },
     {
       "id": "b84685a2350de688e579",
@@ -1265,41 +1378,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "cc7c5344d9407fe3de79",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:wcthfe6ptjk4im6m6k7ouh4k/app.bsky.feed.post/3n4snlsrxl52q",
-      "author": "Knicks Film School",
-      "handle": "knickfilmskool.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:wcthfe6ptjk4im6m6k7ouh4k/bafkreiaua7de7rkwqcwzge56kmoxfdzuu47lfisptlzntxq3td4u4ek4ki",
-      "text": "KFS BEST BETS | KNICKS at PELICANS, 12/16\n\nPresented by @FanaticsSports\n\n@JCMacriNBA: Knicks -6.0\n@shawnwithaW_: Knicks TT UNDER 29.5 pts (1Q)\n@JeffJSays: Shamet OVER 2.5 3PM  \n\nParlay: +720",
-      "published_at": "2026-12-16T19:00:30.959Z",
-      "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n4snlsrxl52q",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wcthfe6ptjk4im6m6k7ouh4k/bafkreidglkkhwy5bp3466sbjdtak6wgw7leauuaebkook3ajtbgn2qldr4",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n4snlsrxl52q",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "a9d5f561bda8cd9d57cb",
       "type": "article",
       "source": "Yahoo Sports",
@@ -1319,40 +1397,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "2cc17ad24d1bcfb57782",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:rwdjay3uyh4atcl5tlxsl2qe/app.bsky.feed.post/3n4sliemrz222",
-      "author": "Tophe",
-      "handle": "tophtalk.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:rwdjay3uyh4atcl5tlxsl2qe/bafkreieturbbn5csqoutgeggrb5sa3zloyxb4kqgz5pe4u7pi6dvlcpxiu",
-      "text": "Yves Missi & Jalen Smith, you are New York Knicks (hopefully)🤞🏾",
-      "published_at": "2026-12-16T18:22:47.969Z",
-      "url": "https://bsky.app/profile/did:plc:rwdjay3uyh4atcl5tlxsl2qe/post/3n4sliemrz222",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:rwdjay3uyh4atcl5tlxsl2qe/post/3n4sliemrz222",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
     },
     {
       "id": "662f0d5236dbb8c2ae3a",
@@ -1423,50 +1467,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "86db6b9d1e778a6a4420",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "NBA fines Rockets' head coach Ime Udoka $50,000 after ejection vs. Knicks",
-      "summary": "Ime Udoka was ejected from Tuesday's game against the Knicks.",
-      "author": "Gabriel Jackson",
-      "published_at": "2026-12-16T17:51:22.000Z",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/nba-fines-rockets-head-coach-ime-udoka-50000-after-ejection-vs-knicks-175250935.html",
-      "image_url": "https://s.yimg.com/lo/mysterio/api/08923986539e0d8564f1a206ee87b93f777f301dcd694b079dee5445fe937e42/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fce93f4bd-7b36-466f-99e3-be4072fbeac9",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/breaking-news/article/nba-fines-rockets-head-coach-ime-udoka-50000-after-ejection-vs-knicks-175250935.html"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-16T18:00:49.300Z"
-    },
-    {
-      "id": "d8e9435bb056ff8a846c",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Knicks Trade Season Primer",
-      "summary": "The reigning champs have some holes to plug, limited resources with which to plug them, and less than two months to figure it out.",
-      "author": null,
-      "published_at": "2026-12-16T17:28:11.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-trade-season-primer-172811956.html",
-      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/c5ce8e3a0fc4630f33fdf65facf77b4c.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/knicks-trade-season-primer-172811956.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed",
-      "cluster_id": "cluster_199f7656480b"
     },
     {
       "id": "500ff2c31aab831e6c72",
@@ -1624,28 +1624,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "41096a3ac189c3fa7f7c",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Knicks Trade Season Primer",
-      "summary": "Let’s set up the next 2 months",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-16T10:02:21.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/knicks-trade-season-primer",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!jz5L!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcf1c00fd-dbb8-4b16-9da2-74dc23aa1d4b_1304x1086.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/knicks-trade-season-primer"
-      },
-      "image_status": "available",
-      "image_source": "source_feed",
-      "cluster_id": "cluster_199f7656480b"
     },
     {
       "id": "01bfa9d69ec775a14bc8",
@@ -1880,27 +1858,6 @@
       "image_checked_at": "2026-12-16T15:15:19.045Z"
     },
     {
-      "id": "17e568d98448c499909d",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Championship Mettle",
-      "summary": "Against a team that is no picnic to play against, the Knicks reminded us what they’re all about.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-15T10:00:45.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/championship-mettle",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!hNqv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHZjWS97WUAECliB.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/championship-mettle"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "a2e754e28f5212df6ed4",
       "type": "article",
       "source": "ESPN",
@@ -2130,27 +2087,6 @@
       "image_checked_at": "2026-12-16T12:00:55.826Z"
     },
     {
-      "id": "9bc4d3546fdd557d48ba",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Y.E.Yang",
-      "summary": "Seeing Jalen Brunson come up small on Saturday night reminded me of a sports memory I wish I could forget, but there’s reason to believe a turnaround will happen sooner than we think.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-14T10:01:59.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/yeyang",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!UXsL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F01f08b38-509c-4a12-9700-b237079656ac_1158x1032.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/yeyang"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "45f07e9b0e7fa374a23b",
       "type": "article",
       "source": "Hoops Rumors",
@@ -2377,27 +2313,6 @@
       "image_checked_at": "2026-12-16T16:00:27.950Z"
     },
     {
-      "id": "47ad3d456a473fd3164a",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Untenable",
-      "summary": "The Knicks are dealing with two unfortunate realities right now, neither of which are sustainable if they want to be a serious threat to repeat.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-13T10:00:54.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/untenable",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!B4tu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHZZHvwqWEAAXEcN.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/untenable"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "2bd234696f516547426e",
       "type": "article",
       "source": "ESPN",
@@ -2557,27 +2472,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "2a93650c13e76a1d842d",
-      "type": "article",
-      "source": "FOX Sports",
-      "source_key": "fox_sports_nba",
-      "title": "How To Bet Today's Best Games: Knicks-Heat, Kansas-UConn, More — Dec. 12",
-      "summary": "Check out how to bet Saturday in the NBA and men's college hoops.",
-      "author": null,
-      "published_at": "2026-12-12T15:19:07.000Z",
-      "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12",
-      "image_url": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/128/72/stokes-1211.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "7a804f393be0b4be54b3",
       "type": "article",
       "source": "Sports Illustrated",
@@ -2717,27 +2611,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "4174a98913c13fdc0e59",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "THERE They Are",
-      "summary": "Behind a center who they’d be lost without, the Knicks finally dug deep.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-11T10:01:07.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/there-they-are",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!5YC6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-7_2131219073686032385.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/there-they-are"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "e15078e43e1719cc0aa0",
       "type": "article",
       "source": "Hoops Rumors",
@@ -2823,27 +2696,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "ed2adfd5c96edcf76128",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Thursday Subscriber Chat",
-      "summary": "Plus the Knicks are back in action.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-10T12:15:50.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/thursday-subscriber-chat-00c",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/thursday-subscriber-chat-00c"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "4cb28b589d6299e0ada8",
       "type": "social",
       "source": "Bluesky",
@@ -2914,19 +2766,5 @@
       "image_source": "source_feed"
     }
   ],
-  "clusters": [
-    {
-      "id": "cluster_199f7656480b",
-      "lead_item_id": "d8e9435bb056ff8a846c",
-      "item_ids": [
-        "d8e9435bb056ff8a846c",
-        "41096a3ac189c3fa7f7c"
-      ],
-      "source_count": 2,
-      "updated_at": "2026-12-16T17:28:11.000Z",
-      "title": "Knicks Trade Season Primer",
-      "event_type": "trade",
-      "entities": []
-    }
-  ]
+  "clusters": []
 }
