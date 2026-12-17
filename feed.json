@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T06:01:07.359Z",
+  "generated_at": "2026-12-17T06:15:20.186Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 102,
+    "item_count": 96,
     "game_count": 0,
-    "refresh_duration_ms": 28196,
+    "refresh_duration_ms": 4491,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,8 +28,9 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -49,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 3
+        "items": 2
       },
       {
         "source_key": "cbs_sports_nba",
@@ -58,9 +59,8 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": false,
-        "items": 0,
-        "error": "This operation was aborted"
+        "ok": true,
+        "items": 1
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,7 +92,7 @@
       }
     ],
     "images": {
-      "available": 83,
+      "available": 77,
       "missing": 19,
       "article_pages_checked": 0
     },
@@ -729,7 +729,7 @@
       "engagement": {
         "replies": 4,
         "reposts": 1,
-        "likes": 24
+        "likes": 25
       },
       "team": "NYK",
       "presentation": {
@@ -1277,27 +1277,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "c2da2210ad5d9a7cdefd",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Game Discussion Thread: Knicks at Pelicans, December 16, 2026",
-      "summary": "The Knicks look to string together a couple of wins.",
-      "author": null,
-      "published_at": "2026-12-17T00:30:00.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/game-discussion-thread-knicks-pelicans-003000306.html",
-      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/00b1abe29419417b329aa02b13dc21d2.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/game-discussion-thread-knicks-pelicans-003000306.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "79e32b976992abb10b45",
       "type": "social",
       "source": "Bluesky",
@@ -1793,27 +1772,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "41096a3ac189c3fa7f7c",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Knicks Trade Season Primer",
-      "summary": "Let’s set up the next 2 months",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-16T10:02:21.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/knicks-trade-season-primer",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!jz5L!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcf1c00fd-dbb8-4b16-9da2-74dc23aa1d4b_1304x1086.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/knicks-trade-season-primer"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "01bfa9d69ec775a14bc8",
       "type": "article",
       "source": "Hoops Rumors",
@@ -2046,27 +2004,6 @@
       "image_checked_at": "2026-12-16T15:15:19.045Z"
     },
     {
-      "id": "17e568d98448c499909d",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Championship Mettle",
-      "summary": "Against a team that is no picnic to play against, the Knicks reminded us what they’re all about.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-15T10:00:45.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/championship-mettle",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!hNqv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHZjWS97WUAECliB.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/championship-mettle"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "a2e754e28f5212df6ed4",
       "type": "article",
       "source": "ESPN",
@@ -2273,27 +2210,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-16T12:00:55.826Z"
-    },
-    {
-      "id": "9bc4d3546fdd557d48ba",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Y.E.Yang",
-      "summary": "Seeing Jalen Brunson come up small on Saturday night reminded me of a sports memory I wish I could forget, but there’s reason to believe a turnaround will happen sooner than we think.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-14T10:01:59.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/yeyang",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!UXsL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F01f08b38-509c-4a12-9700-b237079656ac_1158x1032.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/yeyang"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "45f07e9b0e7fa374a23b",
@@ -2522,27 +2438,6 @@
       "image_checked_at": "2026-12-16T16:00:27.950Z"
     },
     {
-      "id": "47ad3d456a473fd3164a",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Untenable",
-      "summary": "The Knicks are dealing with two unfortunate realities right now, neither of which are sustainable if they want to be a serious threat to repeat.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-13T10:00:54.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/untenable",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!B4tu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHZZHvwqWEAAXEcN.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/untenable"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "2bd234696f516547426e",
       "type": "article",
       "source": "ESPN",
@@ -2702,6 +2597,27 @@
       "image_source": "source_feed"
     },
     {
+      "id": "2a93650c13e76a1d842d",
+      "type": "article",
+      "source": "FOX Sports",
+      "source_key": "fox_sports_nba",
+      "title": "How To Bet Today's Best Games: Knicks-Heat, Kansas-UConn, More — Dec. 12",
+      "summary": "Check out how to bet Saturday in the NBA and men's college hoops.",
+      "author": null,
+      "published_at": "2026-12-12T15:19:07.000Z",
+      "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12",
+      "image_url": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/128/72/stokes-1211.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "7a804f393be0b4be54b3",
       "type": "article",
       "source": "Sports Illustrated",
@@ -2841,27 +2757,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "4174a98913c13fdc0e59",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "THERE They Are",
-      "summary": "Behind a center who they’d be lost without, the Knicks finally dug deep.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-11T10:01:07.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/there-they-are",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!5YC6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-7_2131219073686032385.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/there-they-are"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "e15078e43e1719cc0aa0",
       "type": "article",
       "source": "Hoops Rumors",
@@ -2942,27 +2837,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/amick-knicks-mcbride-widely-known-to-be-available.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "ed2adfd5c96edcf76128",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Thursday Subscriber Chat",
-      "summary": "Plus the Knicks are back in action.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-10T12:15:50.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/thursday-subscriber-chat-00c",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/thursday-subscriber-chat-00c"
       },
       "image_status": "available",
       "image_source": "source_feed"
