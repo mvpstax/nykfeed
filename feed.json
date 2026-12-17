@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T16:01:45.477Z",
+  "generated_at": "2026-12-17T16:15:30.080Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 101,
+    "item_count": 104,
     "game_count": 0,
-    "refresh_duration_ms": 28777,
+    "refresh_duration_ms": 3961,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -49,7 +49,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 2
+        "items": 3
       },
       {
         "source_key": "cbs_sports_nba",
@@ -58,9 +58,8 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": false,
-        "items": 0,
-        "error": "This operation was aborted"
+        "ok": true,
+        "items": 1
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,30 +91,49 @@
       }
     ],
     "images": {
-      "available": 92,
+      "available": 95,
       "missing": 9,
-      "article_pages_checked": 3
+      "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-17T16:01:45.477Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "fed1855971187c7d1cd7",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_courtside_knicks",
+      "source_feed": "Bluesky · Courtside Knicks",
+      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n4uuf66oxu2t",
+      "author": "Courtside Knicks",
+      "handle": "courtsideknicks.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
+      "text": "Knicks visit Cavaliers on Dec 21 for Eastern Conference Finals rematch on Peacock and NBCSN via NBC Sports",
+      "published_at": "2026-12-17T16:07:23.511Z",
+      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n4uuf66oxu2t",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreidq2zfsk5bwzlvohwakkzamsbt5kicyaov2ibi2wkrbnnlg7y37bi",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n4uuf66oxu2t",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "504102ae5c6190a3c2d5",
       "type": "social",
@@ -591,6 +609,27 @@
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
+    },
+    {
+      "id": "ad0756939789b4cd3491",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Knicks 114, Pelicans 113: “Very lucky to leave with a win”",
+      "summary": "Jalen Brunson finds his magic late to carry Knicks to road win over Pelicans.",
+      "author": null,
+      "published_at": "2026-12-17T14:00:00.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-114-pelicans-113-very-140000824.html",
+      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/99e63e58bb67cdf1d5ac785dd7c43314.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/knicks-114-pelicans-113-very-140000824.html"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     },
     {
       "id": "aa9b60db03774de2dd85",
@@ -1816,9 +1855,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/one-knicks-consistency-issue-on-full-display-during-up-down-stretch-01m9y3ht4sx7",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-17T16:01:00.987Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-17T16:01:00.987Z"
     },
     {
       "id": "7db75217b659c73d3b89",
@@ -2102,9 +2141,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/steins-latest-pacers-knicks-murphy-bucks-konchar.html"
       },
-      "image_checked_at": "2026-12-17T16:01:00.988Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-17T16:01:00.988Z"
     },
     {
       "id": "7cd77c2da9809670a380",
@@ -2601,9 +2640,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/3-biggest-knicks-takeaways-tough-loss-heat-01m9ndpgwj7d",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-17T16:01:00.989Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-17T16:01:00.989Z"
     },
     {
       "id": "47ad3d456a473fd3164a",
@@ -2781,6 +2820,27 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n4iigdn22g2s",
         "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "2a93650c13e76a1d842d",
+      "type": "article",
+      "source": "FOX Sports",
+      "source_key": "fox_sports_nba",
+      "title": "How To Bet Today's Best Games: Knicks-Heat, Kansas-UConn, More — Dec. 12",
+      "summary": "Check out how to bet Saturday in the NBA and men's college hoops.",
+      "author": null,
+      "published_at": "2026-12-12T15:19:07.000Z",
+      "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12",
+      "image_url": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/128/72/stokes-1211.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12"
       },
       "image_status": "available",
       "image_source": "source_feed"
