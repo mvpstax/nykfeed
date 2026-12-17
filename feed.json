@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T04:00:48.840Z",
+  "generated_at": "2026-12-17T04:15:17.380Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 92,
+    "item_count": 94,
     "game_count": 0,
-    "refresh_duration_ms": 3550,
+    "refresh_duration_ms": 3006,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 1
+        "items": 2
       },
       {
         "source_key": "cbs_sports_nba",
@@ -71,7 +71,7 @@
       {
         "source_key": "bluesky_knicks_feed",
         "ok": true,
-        "items": 27
+        "items": 28
       },
       {
         "source_key": "bluesky_courtside_knicks",
@@ -92,30 +92,153 @@
       }
     ],
     "images": {
-      "available": 68,
-      "missing": 24,
+      "available": 71,
+      "missing": 23,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-17T04:00:48.840Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "a1e4f3df4c979fa91260",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:zboiz63swilxlltwv3i6yyro/app.bsky.feed.post/3n4tmfhu4qs2l",
+      "author": "Posting and Toasting",
+      "handle": "postingandtoasting.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:zboiz63swilxlltwv3i6yyro/bafkreieyhtesn35kzprlelnytk23ujr5d3qlww2fjxif37yu2t6d4wiv2a",
+      "text": "Knicks 114, Pelicans 113: Scenes from a hard win in the Big Easy",
+      "published_at": "2026-12-17T04:11:44.183Z",
+      "url": "https://bsky.app/profile/did:plc:zboiz63swilxlltwv3i6yyro/post/3n4tmfhu4qs2l",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zboiz63swilxlltwv3i6yyro/bafkreicczn5mv3ubeahmxlt6nf7x5b7dihklzyjwrzlou6grzxgqstlumm",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:zboiz63swilxlltwv3i6yyro/post/3n4tmfhu4qs2l",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "b85fcf178b8b1b70b8dd",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_courtside_knicks",
+      "source_feed": "Bluesky · Courtside Knicks",
+      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n4tm75gtgd2n",
+      "author": "Courtside Knicks",
+      "handle": "courtsideknicks.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
+      "text": "Jose Alvarado's New Orleans roots prepared him for the competitiveness of the Knicks. via New York Post",
+      "published_at": "2026-12-17T04:08:11.742Z",
+      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n4tm75gtgd2n",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreihpa6dgrsf3fsgt2ovjfwpnjrhgud5spu3dpjycro2hmmblvqxfze",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n4tm75gtgd2n",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "9ea125fc74767519ce69",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:5snsqcpdjobpqhme4re2jse3/app.bsky.feed.post/3n4tm745g4k2j",
+      "author": "Strictly 4 My Navigators",
+      "handle": "lizzslockeroom.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5snsqcpdjobpqhme4re2jse3/bafkreih72kgdxkajr4o6etlqm4d25vnlwzlqnnlpz5pvop3ucbya7gx3hi",
+      "text": "Dub.  #KnicksSky",
+      "published_at": "2026-12-17T04:08:10.576Z",
+      "url": "https://bsky.app/profile/did:plc:5snsqcpdjobpqhme4re2jse3/post/3n4tm745g4k2j",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5snsqcpdjobpqhme4re2jse3/bafkreifh64dnmmghen5bbwwe4nwcqjlwabskktxouiojhridqmdq5ilfba",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 6
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:5snsqcpdjobpqhme4re2jse3/post/3n4tm745g4k2j",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "035c62056287d16b7f3c",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:t3h33j5r7caebefbwpcz7s35/app.bsky.feed.post/3n4tlu4qsxs2h",
+      "author": "Chiniqua",
+      "handle": "chiniqua.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:t3h33j5r7caebefbwpcz7s35/bafkreigfexdfi5qunq4vvewpg5q7ufwxv7k5qy5go7jpa57tqo656nhwby",
+      "text": "Heart attack Knicks",
+      "published_at": "2026-12-17T04:02:02.115Z",
+      "url": "https://bsky.app/profile/did:plc:t3h33j5r7caebefbwpcz7s35/post/3n4tlu4qsxs2h",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 1
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:t3h33j5r7caebefbwpcz7s35/post/3n4tlu4qsxs2h",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
     {
       "id": "46a6f852c4394ad66839",
       "type": "social",
@@ -172,7 +295,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -206,7 +329,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 1
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -239,7 +362,7 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 0,
+        "replies": 1,
         "reposts": 0,
         "likes": 0
       },
@@ -307,9 +430,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 1,
+        "replies": 4,
         "reposts": 1,
-        "likes": 12
+        "likes": 16
       },
       "team": "NYK",
       "presentation": {
@@ -398,7 +521,7 @@
       "uri": "at://did:plc:qof4zqprgyiouvvslujfmjtn/app.bsky.feed.post/3n4tlit43t22v",
       "author": "Bobby B 🏆🏆",
       "handle": "rudeboynyk.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:qof4zqprgyiouvvslujfmjtn/bafkreiavdivaktqjuj5x6m2vrqbybyfcnvoqsifm6zualisgnyg3e5n2hq",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:qof4zqprgyiouvvslujfmjtn/bafkreihj7srjkasfcqdkxmncwmkr6cysqt5n4nj2lluu7cikpqrsuvbhrm",
       "text": "The Knicks are not good for my anxiety. 😥 #KnicksSky",
       "published_at": "2026-12-17T03:55:42.899Z",
       "url": "https://bsky.app/profile/did:plc:qof4zqprgyiouvvslujfmjtn/post/3n4tlit43t22v",
@@ -409,9 +532,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 0,
+        "replies": 1,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -479,7 +602,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 2
+        "likes": 5
       },
       "team": "NYK",
       "presentation": {
@@ -514,7 +637,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -582,7 +705,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 7
+        "likes": 9
       },
       "team": "NYK",
       "presentation": {
@@ -718,7 +841,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 1
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -787,7 +910,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 3
+        "likes": 5
       },
       "team": "NYK",
       "presentation": {
@@ -821,7 +944,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 1
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -855,7 +978,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 0,
-        "likes": 5
+        "likes": 8
       },
       "team": "NYK",
       "presentation": {
@@ -970,74 +1093,6 @@
       "image_status": "not_provided"
     },
     {
-      "id": "063284acdd675c6943e4",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:4ffkssyk53eltidkfivpuzrz/app.bsky.feed.post/3n4tkyophqc2r",
-      "author": "Lori 💙🧡 Knicks in 5 🏆🗽",
-      "handle": "nylori.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:4ffkssyk53eltidkfivpuzrz/bafkreieqgnevjcblanoyjh6eu453aiz63eu7eyykni3yudebdpbdfxxt5a",
-      "text": "And how da fuq do the refs call it with under a minute in a one point  game? #KnicksSky",
-      "published_at": "2026-12-17T03:46:41.422Z",
-      "url": "https://bsky.app/profile/did:plc:4ffkssyk53eltidkfivpuzrz/post/3n4tkyophqc2r",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:4ffkssyk53eltidkfivpuzrz/post/3n4tkyophqc2r",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
-      "id": "1206b401da3e15fc3730",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:xwa273u2xtoaab4lm5ybj2uy/app.bsky.feed.post/3n4tkwqe27sc7",
-      "author": "Fred Katz",
-      "handle": "fredkatz.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:xwa273u2xtoaab4lm5ybj2uy/bafkreihuwqnzkph22wzebaorb37pevtt667oe3s3gflqfwvupljbq2ahzu",
-      "text": "You know Jalen Brunson's touch is on when he's hitting front rim and the ball is still going in.",
-      "published_at": "2026-12-17T03:45:36.035Z",
-      "url": "https://bsky.app/profile/did:plc:xwa273u2xtoaab4lm5ybj2uy/post/3n4tkwqe27sc7",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 5
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:xwa273u2xtoaab4lm5ybj2uy/post/3n4tkwqe27sc7",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
       "id": "e74f85541fcca09af4ae",
       "type": "social",
       "source": "Bluesky",
@@ -1068,6 +1123,27 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n4tfbygm432h",
         "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "5d60b36ca08de535e99b",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Jose Alvarado’s Pelicans beginnings prepared him for Knicks survival",
+      "summary": "Jose Alvarado returned to ‘Nola ready for playing time and with the expectation of a video tribute.",
+      "author": null,
+      "published_at": "2026-12-17T01:11:15.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/jose-alvarado-pelicans-beginnings-prepared-011115693.html",
+      "image_url": "https://media.zenfs.com/en/ny_post_sports_articles_389/8e8325e8578ac26ebce1ae3969d5b723.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/jose-alvarado-pelicans-beginnings-prepared-011115693.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -2710,41 +2786,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/amick-knicks-mcbride-widely-known-to-be-available.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "4cb28b589d6299e0ada8",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_courtside_knicks",
-      "source_feed": "Bluesky · Courtside Knicks",
-      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n4byp6mmvs2j",
-      "author": "Courtside Knicks",
-      "handle": "courtsideknicks.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
-      "text": "Miles McBride is managing his recovery from core muscle surgery as his minutes and production see a dip this season. via New York Post",
-      "published_at": "2026-12-10T04:03:59.448Z",
-      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n4byp6mmvs2j",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreiavye4kfmvcp7xdpcot43s3p7eejixrrwbp6bsf6uxs6szxtppycy",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n4byp6mmvs2j",
-        "render_mode": "native_social_card"
       },
       "image_status": "available",
       "image_source": "source_feed"
