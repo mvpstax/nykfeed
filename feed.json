@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T21:15:58.106Z",
+  "generated_at": "2026-12-18T21:30:53.148Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 105,
+    "item_count": 103,
     "game_count": 0,
-    "refresh_duration_ms": 6339,
+    "refresh_duration_ms": 29268,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -40,7 +40,7 @@
       {
         "source_key": "realgm",
         "ok": true,
-        "items": 1
+        "items": 0
       },
       {
         "source_key": "espn",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,27 +93,11 @@
       }
     ],
     "images": {
-      "available": 97,
+      "available": 95,
       "missing": 8,
-      "article_pages_checked": 2
+      "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-18T21:15:58.106Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -173,7 +158,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -779,7 +764,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 0,
-        "likes": 7
+        "likes": 8
       },
       "team": "NYK",
       "presentation": {
@@ -884,7 +869,7 @@
       "engagement": {
         "replies": 2,
         "reposts": 0,
-        "likes": 10
+        "likes": 12
       },
       "team": "NYK",
       "presentation": {
@@ -2525,9 +2510,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-trading-moussa-diabate-isnt-simple-most-think-01m9y0zvstsc",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-18T21:15:28.296Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-18T21:15:28.296Z"
     },
     {
       "id": "21efca404876939df5ac",
@@ -2696,27 +2681,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.cbssports.com/nba/news/nba-trade-rumors-warriors-draymond-green-jimmy-butler-knicks/"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "589de450bbe0c37c8a24",
-      "type": "article",
-      "source": "RealGM",
-      "source_key": "realgm",
-      "title": "Knicks Looking At Big Men Jamal Smith, Brook Lopez, Yves Missi",
-      "summary": "The New York Knicks are looking for upgrades to their frontcourt. In those efforts, the Knicks have spoken with the Chicago Bulls, LA Clippers and New Orleans Pelicans. The targets for New York are reportedly Jalen Smith, Brook Lopez and Yves Missi. Smith and Lopez both make less than $9.4 million, while Missi is still on his rookie scale deal at $3.5 million. Those salary figures are key, because New York has made it clear they won't exceed the second apron this season. That leaves the Knicks, who are just over $800,000 from the second apron, looking at cost-efficient players. New York has also reportedly spoken to the Clippers about guard Kris Dunn. The most likely to be traded players from the Knicks are Miles McBride and Pacome Dadiet. If McBride is traded, acquiring a player like Dunn for backcourt depth would make sense for New York.",
-      "author": null,
-      "published_at": "2026-12-16T13:43:37.000Z",
-      "url": "https://basketball.realgm.com/wiretap/288863/Knicks-Looking-At-Big-Men-Jamal-Smith-Brook-Lopez-Yves-Missi",
-      "image_url": "https://basketball.realgm.com/images/nba/4.2/wiretap/photos/2006/Smith_Jalen_chi_241028.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://basketball.realgm.com/wiretap/288863/Knicks-Looking-At-Big-Men-Jamal-Smith-Brook-Lopez-Yves-Missi"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -2937,9 +2901,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/mikal-bridges-has-gone-from-problem-to-solution-for-knicks-01m9v1zjp6m0",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-18T21:15:28.297Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-18T21:15:28.297Z"
     },
     {
       "id": "41452673d6072bb15c3e",
@@ -3228,27 +3192,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-18T20:15:44.381Z"
-    },
-    {
-      "id": "2a93650c13e76a1d842d",
-      "type": "article",
-      "source": "FOX Sports",
-      "source_key": "fox_sports_nba",
-      "title": "How To Bet Today's Best Games: Knicks-Heat, Kansas-UConn, More — Dec. 12",
-      "summary": "Check out how to bet Saturday in the NBA and men's college hoops.",
-      "author": null,
-      "published_at": "2026-12-12T15:19:07.000Z",
-      "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12",
-      "image_url": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/128/72/stokes-1211.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     }
   ],
   "clusters": []
