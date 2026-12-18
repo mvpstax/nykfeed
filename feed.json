@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T04:01:21.276Z",
+  "generated_at": "2026-12-18T04:15:27.280Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 112,
+    "item_count": 105,
     "game_count": 0,
-    "refresh_duration_ms": 5215,
+    "refresh_duration_ms": 7734,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,8 +28,9 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -91,30 +92,49 @@
       }
     ],
     "images": {
-      "available": 105,
+      "available": 98,
       "missing": 7,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-18T04:01:21.276Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "e21459c4b52eee189c23",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_courtside_knicks",
+      "source_feed": "Bluesky · Courtside Knicks",
+      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n4w4lwxlbh2i",
+      "author": "Courtside Knicks",
+      "handle": "courtsideknicks.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
+      "text": "Knicks vs. Wizards Injury Report: 6 Players Ruled Out (via Yahoo Sports)",
+      "published_at": "2026-12-18T04:07:00.487Z",
+      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n4w4lwxlbh2i",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreicgsw2tjmrnfnnwkvzq6ia77bjz5bycty32mhv7waovmgcyziupci",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n4w4lwxlbh2i",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "c7eec328382e7cb579fa",
       "type": "social",
@@ -1769,27 +1789,6 @@
       "image_status": "not_provided"
     },
     {
-      "id": "2103c2418508c7694152",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Escape from New Orleans",
-      "summary": "After a deeply unserious second half had them on the ropes, the Knicks were rescued by the welcome return of Captain Clutch.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-17T10:00:39.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/escape-from-new-orleans",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!APEN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHZtmY19XwAA6bRZ.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/escape-from-new-orleans"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "f87f57a38faa83bd0a2f",
       "type": "article",
       "source": "ESPN",
@@ -2476,27 +2475,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "41096a3ac189c3fa7f7c",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Knicks Trade Season Primer",
-      "summary": "Let’s set up the next 2 months",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-16T10:02:21.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/knicks-trade-season-primer",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!jz5L!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcf1c00fd-dbb8-4b16-9da2-74dc23aa1d4b_1304x1086.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/knicks-trade-season-primer"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "01bfa9d69ec775a14bc8",
       "type": "article",
       "source": "Hoops Rumors",
@@ -2708,27 +2686,6 @@
       "image_checked_at": "2026-12-17T15:15:43.308Z"
     },
     {
-      "id": "17e568d98448c499909d",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Championship Mettle",
-      "summary": "Against a team that is no picnic to play against, the Knicks reminded us what they’re all about.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-15T10:00:45.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/championship-mettle",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!hNqv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHZjWS97WUAECliB.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/championship-mettle"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "2893a7450c7c4e9ec319",
       "type": "article",
       "source": "ESPN",
@@ -2914,27 +2871,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-17T12:15:22.028Z"
-    },
-    {
-      "id": "9bc4d3546fdd557d48ba",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Y.E.Yang",
-      "summary": "Seeing Jalen Brunson come up small on Saturday night reminded me of a sports memory I wish I could forget, but there’s reason to believe a turnaround will happen sooner than we think.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-14T10:01:59.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/yeyang",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!UXsL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F01f08b38-509c-4a12-9700-b237079656ac_1158x1032.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/yeyang"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "45f07e9b0e7fa374a23b",
@@ -3163,27 +3099,6 @@
       "image_checked_at": "2026-12-17T16:01:00.989Z"
     },
     {
-      "id": "47ad3d456a473fd3164a",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Untenable",
-      "summary": "The Knicks are dealing with two unfortunate realities right now, neither of which are sustainable if they want to be a serious threat to repeat.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-13T10:00:54.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/untenable",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!B4tu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHZZHvwqWEAAXEcN.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/untenable"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "2bd234696f516547426e",
       "type": "article",
       "source": "ESPN",
@@ -3200,41 +3115,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.espn.com/video/clip/_/id/50766907/heat-knicks-10th-straight-home-win"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "5fa339c9b9db2eabbf20",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_courtside_knicks",
-      "source_feed": "Bluesky · Courtside Knicks",
-      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n4j4jivwwl2d",
-      "author": "Courtside Knicks",
-      "handle": "courtsideknicks.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
-      "text": "Karl-Anthony Towns has a true shooting mark of 64.5% through 22 games, 5th among the 78 players with 20+ minutes and 12+ shots a game. Stephen Curry leads at 73.9%.\n\nData: NBA stats",
-      "published_at": "2026-12-13T00:01:02.093Z",
-      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n4j4jivwwl2d",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreif4dl5gvtl5e73nc55bohdrykrn6gvusaz66xxbsb6ttz76pa3hjm",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n4j4jivwwl2d",
-        "render_mode": "native_social_card"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -3350,49 +3230,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-17T15:45:20.725Z"
-    },
-    {
-      "id": "4174a98913c13fdc0e59",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "THERE They Are",
-      "summary": "Behind a center who they’d be lost without, the Knicks finally dug deep.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-11T10:01:07.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/there-they-are",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!5YC6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-7_2131219073686032385.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/there-they-are"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "e15078e43e1719cc0aa0",
-      "type": "article",
-      "source": "Hoops Rumors",
-      "source_key": "hoops_rumors",
-      "title": "Injury Notes: Mobley, Markkanen, Wemby, Harper, Anunoby, More",
-      "summary": "Cavaliers big man Evan Mobley returned to action on Thursday following an 11-game absence due to a sprained left great toe. However, getting the former Defensive Player of the Year back did little to help the reeling Cavs, who suffered their worst loss of the season, a 139-89 blowout in Miami, writes Chris Fedor of […]",
-      "author": "Rory Maher",
-      "published_at": "2026-12-11T04:10:24.000Z",
-      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-mobley-markkanen-wemby-harper-anunoby-more.html",
-      "image_url": "https://cdn.hoopsrumors.com/files/2025/12/Evan-Mobley1-900x600.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.hoopsrumors.com/2026/12/injury-notes-mobley-markkanen-wemby-harper-anunoby-more.html"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-17T05:15:41.615Z"
     }
   ],
   "clusters": []
