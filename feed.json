@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T03:31:35.547Z",
+  "generated_at": "2026-12-19T03:45:24.798Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 100,
+    "item_count": 102,
     "game_count": 0,
-    "refresh_duration_ms": 27768,
+    "refresh_duration_ms": 3076,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 4
+        "items": 5
       },
       {
         "source_key": "cbs_sports_nba",
@@ -59,9 +59,8 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": false,
-        "items": 0,
-        "error": "This operation was aborted"
+        "ok": true,
+        "items": 1
       },
       {
         "source_key": "official_knicks_articles",
@@ -93,27 +92,11 @@
       }
     ],
     "images": {
-      "available": 81,
+      "available": 83,
       "missing": 19,
-      "article_pages_checked": 1
+      "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-19T03:31:35.547Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -142,7 +125,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 1
+        "likes": 4
       },
       "team": "NYK",
       "presentation": {
@@ -212,7 +195,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -223,6 +206,27 @@
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
+    },
+    {
+      "id": "25f7b71defcde5d608fa",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Knicks gift game to bottom-feeding Wizards in latest disastrous loss",
+      "summary": "They are in the giving spirit around the holidays, routinely providing those less fortunate with wins.",
+      "author": null,
+      "published_at": "2026-12-19T03:13:39.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-gift-game-bottom-feeding-031339815.html",
+      "image_url": "https://media.zenfs.com/en/ny_post_sports_articles_389/034a6f8f2be563f57e22bf258670c45c.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/knicks-gift-game-bottom-feeding-031339815.html"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     },
     {
       "id": "dfade27c8a394c85b90e",
@@ -281,7 +285,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 0,
-        "likes": 2
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -868,7 +872,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 5
+        "likes": 6
       },
       "team": "NYK",
       "presentation": {
@@ -2574,9 +2578,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/injury-notes-luka-mccollum-gillespie-knicks.html"
       },
-      "image_checked_at": "2026-12-19T03:30:50.930Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-19T03:30:50.930Z"
     },
     {
       "id": "b23a62e1775a82df77db",
@@ -3042,6 +3046,27 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-18T20:15:44.381Z"
+    },
+    {
+      "id": "2a93650c13e76a1d842d",
+      "type": "article",
+      "source": "FOX Sports",
+      "source_key": "fox_sports_nba",
+      "title": "How To Bet Today's Best Games: Knicks-Heat, Kansas-UConn, More — Dec. 12",
+      "summary": "Check out how to bet Saturday in the NBA and men's college hoops.",
+      "author": null,
+      "published_at": "2026-12-12T15:19:07.000Z",
+      "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12",
+      "image_url": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/128/72/stokes-1211.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     }
   ],
   "clusters": []
