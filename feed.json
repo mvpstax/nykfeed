@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T16:15:45.546Z",
+  "generated_at": "2026-12-19T16:30:51.137Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 108,
     "game_count": 0,
-    "refresh_duration_ms": 4197,
+    "refresh_duration_ms": 28878,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -94,28 +95,46 @@
     "images": {
       "available": 91,
       "missing": 17,
-      "article_pages_checked": 0
+      "article_pages_checked": 3
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-19T16:15:45.546Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "333e3e713d7231a4438e",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:rtnawvgru7pkebpfifmfqhde/app.bsky.feed.post/3n4zvykadfc2d",
+      "author": "Mo Spade",
+      "handle": "mospade.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:rtnawvgru7pkebpfifmfqhde/bafkreiee6v7hjymx2upd4ajvt5wxli2ms2pluz3oixfcdywygix2r3biwy",
+      "text": "Chris Haynes reporting the Knicks have only made JB and KAT untouchable in talks, here comes more turmoil lol",
+      "published_at": "2026-12-19T16:19:26.319Z",
+      "url": "https://bsky.app/profile/did:plc:rtnawvgru7pkebpfifmfqhde/post/3n4zvykadfc2d",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:rtnawvgru7pkebpfifmfqhde/post/3n4zvykadfc2d",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
     {
       "id": "da33671e5f5cc30456ee",
       "type": "social",
@@ -1337,40 +1356,6 @@
         "embed_attempt": false,
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:6zqqutzxhjnanhcpgntgrzne/post/3n4yhds7q7s2j",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
-      "id": "b0c337d5200b00d02020",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:bx5nu67ampot23qn6jtkoe5z/app.bsky.feed.post/3n4yhdojf4c2w",
-      "author": "BrownGirlNYC🗽",
-      "handle": "browngirlnyc.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:bx5nu67ampot23qn6jtkoe5z/bafkreihrqftxvz6fplarm5ht4nzysmwnegu3a5dyggnyvz7ryxwxyukobq",
-      "text": "This is not the same JB!! I hope he gets it together for the second half of the season! #Knickssky",
-      "published_at": "2026-12-19T02:24:34.043Z",
-      "url": "https://bsky.app/profile/did:plc:bx5nu67ampot23qn6jtkoe5z/post/3n4yhdojf4c2w",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:bx5nu67ampot23qn6jtkoe5z/post/3n4yhdojf4c2w",
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
@@ -2713,9 +2698,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/one-knicks-consistency-issue-on-full-display-during-up-down-stretch-01m9y3ht4sx7",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-19T16:30:50.698Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-18T16:15:49.250Z"
+      "image_status": "available"
     },
     {
       "id": "95f3a9a359738d7b0ebb",
@@ -2866,9 +2851,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/steins-latest-pacers-knicks-murphy-bucks-konchar.html"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-19T16:30:50.699Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-18T16:15:49.251Z"
+      "image_status": "available"
     },
     {
       "id": "7cd77c2da9809670a380",
@@ -3197,9 +3182,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/3-biggest-knicks-takeaways-tough-loss-heat-01m9ndpgwj7d",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-19T16:30:50.699Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-18T16:15:49.252Z"
+      "image_status": "available"
     },
     {
       "id": "2bd234696f516547426e",
