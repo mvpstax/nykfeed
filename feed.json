@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T05:00:51.660Z",
+  "generated_at": "2026-12-19T05:15:45.585Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 104,
     "game_count": 0,
-    "refresh_duration_ms": 2676,
+    "refresh_duration_ms": 29212,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 6
+        "items": 7
       },
       {
         "source_key": "cbs_sports_nba",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -94,25 +95,9 @@
     "images": {
       "available": 85,
       "missing": 19,
-      "article_pages_checked": 0
+      "article_pages_checked": 2
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-19T05:00:51.660Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -147,6 +132,27 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n4ypsrmtnb2t",
         "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "a1a30b7979e1b9b0e312",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Still no update on Miles McBride’s injury status in troubling Knicks development",
+      "summary": "Friday brought more eerie injury updates for the Knicks.",
+      "author": null,
+      "published_at": "2026-12-19T04:55:09.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/still-no-miles-mcbride-injury-045509546.html",
+      "image_url": "https://media.zenfs.com/en/ny_post_sports_articles_389/2232ebd1486b7dff5bd5b56074613f17.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/still-no-miles-mcbride-injury-045509546.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -266,9 +272,9 @@
         "width": 1080
       },
       "engagement": {
-        "replies": 0,
+        "replies": 1,
         "reposts": 0,
-        "likes": 5
+        "likes": 7
       },
       "team": "NYK",
       "presentation": {
@@ -338,7 +344,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 2
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -428,7 +434,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 0,
-        "likes": 3
+        "likes": 4
       },
       "team": "NYK",
       "presentation": {
@@ -539,7 +545,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 1
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -717,7 +723,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 1,
-        "likes": 5
+        "likes": 6
       },
       "team": "NYK",
       "presentation": {
@@ -819,7 +825,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -1602,9 +1608,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/injury-notes-clarkson-reed-green-gillespie-kennard-caruso-murray.html"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-19T05:15:45.465Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-18T05:00:29.319Z"
+      "image_status": "available"
     },
     {
       "id": "e21459c4b52eee189c23",
@@ -2938,9 +2944,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-brunson-walter-barrett-sixers.html"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-19T05:15:45.466Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-18T05:00:29.320Z"
+      "image_status": "available"
     },
     {
       "id": "6c5ad0e03e2b5ea25f21",
@@ -3118,27 +3124,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-18T20:15:44.381Z"
-    },
-    {
-      "id": "2a93650c13e76a1d842d",
-      "type": "article",
-      "source": "FOX Sports",
-      "source_key": "fox_sports_nba",
-      "title": "How To Bet Today's Best Games: Knicks-Heat, Kansas-UConn, More — Dec. 12",
-      "summary": "Check out how to bet Saturday in the NBA and men's college hoops.",
-      "author": null,
-      "published_at": "2026-12-12T15:19:07.000Z",
-      "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12",
-      "image_url": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/128/72/stokes-1211.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     }
   ],
   "clusters": []
