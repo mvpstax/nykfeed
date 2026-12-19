@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T21:01:05.361Z",
+  "generated_at": "2026-12-19T21:15:24.558Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 116,
+    "item_count": 109,
     "game_count": 0,
-    "refresh_duration_ms": 4563,
+    "refresh_duration_ms": 4876,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,8 +28,9 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -91,30 +92,49 @@
       }
     ],
     "images": {
-      "available": 101,
+      "available": 94,
       "missing": 15,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-19T21:01:05.361Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "f80bc8317e95ab2396e9",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_courtside_knicks",
+      "source_feed": "Bluesky · Courtside Knicks",
+      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n52fvgd4tl2a",
+      "author": "Courtside Knicks",
+      "handle": "courtsideknicks.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
+      "text": "Knicks are listening to offers for everyone except Jalen Brunson and Karl-Anthony Towns as they seek bench help via Yahoo Sports",
+      "published_at": "2026-12-19T21:04:01.384Z",
+      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n52fvgd4tl2a",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreicdrhmh4u3iq5kqtzgicefwswwlb2ipyqzoe4esjd2hsdbuttkzgi",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n52fvgd4tl2a",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "c5109ebd97e8eba2eabc",
       "type": "social",
@@ -137,7 +157,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 0,
-        "likes": 1
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -244,7 +264,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 1
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -1130,27 +1150,6 @@
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
-    },
-    {
-      "id": "eee11302dc7603581a13",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Breaking Point",
-      "summary": "Fan have had enough of the nonsense.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-19T10:00:29.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/breaking-point-ba0",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!xZ9w!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2134122867860094976.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/breaking-point-ba0"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "20431701c85fcca86ae1",
@@ -2108,27 +2107,6 @@
       "image_checked_at": "2026-12-19T12:15:23.831Z"
     },
     {
-      "id": "eb4f14960598ae9211a9",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Friday Subscriber Chat",
-      "summary": "Plus, the Knicks face the Wiz in DC.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-18T10:01:57.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-c86",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-c86"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "00bcdb5fe82f57a9ccd3",
       "type": "article",
       "source": "Hoops Rumors",
@@ -2687,41 +2665,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "fed1855971187c7d1cd7",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_courtside_knicks",
-      "source_feed": "Bluesky · Courtside Knicks",
-      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n4uuf66oxu2t",
-      "author": "Courtside Knicks",
-      "handle": "courtsideknicks.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
-      "text": "Knicks visit Cavaliers on Dec 21 for Eastern Conference Finals rematch on Peacock and NBCSN via NBC Sports",
-      "published_at": "2026-12-17T16:07:23.511Z",
-      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n4uuf66oxu2t",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreidq2zfsk5bwzlvohwakkzamsbt5kicyaov2ibi2wkrbnnlg7y37bi",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n4uuf66oxu2t",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "5ec5f0f07a2d65f3b70d",
       "type": "article",
       "source": "Sports Illustrated",
@@ -2743,27 +2686,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-19T15:30:23.174Z"
-    },
-    {
-      "id": "2103c2418508c7694152",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Escape from New Orleans",
-      "summary": "After a deeply unserious second half had them on the ropes, the Knicks were rescued by the welcome return of Captain Clutch.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-17T10:00:39.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/escape-from-new-orleans",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!APEN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHZtmY19XwAA6bRZ.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/escape-from-new-orleans"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "f87f57a38faa83bd0a2f",
@@ -2915,27 +2837,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.cbssports.com/nba/news/nba-trade-rumors-warriors-draymond-green-jimmy-butler-knicks/"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "41096a3ac189c3fa7f7c",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Knicks Trade Season Primer",
-      "summary": "Let’s set up the next 2 months",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-16T10:02:21.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/knicks-trade-season-primer",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!jz5L!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcf1c00fd-dbb8-4b16-9da2-74dc23aa1d4b_1304x1086.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/knicks-trade-season-primer"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -3096,27 +2997,6 @@
       "image_checked_at": "2026-12-19T15:45:27.573Z"
     },
     {
-      "id": "17e568d98448c499909d",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Championship Mettle",
-      "summary": "Against a team that is no picnic to play against, the Knicks reminded us what they’re all about.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-15T10:00:45.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/championship-mettle",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!hNqv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHZjWS97WUAECliB.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/championship-mettle"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "2893a7450c7c4e9ec319",
       "type": "article",
       "source": "ESPN",
@@ -3248,27 +3128,6 @@
       "image_checked_at": "2026-12-19T13:00:29.078Z"
     },
     {
-      "id": "9bc4d3546fdd557d48ba",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Y.E.Yang",
-      "summary": "Seeing Jalen Brunson come up small on Saturday night reminded me of a sports memory I wish I could forget, but there’s reason to believe a turnaround will happen sooner than we think.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-14T10:01:59.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/yeyang",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!UXsL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F01f08b38-509c-4a12-9700-b237079656ac_1158x1032.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/yeyang"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "45f07e9b0e7fa374a23b",
       "type": "article",
       "source": "Hoops Rumors",
@@ -3397,27 +3256,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.espn.com/nba/story/_/id/50733807/new-york-knicks-karl-anthony-towns-contract-mindset"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "47ad3d456a473fd3164a",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Untenable",
-      "summary": "The Knicks are dealing with two unfortunate realities right now, neither of which are sustainable if they want to be a serious threat to repeat.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-13T10:00:54.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/untenable",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!B4tu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHZZHvwqWEAAXEcN.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/untenable"
       },
       "image_status": "available",
       "image_source": "source_feed"
