@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T19:15:57.447Z",
+  "generated_at": "2026-12-19T19:30:27.427Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 119,
+    "item_count": 111,
     "game_count": 0,
-    "refresh_duration_ms": 4321,
+    "refresh_duration_ms": 4984,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,8 +28,9 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -49,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 8
+        "items": 7
       },
       {
         "source_key": "cbs_sports_nba",
@@ -91,30 +92,48 @@
       }
     ],
     "images": {
-      "available": 103,
+      "available": 95,
       "missing": 16,
       "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-19T19:15:57.447Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "538cb72eaf3ac4679533",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:n5de22vugorstr3f6kbf656m/app.bsky.feed.post/3n527t6qhua2e",
+      "author": "RobbDobbs",
+      "handle": "robbdobbs.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:n5de22vugorstr3f6kbf656m/bafkreiavraifhldxudil65ho7dvpmviripgxabkgpz6m6ssfhhgxpl65xe",
+      "text": "Dolan can't take away the Knicks championship for me but he really is making sure that the same team will never get the chance to repeat. And most likely we are losing another player that made it happen. But I'm gonna still have belief in Leon. And as always, #FuckDolan #NBA",
+      "published_at": "2026-12-19T19:15:23.886Z",
+      "url": "https://bsky.app/profile/did:plc:n5de22vugorstr3f6kbf656m/post/3n527t6qhua2e",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:n5de22vugorstr3f6kbf656m/post/3n527t6qhua2e",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
     {
       "id": "4fcec0aca82bf925ad71",
       "type": "social",
@@ -182,7 +201,7 @@
       "uri": "at://did:plc:4kxaujevio7kizmcshgxvseq/app.bsky.feed.post/3n526djfzb22i",
       "author": "KingFitch Channel 1🤴🏿🏀💙🗽🌁🇺🇸🦺",
       "handle": "kingfitch1990.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:4kxaujevio7kizmcshgxvseq/bafkreieltnoobcwcbe5qfk7qg7gnvhx36vd57dcjzu7gsbtsq5wqikjihy",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:4kxaujevio7kizmcshgxvseq/bafkreih4ejavusiq553shuepxj6q2m3yb2d6cddrce4qsalmqjtn4vn3jy",
       "text": "Mike Brown says #Knicks lack \"competitive spirit\" after loss to Wizards www.espn.com/story/_/id/5... espn.com/app",
       "published_at": "2026-12-19T18:48:44.492Z",
       "url": "https://bsky.app/profile/did:plc:4kxaujevio7kizmcshgxvseq/post/3n526djfzb22i",
@@ -991,27 +1010,6 @@
       "image_status": "not_provided"
     },
     {
-      "id": "eee11302dc7603581a13",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Breaking Point",
-      "summary": "Fan have had enough of the nonsense.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-19T10:00:29.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/breaking-point-ba0",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!xZ9w!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2134122867860094976.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/breaking-point-ba0"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "20431701c85fcca86ae1",
       "type": "social",
       "source": "Bluesky",
@@ -1267,27 +1265,6 @@
       "image_status": "not_provided"
     },
     {
-      "id": "25f7b71defcde5d608fa",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Knicks gift game to bottom-feeding Wizards in latest disastrous loss",
-      "summary": "They are in the giving spirit around the holidays, routinely providing those less fortunate with wins.",
-      "author": null,
-      "published_at": "2026-12-19T03:13:39.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-gift-game-bottom-feeding-031339815.html",
-      "image_url": "https://media.zenfs.com/en/ny_post_sports_articles_389/034a6f8f2be563f57e22bf258670c45c.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/knicks-gift-game-bottom-feeding-031339815.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "dfade27c8a394c85b90e",
       "type": "social",
       "source": "Bluesky",
@@ -1510,7 +1487,7 @@
       "uri": "at://did:plc:4kxaujevio7kizmcshgxvseq/app.bsky.feed.post/3n4yi4ly5p22o",
       "author": "KingFitch Channel 1🤴🏿🏀💙🗽🌁🇺🇸🦺",
       "handle": "kingfitch1990.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:4kxaujevio7kizmcshgxvseq/bafkreieltnoobcwcbe5qfk7qg7gnvhx36vd57dcjzu7gsbtsq5wqikjihy",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:4kxaujevio7kizmcshgxvseq/bafkreih4ejavusiq553shuepxj6q2m3yb2d6cddrce4qsalmqjtn4vn3jy",
       "text": "Knicks are very upsetting to watch this season.. Not gonna talk about title repeat hopes no time soon...",
       "published_at": "2026-12-19T02:38:30.245Z",
       "url": "https://bsky.app/profile/did:plc:4kxaujevio7kizmcshgxvseq/post/3n4yi4ly5p22o",
@@ -1633,40 +1610,6 @@
         "embed_attempt": false,
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:uwunrc4me5vby6eef4xymwbh/post/3n4yhraufo22y",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
-      "id": "101e5c6b04b426ed473f",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:eaqgrmmyl33xtf6uwopzekkw/app.bsky.feed.post/3n4yhqyuvv22k",
-      "author": "theycallmetak",
-      "handle": "theycallmetak.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:eaqgrmmyl33xtf6uwopzekkw/bafkreih77o2ca4wu2uftvhnteoggr6p2rby6xq4ntyjs6rmfdlyci4dtvi",
-      "text": "#KnicksLose on the road to the Wizards. We lost to the Wizards of Washington. The Wizards. #NewYorkForever",
-      "published_at": "2026-12-19T02:32:01.117Z",
-      "url": "https://bsky.app/profile/did:plc:eaqgrmmyl33xtf6uwopzekkw/post/3n4yhqyuvv22k",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 1
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:eaqgrmmyl33xtf6uwopzekkw/post/3n4yhqyuvv22k",
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
@@ -1922,9 +1865,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-2nd-round-pick-stash-could-now-skyrocket-trade-value-01ma49v3qb34",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-19T19:15:28.223Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-19T19:15:28.223Z"
     },
     {
       "id": "0ba43f7ee8aa365d692e",
@@ -2088,27 +2031,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-19T12:15:23.831Z"
-    },
-    {
-      "id": "eb4f14960598ae9211a9",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Friday Subscriber Chat",
-      "summary": "Plus, the Knicks face the Wiz in DC.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-18T10:01:57.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-c86",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-c86"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "00bcdb5fe82f57a9ccd3",
@@ -2762,27 +2684,6 @@
       "image_checked_at": "2026-12-19T15:30:23.174Z"
     },
     {
-      "id": "2103c2418508c7694152",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Escape from New Orleans",
-      "summary": "After a deeply unserious second half had them on the ropes, the Knicks were rescued by the welcome return of Captain Clutch.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-17T10:00:39.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/escape-from-new-orleans",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!APEN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHZtmY19XwAA6bRZ.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/escape-from-new-orleans"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "f87f57a38faa83bd0a2f",
       "type": "article",
       "source": "ESPN",
@@ -2932,27 +2833,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.cbssports.com/nba/news/nba-trade-rumors-warriors-draymond-green-jimmy-butler-knicks/"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "41096a3ac189c3fa7f7c",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Knicks Trade Season Primer",
-      "summary": "Let’s set up the next 2 months",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-16T10:02:21.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/knicks-trade-season-primer",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!jz5L!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcf1c00fd-dbb8-4b16-9da2-74dc23aa1d4b_1304x1086.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/knicks-trade-season-primer"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -3134,27 +3014,6 @@
       "image_checked_at": "2026-12-19T15:45:27.573Z"
     },
     {
-      "id": "17e568d98448c499909d",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Championship Mettle",
-      "summary": "Against a team that is no picnic to play against, the Knicks reminded us what they’re all about.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-15T10:00:45.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/championship-mettle",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!hNqv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHZjWS97WUAECliB.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/championship-mettle"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "2893a7450c7c4e9ec319",
       "type": "article",
       "source": "ESPN",
@@ -3286,27 +3145,6 @@
       "image_checked_at": "2026-12-19T13:00:29.078Z"
     },
     {
-      "id": "9bc4d3546fdd557d48ba",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Y.E.Yang",
-      "summary": "Seeing Jalen Brunson come up small on Saturday night reminded me of a sports memory I wish I could forget, but there’s reason to believe a turnaround will happen sooner than we think.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-14T10:01:59.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/yeyang",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!UXsL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F01f08b38-509c-4a12-9700-b237079656ac_1158x1032.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/yeyang"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "45f07e9b0e7fa374a23b",
       "type": "article",
       "source": "Hoops Rumors",
@@ -3393,9 +3231,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/jalen-brunson-s-shooting-decline-remains-knicks-concern-loss-heat-01m9q037gxd5",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-19T19:30:27.144Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-18T19:30:24.838Z"
+      "image_status": "available"
     },
     {
       "id": "f4447045e906619988b7",
@@ -3461,27 +3299,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-19T16:30:50.699Z"
-    },
-    {
-      "id": "47ad3d456a473fd3164a",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Untenable",
-      "summary": "The Knicks are dealing with two unfortunate realities right now, neither of which are sustainable if they want to be a serious threat to repeat.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-13T10:00:54.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/untenable",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!B4tu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHZZHvwqWEAAXEcN.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/untenable"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "2bd234696f516547426e",
