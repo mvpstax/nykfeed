@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T04:46:15.643Z",
+  "generated_at": "2026-12-19T05:00:25.821Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 102,
+    "item_count": 104,
     "game_count": 0,
-    "refresh_duration_ms": 28883,
+    "refresh_duration_ms": 2676,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 5
+        "items": 6
       },
       {
         "source_key": "cbs_sports_nba",
@@ -59,9 +59,8 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": false,
-        "items": 0,
-        "error": "This operation was aborted"
+        "ok": true,
+        "items": 1
       },
       {
         "source_key": "official_knicks_articles",
@@ -93,30 +92,49 @@
       }
     ],
     "images": {
-      "available": 82,
-      "missing": 20,
+      "available": 85,
+      "missing": 19,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-19T04:46:15.643Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "20431701c85fcca86ae1",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:ck7aajho5ziqo6lrs64rm4oc/app.bsky.feed.post/3n4ypsrmtnb2t",
+      "author": "New York Post ",
+      "handle": "nypost.com",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreidiskj7ofw6y7wdvzqtkt4woyd35sgapyfxkl53nmd7okjbsfcdpm",
+      "text": "Still no update on Miles McBride's injury status in troubling Knicks development",
+      "published_at": "2026-12-19T04:56:10.260Z",
+      "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n4ypsrmtnb2t",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreigvmd3opi5hih5rszfqx3vf3tjsqwx3n4ruwmxqaojhgdf6n4nfnm",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n4ypsrmtnb2t",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "169b4fc636f2f1936dfe",
       "type": "social",
@@ -234,7 +252,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 4
+        "likes": 5
       },
       "team": "NYK",
       "presentation": {
@@ -463,6 +481,27 @@
       "image_source": "source_feed"
     },
     {
+      "id": "ef62c4f58dec2167e6dc",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Wizards 108, Knicks 105: Scenes from the first loss in D.C. since 2020.",
+      "summary": "The Knicks, missing four rotational players, never lead in another loss to Washington.",
+      "author": null,
+      "published_at": "2026-12-19T02:51:33.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/wizards-108-knicks-105-scenes-025133600.html",
+      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/b5edac69906b465c71dd29b19ce33e0f.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/wizards-108-knicks-105-scenes-025133600.html"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "0368451123b636d77eb2",
       "type": "social",
       "source": "Bluesky",
@@ -584,6 +623,27 @@
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
+    },
+    {
+      "id": "d3eb59a6e94a20d12152",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Recap: Wizards snap three-game skid, down Knicks, 108-105",
+      "summary": "For the second time in as many weeks, the Washington Wizards defeated the reigning NBA Champion New York Knicks, this time in front of a home crowd inside of Capital One Arena. The Wizards held off a late fourth quarter comeback to down the Knicks 108-105. Second-year forward Will Riley earned the start in place […]",
+      "author": null,
+      "published_at": "2026-12-19T02:35:19.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/recap-wizards-snap-three-game-023519380.html",
+      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/3198949cb76f6e0c354261fa69d582c5.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/recap-wizards-snap-three-game-023519380.html"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     },
     {
       "id": "250ffda2e87f64b1c100",
@@ -1028,40 +1088,6 @@
       "image_status": "not_provided"
     },
     {
-      "id": "32bdd3c859e1db1be148",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:xwa273u2xtoaab4lm5ybj2uy/app.bsky.feed.post/3n4yh5aum5kub",
-      "author": "Fred Katz",
-      "handle": "fredkatz.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:xwa273u2xtoaab4lm5ybj2uy/bafkreihuwqnzkph22wzebaorb37pevtt667oe3s3gflqfwvupljbq2ahzu",
-      "text": "Rough sequence for Trae Young, who missed a floater with 19 seconds left to give the ball back to the Knicks in a three-point game, then fouled Jalen Brunson on a 3-point attempt.",
-      "published_at": "2026-12-19T02:20:58.406Z",
-      "url": "https://bsky.app/profile/did:plc:xwa273u2xtoaab4lm5ybj2uy/post/3n4yh5aum5kub",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 2,
-        "reposts": 0,
-        "likes": 2
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:xwa273u2xtoaab4lm5ybj2uy/post/3n4yh5aum5kub",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
       "id": "847fc4c2da46d1ecd9bf",
       "type": "social",
       "source": "Bluesky",
@@ -1410,27 +1436,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n4xlfzhzy32j",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "2577b32d862fcc532eb9",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Knicks Bulletin: ‘Life at home is good’",
-      "summary": "New York visits Washington today to play an easy basketball game tha—Nah, scratch that. Remember what happened the last time the Knicks played the Wiz? Yeah, right? Hoping for the best here. Mike Brown On assistant coach Ed Flynn’s godly eye for coach’s challenges: “Ed’s been doing an outstanding, a fabulous job with the challenges. […]",
-      "author": null,
-      "published_at": "2026-12-18T16:30:00.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-life-home-good-163000125.html",
-      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/869dc5cd1e06f07b21ef88800b48d9e8.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-life-home-good-163000125.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -3097,6 +3102,27 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-18T20:15:44.381Z"
+    },
+    {
+      "id": "2a93650c13e76a1d842d",
+      "type": "article",
+      "source": "FOX Sports",
+      "source_key": "fox_sports_nba",
+      "title": "How To Bet Today's Best Games: Knicks-Heat, Kansas-UConn, More — Dec. 12",
+      "summary": "Check out how to bet Saturday in the NBA and men's college hoops.",
+      "author": null,
+      "published_at": "2026-12-12T15:19:07.000Z",
+      "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12",
+      "image_url": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/128/72/stokes-1211.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     }
   ],
   "clusters": []
