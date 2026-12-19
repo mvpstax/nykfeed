@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T23:31:21.574Z",
+  "generated_at": "2026-12-19T23:45:20.157Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 113,
     "game_count": 0,
-    "refresh_duration_ms": 31990,
+    "refresh_duration_ms": 3194,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -59,9 +59,8 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": false,
-        "items": 0,
-        "error": "This operation was aborted"
+        "ok": true,
+        "items": 1
       },
       {
         "source_key": "official_knicks_articles",
@@ -97,26 +96,31 @@
       "missing": 14,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-19T23:31:21.574Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "f7f084a80efabefa1d3a",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "Sources: Knicks coaches, staffers have now all received rings",
+      "summary": "All Knicks coaches and staffers have now received their 2026 NBA championship rings, after months of delay for some, sources told ESPN.",
+      "author": "Vincent Goodwill",
+      "published_at": "2026-12-19T23:20:21.000Z",
+      "url": "https://www.espn.com/nba/story/_/id/50830798/sources-knicks-coaches-staffers-now-all-received-rings",
+      "image_url": "https://a.espncdn.com/photo/2026/1219/r1762119_600x400_3-2.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.espn.com/nba/story/_/id/50830798/sources-knicks-coaches-staffers-now-all-received-rings"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "e99d2e8fac8ca218779e",
       "type": "social",
@@ -183,27 +187,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:4kxaujevio7kizmcshgxvseq/post/3n52kvp3n4c2r",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "f7f084a80efabefa1d3a",
-      "type": "article",
-      "source": "ESPN",
-      "source_key": "espn",
-      "title": "Sources: Knicks coaches, staffers have now all received rings",
-      "summary": "All Knicks coaches and staffers have now received their 2026 NBA championship rings, after months of delay for some, sources told ESPN.",
-      "author": "Vincent Goodwill",
-      "published_at": "2026-12-19T22:32:50.000Z",
-      "url": "https://www.espn.com/nba/story/_/id/50830798/sources-knicks-coaches-staffers-now-all-received-rings",
-      "image_url": "https://a.espncdn.com/photo/2026/1219/r1762119_600x400_3-2.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.espn.com/nba/story/_/id/50830798/sources-knicks-coaches-staffers-now-all-received-rings"
       },
       "image_status": "available",
       "image_source": "source_feed"
