@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T14:16:14.963Z",
+  "generated_at": "2026-12-19T14:30:28.804Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 106,
+    "item_count": 107,
     "game_count": 0,
-    "refresh_duration_ms": 27508,
+    "refresh_duration_ms": 6732,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -59,9 +59,8 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": false,
-        "items": 0,
-        "error": "This operation was aborted"
+        "ok": true,
+        "items": 1
       },
       {
         "source_key": "official_knicks_articles",
@@ -93,30 +92,35 @@
       }
     ],
     "images": {
-      "available": 88,
+      "available": 89,
       "missing": 18,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-19T14:16:14.963Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "702d1bbc01dd38aa8487",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "Mike Brown calls out starting five after 'inconsistent' Knicks lose to Wizards",
+      "summary": "The Knicks' starting five, long a source of championship strength for the franchise, was called out after coach Mike Brown watched his club lose to the short-handed Wizards.",
+      "author": "Vincent Goodwill",
+      "published_at": "2026-12-19T14:17:05.000Z",
+      "url": "https://www.espn.com/nba/story/_/id/50825105/knicks-wade-too-many-dry-spells-loss-wizards",
+      "image_url": "https://a.espncdn.com/photo/2026/1219/r1761876_600x600_1-1.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.espn.com/nba/story/_/id/50825105/knicks-wade-too-many-dry-spells-loss-wizards"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "fa143041b2d566f32b7a",
       "type": "social",
@@ -148,27 +152,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n4zog5vp3u2t",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "702d1bbc01dd38aa8487",
-      "type": "article",
-      "source": "ESPN",
-      "source_key": "espn",
-      "title": "Mike Brown calls out starting five after 'inconsistent' Knicks lose to Wizards",
-      "summary": "The Knicks starting five, long a source of championship strength for the franchise, was called out after coach Mike Brown watched his club lose to the short-handed Wizards.",
-      "author": "Vincent Goodwill",
-      "published_at": "2026-12-19T13:59:13.000Z",
-      "url": "https://www.espn.com/nba/story/_/id/50825105/knicks-wade-too-many-dry-spells-loss-wizards",
-      "image_url": "https://a.espncdn.com/photo/2026/1219/r1761876_600x600_1-1.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.espn.com/nba/story/_/id/50825105/knicks-wade-too-many-dry-spells-loss-wizards"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -285,8 +268,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 3,
-        "reposts": 0,
-        "likes": 5
+        "reposts": 1,
+        "likes": 6
       },
       "team": "NYK",
       "presentation": {
@@ -3197,6 +3180,27 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-18T20:15:44.381Z"
+    },
+    {
+      "id": "2a93650c13e76a1d842d",
+      "type": "article",
+      "source": "FOX Sports",
+      "source_key": "fox_sports_nba",
+      "title": "How To Bet Today's Best Games: Knicks-Heat, Kansas-UConn, More — Dec. 12",
+      "summary": "Check out how to bet Saturday in the NBA and men's college hoops.",
+      "author": null,
+      "published_at": "2026-12-12T15:19:07.000Z",
+      "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12",
+      "image_url": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/128/72/stokes-1211.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.foxsports.com/stories/college-basketball/how-bet-todays-best-games-knicks-heat-kansas-uconn-more-dec-12"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     }
   ],
   "clusters": []
