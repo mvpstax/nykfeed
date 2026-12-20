@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-20T00:46:07.903Z",
+  "generated_at": "2026-12-20T01:00:30.403Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 113,
+    "item_count": 114,
     "game_count": 0,
-    "refresh_duration_ms": 28525,
+    "refresh_duration_ms": 5583,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 7
+        "items": 8
       },
       {
         "source_key": "cbs_sports_nba",
@@ -59,9 +59,8 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": false,
-        "items": 0,
-        "error": "This operation was aborted"
+        "ok": true,
+        "items": 1
       },
       {
         "source_key": "official_knicks_articles",
@@ -93,30 +92,93 @@
       }
     ],
     "images": {
-      "available": 99,
-      "missing": 14,
-      "article_pages_checked": 0
+      "available": 101,
+      "missing": 13,
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-20T00:46:07.903Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "b8f733dad7f7d7633fbf",
+      "type": "article",
+      "source": "Sports Illustrated",
+      "source_key": "sports_illustrated_knicks",
+      "title": "Knicks Have Multiple Hurdles in the Way of Dream Jalen Smith Trade",
+      "summary": "The Knicks could use a trade for a real backup center, but current Bulls big man Jalen Smith may end up being unrealistic.",
+      "author": "Matthew Miranda",
+      "published_at": "2026-12-20T01:00:00.000Z",
+      "url": "https://www.si.com/nba/knicks/onsi/knicks-have-multiple-hurdles-in-way-dream-jalen-smith-trade-01ma53tzygdk",
+      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_4505,h_2534/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01ma53wjq6knxjg36h2v.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://www.si.com/nba/knicks/onsi/knicks-have-multiple-hurdles-in-way-dream-jalen-smith-trade-01ma53tzygdk",
+        "render_mode": "article_preview"
+      },
+      "image_checked_at": "2026-12-20T01:00:30.166Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
+      "id": "00fc039c25242ec4fec6",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:ck7aajho5ziqo6lrs64rm4oc/app.bsky.feed.post/3n52scttzw42a",
+      "author": "New York Post ",
+      "handle": "nypost.com",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreidiskj7ofw6y7wdvzqtkt4woyd35sgapyfxkl53nmd7okjbsfcdpm",
+      "text": "Mike Brown bewildered by Knicks' 'middle school' defensive breakdowns",
+      "published_at": "2026-12-20T00:46:16.407Z",
+      "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n52scttzw42a",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreie75yl2l7nf35oe6sel3avfocy7txfeea45624tbnajlyyromnbby",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n52scttzw42a",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "c0e845639ad7fb4b4860",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Mike Brown bewildered by Knicks’ ‘middle school’ defensive breakdowns",
+      "summary": "Mike Brown slammed the Knicks' defensive flaws after a 108-105 loss to the Wizards, while Jalen Brunson missed two key late free throws.",
+      "author": null,
+      "published_at": "2026-12-20T00:45:03.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/mike-brown-bewildered-knicks-middle-004503063.html",
+      "image_url": "https://media.zenfs.com/en/ny_post_sports_articles_389/fbb385351c8d024401da53d92dce7960.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/mike-brown-bewildered-knicks-middle-004503063.html"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "5bfc7be2798ff0c637f5",
       "type": "social",
@@ -1911,40 +1973,6 @@
       "image_status": "not_provided"
     },
     {
-      "id": "1839e430b5d0a44e06d6",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:4kxaujevio7kizmcshgxvseq/app.bsky.feed.post/3n4yi4ly5p22o",
-      "author": "KingFitch Channel 1🤴🏿🏀💙🗽🌁🇺🇸🦺",
-      "handle": "kingfitch1990.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:4kxaujevio7kizmcshgxvseq/bafkreih4ejavusiq553shuepxj6q2m3yb2d6cddrce4qsalmqjtn4vn3jy",
-      "text": "Knicks are very upsetting to watch this season.. Not gonna talk about title repeat hopes no time soon...",
-      "published_at": "2026-12-19T02:38:30.245Z",
-      "url": "https://bsky.app/profile/did:plc:4kxaujevio7kizmcshgxvseq/post/3n4yi4ly5p22o",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:4kxaujevio7kizmcshgxvseq/post/3n4yi4ly5p22o",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
       "id": "847fc4c2da46d1ecd9bf",
       "type": "social",
       "source": "Bluesky",
@@ -3310,29 +3338,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-19T22:00:28.872Z"
-    },
-    {
-      "id": "4b46bad27a65f3bceba4",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "Jalen Brunson's Shooting Decline Remains a Knicks Concern After Loss to Heat",
-      "summary": "Saturday's 104-98 loss to the Heat underscored how much of an issue Jalen Brunson's shooting slump has become for the Knicks.",
-      "author": "Max Wildstein",
-      "published_at": "2026-12-13T19:00:00.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/jalen-brunson-s-shooting-decline-remains-knicks-concern-loss-heat-01m9q037gxd5",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_490,w_5212,h_2931/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m9r0fts9ykb16g951w.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/jalen-brunson-s-shooting-decline-remains-knicks-concern-loss-heat-01m9q037gxd5",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-19T19:30:27.144Z"
     },
     {
       "id": "f4447045e906619988b7",
