@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-20T21:16:03.477Z",
+  "generated_at": "2026-12-20T21:30:25.307Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,19 +17,21 @@
     ]
   },
   "meta": {
-    "item_count": 113,
+    "item_count": 89,
     "game_count": 0,
-    "refresh_duration_ms": 4950,
+    "refresh_duration_ms": 3020,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
-        "ok": true,
-        "items": 18
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -91,53 +93,14 @@
       }
     ],
     "images": {
-      "available": 102,
+      "available": 78,
       "missing": 11,
-      "article_pages_checked": 1
+      "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-20T21:16:03.477Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
-    {
-      "id": "ecdba42e98959bfbda41",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "Knicks’ Long Overdue Starting Five Change More Necessary Than Ever",
-      "summary": "The Knicks' starting five has been disappointing despite winning an NBA championship together. Mike Brown may finally need to make a major lineup change.",
-      "author": "Kento Kato",
-      "published_at": "2026-12-20T21:08:25.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/knicks-long-overdue-starting-five-change-more-necessary-than-ever-01ma7ysc8w2z",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_249,w_6000,h_3375/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01ma85hptpjpg1zmabaz.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/knicks-long-overdue-starting-five-change-more-necessary-than-ever-01ma7ysc8w2z",
-        "render_mode": "article_preview"
-      },
-      "image_checked_at": "2026-12-20T21:15:33.741Z",
-      "image_source": "og:image",
-      "image_status": "available"
-    },
     {
       "id": "3538f20818ad0c4ee373",
       "type": "social",
@@ -589,29 +552,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "a3901919e74e733ce93d",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "Ranking 15 Best Knicks Center Trade Targets Based on Fit and Cost",
-      "summary": "The New York Knicks need to add center help sooner than later and they have options",
-      "author": "Steven Simineri",
-      "published_at": "2026-12-20T13:00:00.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/ranking-15-best-knicks-center-trade-targets-based-on-fit-cost-01ma3htshgk6",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_37,w_2376,h_1336/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01ma8z5t1r7qghwxzh77.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/ranking-15-best-knicks-center-trade-targets-based-on-fit-cost-01ma3htshgk6",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-20T13:00:33.362Z"
-    },
-    {
       "id": "1d42930d133e1513c66a",
       "type": "article",
       "source": "Yahoo Sports",
@@ -910,29 +850,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "b8f733dad7f7d7633fbf",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "Knicks Have Multiple Hurdles in the Way of Dream Jalen Smith Trade",
-      "summary": "The Knicks could use a trade for a real backup center, but current Bulls big man Jalen Smith may end up being unrealistic.",
-      "author": "Matthew Miranda",
-      "published_at": "2026-12-20T01:00:00.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/knicks-have-multiple-hurdles-in-way-dream-jalen-smith-trade-01ma53tzygdk",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_4505,h_2534/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01ma53wjq6knxjg36h2v.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/knicks-have-multiple-hurdles-in-way-dream-jalen-smith-trade-01ma53tzygdk",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-20T01:00:30.166Z"
     },
     {
       "id": "00fc039c25242ec4fec6",
@@ -1473,29 +1390,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "a4f8afb38f9c8520a4ce",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "Possibility of a Huge Knicks Trade Shakeup Just Became Very Real",
-      "summary": "The Knicks have reportedly made nearly everyone available for trade except Jalen Brunson and Karl-Anthony Towns, signaling growing frustration with their disappointing season.",
-      "author": "Kento Kato",
-      "published_at": "2026-12-19T19:00:00.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/possibility-huge-knicks-trade-shakeup-just-became-very-real-01ma7edtzzaa",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_3421,h_1924/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01ma7gygdjresv1q94bv.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/possibility-huge-knicks-trade-shakeup-just-became-very-real-01ma7edtzzaa",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-20T19:00:28.752Z"
     },
     {
       "id": "fc488d8ccdaeace41521",
@@ -2189,27 +2083,6 @@
       "image_status": "not_provided"
     },
     {
-      "id": "eee11302dc7603581a13",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Breaking Point",
-      "summary": "Fan have had enough of the nonsense.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-19T10:00:29.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/breaking-point-ba0",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!xZ9w!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2134122867860094976.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/breaking-point-ba0"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "c0fdc89d507c2bca38a1",
       "type": "social",
       "source": "Bluesky",
@@ -2243,29 +2116,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "4dd11eb9ff4c65fa0705",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "3 Worrying Box Score Numbers from Knicks loss vs. Wizards",
-      "summary": "The Knicks exit one of their most frustrating games of the year with a number of concerning questions",
-      "author": "Matthew Miranda",
-      "published_at": "2026-12-19T04:00:46.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/3-worrying-box-score-numbers-knicks-loss-vs-wizards-01ma66sfrfbs",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_49,w_4547,h_2557/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01ma66v4rgy1ep66d00d.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/3-worrying-box-score-numbers-knicks-loss-vs-wizards-01ma66sfrfbs",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-20T04:15:25.295Z"
     },
     {
       "id": "dfade27c8a394c85b90e",
@@ -2577,29 +2427,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "5b93c4d0217d853080d1",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "Knicks’ 2nd-Round Pick Stash Could Now Skyrocket in Trade Value",
-      "summary": "The NBA's proposed expansion draft rule could give the Knicks a major advantage, as New York's 12 future second-round picks could help protect its roster and improve its trade deadline flexibility.",
-      "author": "Kento Kato",
-      "published_at": "2026-12-18T19:00:01.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/knicks-2nd-round-pick-stash-could-now-skyrocket-trade-value-01ma49v3qb34",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_44,w_2896,h_1629/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01ma4bpca1y9k7zqd83n.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/knicks-2nd-round-pick-stash-could-now-skyrocket-trade-value-01ma49v3qb34",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-20T19:30:27.599Z"
-    },
-    {
       "id": "0ba43f7ee8aa365d692e",
       "type": "social",
       "source": "Bluesky",
@@ -2705,50 +2532,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "23ce00b8e5424e43bc8e",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "Why Kris Dunn Is Still a Potential Knicks Option Even After Trade",
-      "summary": "Looking at how and why Kris Dunn is still a possible trade target for the Knicks after their rumored interest and his move to a new team.",
-      "author": "Shaz Ally",
-      "published_at": "2026-12-18T12:00:04.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/why-kris-dunn-still-potential-knicks-option-even-after-trade-01ma2y14tx5b",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_121,w_4382,h_2464/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01ma33ppgzkmdz8d4qs2.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/why-kris-dunn-still-potential-knicks-option-even-after-trade-01ma2y14tx5b",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-20T12:30:32.847Z"
-    },
-    {
-      "id": "eb4f14960598ae9211a9",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Friday Subscriber Chat",
-      "summary": "Plus, the Knicks face the Wiz in DC.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-18T10:01:57.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-c86",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-c86"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "00bcdb5fe82f57a9ccd3",
       "type": "article",
       "source": "Hoops Rumors",
@@ -2769,96 +2552,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-20T05:30:45.633Z"
-    },
-    {
-      "id": "7372d9919ca2cba8ba9c",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "Trading Landry Shamet Should Be Knicks Non-Option Despite Benefits",
-      "summary": "Landry Shamet has become one of the Knicks' most valuable players with elite shooting and two-way production. But trading him could create an even bigger problem for New York.",
-      "author": "Kento Kato",
-      "published_at": "2026-12-18T01:00:00.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/trading-landry-shamet-should-be-knicks-non-option-despite-benefits-01m9k6wv5pg3",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_63,w_7162,h_4028/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01ma2kn1zmx0cb98trbf.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/trading-landry-shamet-should-be-knicks-non-option-despite-benefits-01m9k6wv5pg3",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-20T01:15:23.780Z"
-    },
-    {
-      "id": "a7de287a8a959527606a",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "3 Things Andre Drummond’s Knicks Benching Could Mean",
-      "summary": "The Knicks benching of Andre Drummond seems to point to a new direction going forward, for the team and the player",
-      "author": "Matthew Miranda",
-      "published_at": "2026-12-17T20:00:00.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/3-things-andre-drummond-knicks-benching-could-mean-01ma26fj0v37",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_52,w_3840,h_2160/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01ma2s22ed45zpe5r127.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/3-things-andre-drummond-knicks-benching-could-mean-01ma26fj0v37",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-20T20:45:22.672Z"
-    },
-    {
-      "id": "5ec5f0f07a2d65f3b70d",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "Knicks' Trade Buzz Could Be Setting Up a John Konchar Reunion",
-      "summary": "The New York Knicks could bring a familiar name into the fold in the weeks ahead",
-      "author": "Steven Simineri",
-      "published_at": "2026-12-17T15:00:01.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/knicks-trade-buzz-could-be-setting-up-john-konchar-reunion-01ma1endn5ax",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_286,w_4755,h_2674/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01ma27eg7jrxh7jn1dmv.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/knicks-trade-buzz-could-be-setting-up-john-konchar-reunion-01ma1endn5ax",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-20T15:30:39.881Z"
-    },
-    {
-      "id": "2103c2418508c7694152",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Escape from New Orleans",
-      "summary": "After a deeply unserious second half had them on the ropes, the Knicks were rescued by the welcome return of Captain Clutch.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-17T10:00:39.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/escape-from-new-orleans",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!APEN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHZtmY19XwAA6bRZ.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/escape-from-new-orleans"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "f87f57a38faa83bd0a2f",
@@ -2882,29 +2575,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "73ca3c5a4c672b8a34ce",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "1 Good, 2 Bad Knick Box Score Surprises vs. Pelicans",
-      "summary": "Encouraging and discouraging numbers from the box score of the Knicks' win over the Pelicans",
-      "author": "Matthew Miranda",
-      "published_at": "2026-12-17T05:21:38.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/1-good-2-bad-knick-box-score-surprises-vs-pelicans-01ma16gpn6g9",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_63,w_2966,h_1668/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01ma16kyr280mx3mpjqa.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/1-good-2-bad-knick-box-score-surprises-vs-pelicans-01ma16gpn6g9",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-20T05:45:25.570Z"
-    },
-    {
       "id": "4e2065455d8e9f0fd537",
       "type": "article",
       "source": "ESPN",
@@ -2924,29 +2594,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "418cac02728cc0c2114a",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "Knicks Trading for Moussa Diabate Isn't as Simple as Most Think",
-      "summary": "The Knicks would benefit from trading for Moussa Diabate, but any deal is a lot harder to pull off in reality.",
-      "author": "Steven Simineri",
-      "published_at": "2026-12-16T21:00:00.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/knicks-trading-moussa-diabate-isnt-simple-most-think-01m9y0zvstsc",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_12,w_4066,h_2287/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01ma055tvjgdyhywbgvs.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/knicks-trading-moussa-diabate-isnt-simple-most-think-01m9y0zvstsc",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-19T21:30:24.092Z"
     },
     {
       "id": "16ad34590b0ffcf0cdd2",
@@ -2971,29 +2618,6 @@
       "image_checked_at": "2026-12-20T17:15:23.141Z"
     },
     {
-      "id": "638d8dbdb62a2b151b6a",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "One Knicks Consistency Issue Is on Full Display During Up-and-Down Stretch",
-      "summary": "The Knicks are lacking consistency in transition during this recent stretch, which has contributed to their losses but also a few wins.",
-      "author": "Shaz Ally",
-      "published_at": "2026-12-16T16:00:12.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/one-knicks-consistency-issue-on-full-display-during-up-down-stretch-01m9y3ht4sx7",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_77,w_7430,h_4179/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m9zqqsrdxcw20petgq.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/one-knicks-consistency-issue-on-full-display-during-up-down-stretch-01m9y3ht4sx7",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-20T16:45:26.769Z"
-    },
-    {
       "id": "95f3a9a359738d7b0ebb",
       "type": "article",
       "source": "CBS Sports",
@@ -3010,27 +2634,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.cbssports.com/nba/news/nba-trade-rumors-warriors-draymond-green-jimmy-butler-knicks/"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "41096a3ac189c3fa7f7c",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Knicks Trade Season Primer",
-      "summary": "Let’s set up the next 2 months",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-16T10:02:21.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/knicks-trade-season-primer",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!jz5L!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcf1c00fd-dbb8-4b16-9da2-74dc23aa1d4b_1304x1086.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/knicks-trade-season-primer"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -3079,52 +2682,6 @@
       "image_checked_at": "2026-12-20T03:45:23.721Z"
     },
     {
-      "id": "b23a62e1775a82df77db",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "4 Factors Make Moussa Diabate the Perfect Trade Target for Knicks",
-      "summary": "As the Knicks look for backup center help, there are a few aspects that make Moussa Diabate the ideal trade target for New York.",
-      "author": "Max Wildstein",
-      "published_at": "2026-12-16T01:00:00.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/4-factors-make-moussa-diabate-perfect-trade-target-knicks-01m9xrv5hzbj",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_724,w_2295,h_1290/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m9xv0e4v1x81j4wezs.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/4-factors-make-moussa-diabate-perfect-trade-target-knicks-01m9xrv5hzbj",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-20T01:15:23.781Z"
-    },
-    {
-      "id": "24a4d4711fcdd1c84477",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "3 Knicks Box Score Numbers From Rockets Win That Raise Eyebrows",
-      "summary": "The Knicks pulled out a hard-fought win in Houston, with standout efforts and standout numbers from the box score",
-      "author": "Matthew Miranda",
-      "published_at": "2026-12-15T17:00:02.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/3-knicks-box-score-numbers-rockets-win-raise-eyebrows-01m9x2abzyb9",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_467,w_7943,h_4467/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m9x2e5gsgxffcjfggj.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/3-knicks-box-score-numbers-rockets-win-raise-eyebrows-01m9x2abzyb9",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-20T17:45:34.819Z"
-    },
-    {
       "id": "87f65ef537de8d6db84b",
       "type": "article",
       "source": "Hoops Rumors",
@@ -3163,50 +2720,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.espn.com/nba/story/_/id/50789260/knicks-star-jalen-brunson-wins-ap-male-athlete-year"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "4dada70ddbab3c037d77",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "3 Knicks Were a Disappointment Despite Big Win vs. Rockets",
-      "summary": "The Knicks knocked off the Rockets on the road by a score of 113-107, but a few players on New York's side didn't step up.",
-      "author": "Shaz Ally",
-      "published_at": "2026-12-15T15:00:00.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/3-knicks-were-disappointment-despite-big-win-vs-rockets-01m9vykvze63",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_3840,h_2160/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m9x10031h5tydp4z16.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/3-knicks-were-disappointment-despite-big-win-vs-rockets-01m9vykvze63",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-20T16:00:26.663Z"
-    },
-    {
-      "id": "17e568d98448c499909d",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Championship Mettle",
-      "summary": "Against a team that is no picnic to play against, the Knicks reminded us what they’re all about.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-15T10:00:45.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/championship-mettle",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!hNqv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHZjWS97WUAECliB.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/championship-mettle"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -3254,29 +2767,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "3a7806a905a3678fb88a",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "Mikal Bridges Has Gone from Problem to Solution for Knicks",
-      "summary": "The veteran wing is quietly turning things around after a slow start to the season.",
-      "author": "Max Wildstein",
-      "published_at": "2026-12-14T20:39:53.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/mikal-bridges-has-gone-from-problem-to-solution-for-knicks-01m9v1zjp6m0",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_38,w_2742,h_1542/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m9v28xt8c0trej2bmn.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/mikal-bridges-has-gone-from-problem-to-solution-for-knicks-01m9v1zjp6m0",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-19T21:30:24.093Z"
-    },
-    {
       "id": "41452673d6072bb15c3e",
       "type": "article",
       "source": "Hoops Rumors",
@@ -3318,50 +2808,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-20T17:15:23.142Z"
-    },
-    {
-      "id": "31c406f8d540e81c4a95",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "3 Key Components Will Decide Knicks Outcome Against the Rockets on Monday",
-      "summary": "Three components, above all, will be key to determining whether the Knicks will defeat the red-hot Rockets on Monday.",
-      "author": "Shaz Ally",
-      "published_at": "2026-12-14T12:00:00.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/3-key-components-decide-knicks-outcome-against-rockets-monday-01m9nhysrfen",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_297,w_4859,h_2733/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m9r865sb1md8q0d371.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/3-key-components-decide-knicks-outcome-against-rockets-monday-01m9nhysrfen",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-20T13:00:33.363Z"
-    },
-    {
-      "id": "9bc4d3546fdd557d48ba",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Y.E.Yang",
-      "summary": "Seeing Jalen Brunson come up small on Saturday night reminded me of a sports memory I wish I could forget, but there’s reason to believe a turnaround will happen sooner than we think.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-14T10:01:59.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/yeyang",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!UXsL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F01f08b38-509c-4a12-9700-b237079656ac_1158x1032.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/yeyang"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "45f07e9b0e7fa374a23b",
