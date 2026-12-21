@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-21T17:15:59.689Z",
+  "generated_at": "2026-12-21T17:30:51.443Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 106,
+    "item_count": 107,
     "game_count": 0,
-    "refresh_duration_ms": 6045,
+    "refresh_duration_ms": 28732,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -40,7 +40,7 @@
       {
         "source_key": "realgm",
         "ok": true,
-        "items": 4
+        "items": 5
       },
       {
         "source_key": "espn",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,27 +93,11 @@
       }
     ],
     "images": {
-      "available": 101,
+      "available": 102,
       "missing": 5,
-      "article_pages_checked": 1
+      "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-21T17:15:59.689Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -138,7 +123,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -182,6 +167,27 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n56zl5sdta22",
         "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "2f8e60109ed95412a59f",
+      "type": "article",
+      "source": "RealGM",
+      "source_key": "realgm",
+      "title": "Dyson Daniels Called 'The Alex Caruso Of The East'",
+      "summary": "An Eastern Conference assistant coach compared Atlanta Hawks guard Dyson Daniels to one of the league's top defensive role players, calling him \"the Alex Caruso of the East.\" Daniels leads the NBA in steals for the second time, averaging 2.9 per game. \"He's the Alex Caruso of the East,\" said the assistant coach. \"He doesn't shoot it, but he does everything else Caruso does and more, disruptive offensively and defensively, with offensive rebounds, deflections and steals.\" Daniels brings an unusual skill set to a Hawks team built on length and versatility. On defense, he may be Atlanta's most important player. Caruso was a key piece on championship teams with the Oklahoma City Thunder in 2025 and the Los Angeles Lakers in 2020. Daniels could make a similar impact, though he struggled in Atlanta's first-round series against the New York Knicks last season. The coach said Daniels' outside shooting remains a weakness. \"He's a liability only shooting perimeter shots, but he can get better there and still impact offense differently,\" said the coach.",
+      "author": null,
+      "published_at": "2026-12-21T17:05:46.000Z",
+      "url": "https://basketball.realgm.com/wiretap/289041/Dyson-Daniels-Called-The-Alex-Caruso-Of-The-East",
+      "image_url": "https://basketball.realgm.com/images/nba/4.2/wiretap/photos/2006/Daniels_Dyson_atl_241115.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://basketball.realgm.com/wiretap/289041/Dyson-Daniels-Called-The-Alex-Caruso-Of-The-East"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -623,7 +629,7 @@
       "engagement": {
         "replies": 2,
         "reposts": 2,
-        "likes": 38
+        "likes": 40
       },
       "team": "NYK",
       "presentation": {
@@ -3048,9 +3054,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-bridges-wings-wiseman-drummond-kolek.html"
       },
-      "image_checked_at": "2026-12-21T17:15:26.891Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-21T17:15:26.891Z"
     },
     {
       "id": "638d8dbdb62a2b151b6a",
