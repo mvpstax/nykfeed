@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-21T21:46:05.399Z",
+  "generated_at": "2026-12-21T22:00:31.412Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 116,
+    "item_count": 110,
     "game_count": 0,
-    "refresh_duration_ms": 4773,
+    "refresh_duration_ms": 3773,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,8 +28,9 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -91,27 +92,11 @@
       }
     ],
     "images": {
-      "available": 111,
+      "available": 105,
       "missing": 5,
-      "article_pages_checked": 12
+      "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-21T21:46:05.399Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -197,7 +182,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 2
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -396,7 +381,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -1235,7 +1220,7 @@
       "engagement": {
         "replies": 2,
         "reposts": 3,
-        "likes": 49
+        "likes": 50
       },
       "team": "NYK",
       "presentation": {
@@ -1534,27 +1519,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:b2kutgxqlltwc6lhs724cfwr/post/3n56gjswzkn27",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "f24881b0126d641a5dc8",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Knicks Trade Primer Part II: Wingstop Edition",
-      "summary": "A newsletter I did not think I’d have to write this season.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-21T10:01:51.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/knicks-trade-primer-part-ii-wingstop",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!7r5m!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdeae7baf-da02-4140-9230-d95a3ccf208e_1530x1018.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/knicks-trade-primer-part-ii-wingstop"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -2029,9 +1993,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-long-overdue-starting-five-change-more-necessary-than-ever-01ma7ysc8w2z",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-21T21:45:35.023Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-21T21:45:35.023Z"
     },
     {
       "id": "3538f20818ad0c4ee373",
@@ -2319,9 +2283,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/ranking-15-best-knicks-center-trade-targets-based-on-fit-cost-01ma3htshgk6",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-21T21:45:35.024Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-21T21:45:35.024Z"
     },
     {
       "id": "884688633da74f77bd6e",
@@ -2482,9 +2446,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-have-multiple-hurdles-in-way-dream-jalen-smith-trade-01ma53tzygdk",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-21T21:45:35.024Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-21T21:45:35.024Z"
     },
     {
       "id": "5bfc7be2798ff0c637f5",
@@ -2813,9 +2777,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/possibility-huge-knicks-trade-shakeup-just-became-very-real-01ma7edtzzaa",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-21T21:45:35.231Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-21T21:45:35.231Z"
     },
     {
       "id": "39d224c7f9ec40f389d3",
@@ -2931,27 +2895,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "eee11302dc7603581a13",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Breaking Point",
-      "summary": "Fan have had enough of the nonsense.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-19T10:00:29.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/breaking-point-ba0",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!xZ9w!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2134122867860094976.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/breaking-point-ba0"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "4dd11eb9ff4c65fa0705",
       "type": "article",
       "source": "Sports Illustrated",
@@ -2970,9 +2913,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/3-worrying-box-score-numbers-knicks-loss-vs-wizards-01ma66sfrfbs",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-21T21:45:35.335Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-21T21:45:35.335Z"
     },
     {
       "id": "030a473eb5ba33137796",
@@ -3057,9 +3000,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-2nd-round-pick-stash-could-now-skyrocket-trade-value-01ma49v3qb34",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-21T21:45:35.367Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-21T21:45:35.367Z"
     },
     {
       "id": "23ce00b8e5424e43bc8e",
@@ -3080,30 +3023,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/why-kris-dunn-still-potential-knicks-option-even-after-trade-01ma2y14tx5b",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-21T21:45:35.409Z",
-      "image_source": "og:image",
-      "image_status": "available"
-    },
-    {
-      "id": "eb4f14960598ae9211a9",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Friday Subscriber Chat",
-      "summary": "Plus, the Knicks face the Wiz in DC.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-18T10:01:57.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-c86",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-c86"
-      },
       "image_status": "available",
-      "image_source": "source_feed"
+      "image_source": "og:image",
+      "image_checked_at": "2026-12-21T21:45:35.409Z"
     },
     {
       "id": "00bcdb5fe82f57a9ccd3",
@@ -3146,9 +3068,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/trading-landry-shamet-should-be-knicks-non-option-despite-benefits-01m9k6wv5pg3",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-21T21:45:35.495Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-21T21:45:35.495Z"
     },
     {
       "id": "a7de287a8a959527606a",
@@ -3169,9 +3091,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/3-things-andre-drummond-knicks-benching-could-mean-01ma26fj0v37",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-21T21:45:35.628Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-21T21:45:35.628Z"
     },
     {
       "id": "5ec5f0f07a2d65f3b70d",
@@ -3192,30 +3114,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-trade-buzz-could-be-setting-up-john-konchar-reunion-01ma1endn5ax",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-21T21:45:35.719Z",
-      "image_source": "og:image",
-      "image_status": "available"
-    },
-    {
-      "id": "2103c2418508c7694152",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Escape from New Orleans",
-      "summary": "After a deeply unserious second half had them on the ropes, the Knicks were rescued by the welcome return of Captain Clutch.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-17T10:00:39.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/escape-from-new-orleans",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!APEN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHZtmY19XwAA6bRZ.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/escape-from-new-orleans"
-      },
       "image_status": "available",
-      "image_source": "source_feed"
+      "image_source": "og:image",
+      "image_checked_at": "2026-12-21T21:45:35.719Z"
     },
     {
       "id": "73ca3c5a4c672b8a34ce",
@@ -3236,9 +3137,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/1-good-2-bad-knick-box-score-surprises-vs-pelicans-01ma16gpn6g9",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-21T21:45:35.800Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-21T21:45:35.800Z"
     },
     {
       "id": "4e2065455d8e9f0fd537",
@@ -3280,9 +3181,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-trading-moussa-diabate-isnt-simple-most-think-01m9y0zvstsc",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-21T21:45:35.860Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-21T21:45:35.860Z"
     },
     {
       "id": "16ad34590b0ffcf0cdd2",
@@ -3305,27 +3206,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-21T17:15:26.891Z"
-    },
-    {
-      "id": "41096a3ac189c3fa7f7c",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Knicks Trade Season Primer",
-      "summary": "Let’s set up the next 2 months",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-16T10:02:21.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/knicks-trade-season-primer",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!jz5L!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcf1c00fd-dbb8-4b16-9da2-74dc23aa1d4b_1304x1086.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/knicks-trade-season-primer"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "01bfa9d69ec775a14bc8",
@@ -3409,27 +3289,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.espn.com/nba/story/_/id/50789260/knicks-star-jalen-brunson-wins-ap-male-athlete-year"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "17e568d98448c499909d",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Championship Mettle",
-      "summary": "Against a team that is no picnic to play against, the Knicks reminded us what they’re all about.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-15T10:00:45.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/championship-mettle",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!hNqv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHZjWS97WUAECliB.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/championship-mettle"
       },
       "image_status": "available",
       "image_source": "source_feed"
