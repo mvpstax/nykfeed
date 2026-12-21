@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-21T18:15:54.690Z",
+  "generated_at": "2026-12-21T18:30:28.943Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 106,
+    "item_count": 108,
     "game_count": 0,
-    "refresh_duration_ms": 5312,
+    "refresh_duration_ms": 5059,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -40,7 +40,7 @@
       {
         "source_key": "realgm",
         "ok": true,
-        "items": 5
+        "items": 6
       },
       {
         "source_key": "espn",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 5
+        "items": 6
       },
       {
         "source_key": "cbs_sports_nba",
@@ -92,30 +92,36 @@
       }
     ],
     "images": {
-      "available": 101,
+      "available": 103,
       "missing": 5,
-      "article_pages_checked": 0
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-21T18:15:54.690Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "ba9f98fcf8a77426a3fc",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "NBA Stock Up, Stock Down Dec. 21: Lakers on nice list, while Knicks get a lump of coal",
+      "summary": "The stock also is up this week for Dallas and Orlando, which have been surging of late.",
+      "author": null,
+      "published_at": "2026-12-21T18:20:23.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/nba-stock-stock-down-dec-182023108.html",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/2a5ecbdb0bdc6cf73d1c1a076ee55a703b156ad7de0481f5e931dffebc915e7f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnbcsports.com%2Ffe8376305dff676b44bfcbedb64c9108.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/nba-stock-stock-down-dec-182023108.html"
+      },
+      "image_checked_at": "2026-12-21T18:30:28.746Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
     {
       "id": "6b781dc5f305c69171df",
       "type": "social",
@@ -184,6 +190,48 @@
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
+    },
+    {
+      "id": "215bc9c11c76f2961a5a",
+      "type": "article",
+      "source": "RealGM",
+      "source_key": "realgm",
+      "title": "NBA Net Rating (Week 9): Hornets, Suns Make Biggest Gains",
+      "summary": "The Charlotte Hornets posted the biggest gain in Net Rating over the past week, improving from -8.0 to -5.4 and climbing from No. 28 to No. 24. The Phoenix Suns also improved from -2.9 to -0.9. The Memphis Grizzlies had the steepest drop, falling from +7.5 to +5.7 and dropping from No. 5 to No. 6. The San Antonio Spurs remain No. 1 at +10.1 points per 100 possessions, while the Boston Celtics moved up to No. 2 at +9.7. NBA Net Rating (Week 9) 1. Spurs: 10.1 2. Celtics: 9.7 3. Rockets: 8.9 4. Timberwolves: 7.5 5. Lakers: 5.9 6. Grizzlies: 5.7 7. Pistons: 3.9 8. Trail Blazers: 3.4 9. Knicks: 2.9 10. Heat: 2.8 11. Thunder: 2.6 12. Mavericks: 2.1 13. Hawks: 1.9 14. Raptors: 0.4 15. Pacers: 0.1 16. Warriors: 0.0 17. Magic: -0.3 18. Suns: -0.9 19. 76ers: -0.9 20. Nuggets: -1.0 21. Cavaliers: -2.3 22. Bulls: -4.1 23. Nets: -5.2 24. Hornets: -5.4 25. Pelicans: -5.9 26. Wizards: -6.5 27. Jazz: -6.6 28. Clippers: -6.9 29. Bucks: -10.7 30. Kings: -11.5",
+      "author": null,
+      "published_at": "2026-12-21T17:30:07.000Z",
+      "url": "https://basketball.realgm.com/wiretap/289043/NBA-Net-Rating-Week-9-Hornets-Suns-Make-Biggest-Gains",
+      "image_url": "https://basketball.realgm.com/images/nba/4.2/wiretap/photos/2006/Lee_Charles_mil_230227.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://basketball.realgm.com/wiretap/289043/NBA-Net-Rating-Week-9-Hornets-Suns-Make-Biggest-Gains"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "8698c6940511d67dedaa",
+      "type": "article",
+      "source": "RealGM",
+      "source_key": "realgm",
+      "title": "NBA PER (Week 9): Cooper Flagg Jumps From No. 11 To No. 5",
+      "summary": "Cooper Flagg made the biggest move in PER over the past week, climbing from 24.5 to 26.1 and moving up from No. 11 to No. 5. Nikola Jokic had the steepest drop among the leaders, falling from 25.1 to 24.0 and sliding from No. 8 to No. 14. Victor Wembanyama remains No. 1 at 36.1 despite dipping from 36.8, while Stephen Curry holds at No. 2 with a 31.8 mark. NBA PER (Week 9) 1. Victor Wembanyama: 36.1 2. Stephen Curry: 31.8 3. Giannis Antetokounmpo: 29.3 4. Luka Doncic: 27.4 5. Cooper Flagg: 26.1 6. Tyrese Haliburton: 26.0 7. Alperen Sengun: 25.7 8. Shai Gilgeous-Alexander: 25.5 9. Anthony Davis: 25.2 10. Karl-Anthony Towns: 24.3 11. Scottie Barnes: 24.1 12. Nikola Jokic: 24.0 13. Jayson Tatum: 22.9 14. Jamal Murray: 22.7 15. Zion Williamson: 22.2 16. Cade Cunningham: 21.6 17. Bam Adebayo: 21.4 18. Tre Jones: 21.3 19. Deni Avdija: 21.0 20. Tyrese Maxey: 21.0 21. Donovan Mitchell: 20.9 22. Justin Champagnie: 20.7 23. Franz Wagner: 20.6 24. Cam Spencer: 20.5 25. Ty Jerome: 20.3",
+      "author": null,
+      "published_at": "2026-12-21T17:17:18.000Z",
+      "url": "https://basketball.realgm.com/wiretap/289042/NBA-PER-Week-9-Cooper-Flagg-Jumps-From-No-11-To-No-5",
+      "image_url": "https://basketball.realgm.com/images/nba/4.2/wiretap/photos/2006/Flagg_Cooper_dal_251103.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://basketball.realgm.com/wiretap/289042/NBA-PER-Week-9-Cooper-Flagg-Jumps-From-No-11-To-No-5"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     },
     {
       "id": "91025002f2a8a496b7a4",
@@ -713,7 +761,7 @@
       "engagement": {
         "replies": 2,
         "reposts": 3,
-        "likes": 43
+        "likes": 44
       },
       "team": "NYK",
       "presentation": {
@@ -851,9 +899,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 2,
+        "replies": 3,
         "reposts": 0,
-        "likes": 2
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -2714,27 +2762,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n4zruplmrh2r",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "bee184f0a93a0fd54c30",
-      "type": "article",
-      "source": "RealGM",
-      "source_key": "realgm",
-      "title": "Knicks Open To Trading Anyone But Jalen Brunson, Karl-Anthony Towns",
-      "summary": "The New York Knicks lost on the road to the Washington Wizards on Friday to drop into the Play-In Tournament range in the standings. That continued a run of poor play that has the Knicks trying to figure out how to upgrade their roster. On that front, New York is open to moving just about anyone on the roster, according to NBA insider Chris Haynes. \"The Knicks have let it be known that everyone is up for grabs except for Jalen Brunson and Karl-Anthony Towns,\" Haynes said on Friday on NBA on Prime. \"The Knicks are on the lookout for a backup big, backup point guard, and a scoring-type wing player.\" New York currently sits just over $800,000 from the second apron. That has worked as a de-facto hard cap for the Knicks, as owner James Dolan has said the team will not go over the second apron. The Knicks roster is top-heavy in salary. That means for a meaningful deal, New York would have to trade one of OG Anunoby, Mikal Bridges or Josh Hart. That would break up a starting five that won the NBA title less than a year ago.",
-      "author": null,
-      "published_at": "2026-12-19T15:01:17.000Z",
-      "url": "https://basketball.realgm.com/wiretap/288948/Knicks-Open-To-Trading-Anyone-But-Jalen-Brunson-Karl-Anthony-Towns",
-      "image_url": "https://basketball.realgm.com/images/nba/4.2/wiretap/photos/2006/Rose_Leon_nyk_200304.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://basketball.realgm.com/wiretap/288948/Knicks-Open-To-Trading-Anyone-But-Jalen-Brunson-Karl-Anthony-Towns"
       },
       "image_status": "available",
       "image_source": "source_feed"
