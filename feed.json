@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T07:00:32.339Z",
+  "generated_at": "2026-12-22T07:15:47.170Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 113,
     "game_count": 0,
-    "refresh_duration_ms": 5201,
+    "refresh_duration_ms": 27473,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -108,7 +109,7 @@
       "title": "Josh Hart warns 'trades will be made' if Knicks don't improve",
       "summary": "Josh Hart warned that if the Knicks, now a game away from .500 after falling at Cleveland on Monday, don't turn it around, \"trades will be made.\"",
       "author": "Vincent Goodwill",
-      "published_at": "2026-12-22T06:41:30.000Z",
+      "published_at": "2026-12-22T07:12:25.000Z",
       "url": "https://www.espn.com/nba/story/_/id/50855095/hart-warns-knicks-improve-trades-made",
       "image_url": "https://a.espncdn.com/photo/2026/1222/r1763124_600x400_3-2.jpg",
       "team": "NYK",
@@ -121,6 +122,27 @@
       "image_status": "available",
       "image_source": "source_feed",
       "cluster_id": "cluster_bcfed0271b25"
+    },
+    {
+      "id": "60ff06f57f7e28985cd3",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "New York hosts Utah on home skid",
+      "summary": "Utah Jazz (7-23, 13th in the Western Conference) vs. New York Knicks (15-14, seventh in the Eastern Conference)",
+      "author": null,
+      "published_at": "2026-12-22T07:02:49.000Z",
+      "url": "http://www.espn.com/nba/preview?gameId=401910178",
+      "image_url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910178.png?templateId=espn.applewatch.awayhome.1",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "http://www.espn.com/nba/preview?gameId=401910178"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     },
     {
       "id": "d2017d9f5dc0f5fb4c3b",
@@ -166,7 +188,7 @@
       "engagement": {
         "replies": 2,
         "reposts": 0,
-        "likes": 19
+        "likes": 20
       },
       "team": "NYK",
       "presentation": {
@@ -2026,27 +2048,6 @@
       "image_checked_at": "2026-12-21T13:00:30.858Z"
     },
     {
-      "id": "d1a1496bfe799fddf45a",
-      "type": "article",
-      "source": "ESPN",
-      "source_key": "espn",
-      "title": "Towns and the Knicks visit conference foe Cleveland",
-      "summary": "New York Knicks (15-13, sixth in the Eastern Conference) vs. Cleveland Cavaliers (12-17, 11th in the Eastern Conference)",
-      "author": null,
-      "published_at": "2026-12-21T07:03:38.000Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401910160",
-      "image_url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910160.png?templateId=espn.applewatch.awayhome.1",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "http://www.espn.com/nba/preview?gameId=401910160"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "fbc63aa138c1ba995df5",
       "type": "article",
       "source": "RealGM",
@@ -3353,7 +3354,7 @@
         "d2017d9f5dc0f5fb4c3b"
       ],
       "source_count": 2,
-      "updated_at": "2026-12-22T06:41:30.000Z",
+      "updated_at": "2026-12-22T07:12:25.000Z",
       "title": "Josh Hart warns 'trades will be made' if Knicks don't improve",
       "event_type": "trade",
       "entities": [
