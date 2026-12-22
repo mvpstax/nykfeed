@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T22:01:22.737Z",
+  "generated_at": "2026-12-22T22:15:22.040Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 120,
+    "item_count": 118,
     "game_count": 0,
-    "refresh_duration_ms": 4634,
+    "refresh_duration_ms": 3116,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,8 +28,9 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -91,30 +92,84 @@
       }
     ],
     "images": {
-      "available": 113,
-      "missing": 7,
-      "article_pages_checked": 8
+      "available": 112,
+      "missing": 6,
+      "article_pages_checked": 2
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-22T22:01:22.737Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "ebb19ea202c6bad52ea7",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_courtside_knicks",
+      "source_feed": "Bluesky · Courtside Knicks",
+      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n5c2pu2ktz2r",
+      "author": "Courtside Knicks",
+      "handle": "courtsideknicks.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
+      "text": "Knicks could target G League standout Omer Yurtseven for frontcourt depth amid ongoing injuries, via Sports Illustrated",
+      "published_at": "2026-12-22T22:05:21.062Z",
+      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5c2pu2ktz2r",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreie45bs5rijyscj2ihxflf6rr6kg2yxf7lum6mhiwus5kybwnhy7vq",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5c2pu2ktz2r",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "65d5f3cf3d33d7348bd5",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:ck7aajho5ziqo6lrs64rm4oc/app.bsky.feed.post/3n5c2l3vkuj2j",
+      "author": "New York Post ",
+      "handle": "nypost.com",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreidiskj7ofw6y7wdvzqtkt4woyd35sgapyfxkl53nmd7okjbsfcdpm",
+      "text": "Josh Hart Sounds Alarm: Are Knicks Changes Coming? | NY Got Game",
+      "published_at": "2026-12-22T22:02:41.431Z",
+      "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n5c2l3vkuj2j",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreigiattmftyuysrazh647vzccsqejsbqnzqknkk4sm2kwsi3zyrbxm",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n5c2l3vkuj2j",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "797f0b3de0ed0dc1a185",
       "type": "social",
@@ -1577,27 +1632,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "8ecd8a6628ff302bc915",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Undermanned, But Still Underwhelming",
-      "summary": "The Knicks don’t receive a “Get Out of Jail Free” card after this one.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-22T10:02:03.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/undermanned-but-still-underwhelming",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!4fqB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2135244405577498624.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/undermanned-but-still-underwhelming"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "3d3f5f968c10fdf8d50c",
       "type": "social",
       "source": "Bluesky",
@@ -1784,40 +1818,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "0fb5040c76e5642e46fe",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:xwa273u2xtoaab4lm5ybj2uy/app.bsky.feed.post/3n5aalb4pp2c7",
-      "author": "Fred Katz",
-      "handle": "fredkatz.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:xwa273u2xtoaab4lm5ybj2uy/bafkreihuwqnzkph22wzebaorb37pevtt667oe3s3gflqfwvupljbq2ahzu",
-      "text": "After tonight's loss in Cleveland, the Knicks offense, which has finished in the NBA's top seven for the previous four seasons, has officially fallen into the bottom half of the league. Through 29 games, they rank 16th in points per possession.",
-      "published_at": "2026-12-22T04:44:50.147Z",
-      "url": "https://bsky.app/profile/did:plc:xwa273u2xtoaab4lm5ybj2uy/post/3n5aalb4pp2c7",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 14
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:xwa273u2xtoaab4lm5ybj2uy/post/3n5aalb4pp2c7",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
     },
     {
       "id": "f6a34d057031958c61af",
@@ -2608,27 +2608,6 @@
       "image_checked_at": "2026-12-22T13:00:31.322Z"
     },
     {
-      "id": "f24881b0126d641a5dc8",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Knicks Trade Primer Part II: Wingstop Edition",
-      "summary": "A newsletter I did not think I’d have to write this season.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-21T10:01:51.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/knicks-trade-primer-part-ii-wingstop",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!7r5m!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdeae7baf-da02-4140-9230-d95a3ccf208e_1530x1018.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/knicks-trade-primer-part-ii-wingstop"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "fbc63aa138c1ba995df5",
       "type": "article",
       "source": "RealGM",
@@ -2935,9 +2914,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-long-overdue-starting-five-change-more-necessary-than-ever-01ma7ysc8w2z",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-22T22:00:47.697Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-22T22:00:47.697Z"
     },
     {
       "id": "3538f20818ad0c4ee373",
@@ -3137,41 +3116,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "c993dc539c27698001da",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_courtside_knicks",
-      "source_feed": "Bluesky · Courtside Knicks",
-      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n54cdkz5g32j",
-      "author": "Courtside Knicks",
-      "handle": "courtsideknicks.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
-      "text": "Knicks evaluating roster changes after slow start to season, per Newsday report. via Newsday",
-      "published_at": "2026-12-20T15:05:40.412Z",
-      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n54cdkz5g32j",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreihe3c77afx6va3v7pgyctd5lsubqmnxaeoji7vto3j34ila3bdw54",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n54cdkz5g32j",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "a3901919e74e733ce93d",
       "type": "article",
       "source": "Sports Illustrated",
@@ -3190,9 +3134,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/ranking-15-best-knicks-center-trade-targets-based-on-fit-cost-01ma3htshgk6",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-22T22:00:47.698Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-22T22:00:47.698Z"
     },
     {
       "id": "b8f733dad7f7d7633fbf",
@@ -3213,9 +3157,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-have-multiple-hurdles-in-way-dream-jalen-smith-trade-01ma53tzygdk",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-22T22:00:47.699Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-22T22:00:47.699Z"
     },
     {
       "id": "f7f084a80efabefa1d3a",
@@ -3278,9 +3222,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/possibility-huge-knicks-trade-shakeup-just-became-very-real-01ma7edtzzaa",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-22T22:00:47.779Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-22T22:00:47.779Z"
     },
     {
       "id": "18eda7a12e8956e4d249",
@@ -3326,27 +3270,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "eee11302dc7603581a13",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Breaking Point",
-      "summary": "Fan have had enough of the nonsense.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-19T10:00:29.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/breaking-point-ba0",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!xZ9w!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2134122867860094976.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/breaking-point-ba0"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "4dd11eb9ff4c65fa0705",
       "type": "article",
       "source": "Sports Illustrated",
@@ -3365,9 +3288,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/3-worrying-box-score-numbers-knicks-loss-vs-wizards-01ma66sfrfbs",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-22T22:00:47.803Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-22T22:00:47.803Z"
     },
     {
       "id": "030a473eb5ba33137796",
@@ -3431,9 +3354,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-2nd-round-pick-stash-could-now-skyrocket-trade-value-01ma49v3qb34",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-22T22:00:47.860Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-22T22:00:47.860Z"
     },
     {
       "id": "23ce00b8e5424e43bc8e",
@@ -3454,30 +3377,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/why-kris-dunn-still-potential-knicks-option-even-after-trade-01ma2y14tx5b",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-22T22:00:47.911Z",
-      "image_source": "og:image",
-      "image_status": "available"
-    },
-    {
-      "id": "eb4f14960598ae9211a9",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Friday Subscriber Chat",
-      "summary": "Plus, the Knicks face the Wiz in DC.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-18T10:01:57.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-c86",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-c86"
-      },
       "image_status": "available",
-      "image_source": "source_feed"
+      "image_source": "og:image",
+      "image_checked_at": "2026-12-22T22:00:47.911Z"
     },
     {
       "id": "00bcdb5fe82f57a9ccd3",
@@ -3520,30 +3422,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/trading-landry-shamet-should-be-knicks-non-option-despite-benefits-01m9k6wv5pg3",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-22T22:00:47.936Z",
-      "image_source": "og:image",
-      "image_status": "available"
-    },
-    {
-      "id": "2103c2418508c7694152",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Escape from New Orleans",
-      "summary": "After a deeply unserious second half had them on the ropes, the Knicks were rescued by the welcome return of Captain Clutch.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-17T10:00:39.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/escape-from-new-orleans",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!APEN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHZtmY19XwAA6bRZ.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/escape-from-new-orleans"
-      },
       "image_status": "available",
-      "image_source": "source_feed"
+      "image_source": "og:image",
+      "image_checked_at": "2026-12-22T22:00:47.936Z"
     },
     {
       "id": "4e2065455d8e9f0fd537",
@@ -3565,6 +3446,71 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
+    },
+    {
+      "id": "16ad34590b0ffcf0cdd2",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Knicks Notes: Bridges, Wings, Wiseman, Drummond, Kolek",
+      "summary": "The Knicks’ starting wings – OG Anunoby, Mikal Bridges, and Josh Hart – were a key reason why the team won a championship last season, but all three players have seen their production lag behind last year’s level so far this fall. Still, there have been some positive developments as of late. Bridges, for instance, […]",
+      "author": "Luke Adams",
+      "published_at": "2026-12-16T16:36:55.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-bridges-wings-wiseman-drummond-kolek.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/10/Mikal-Bridges-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-bridges-wings-wiseman-drummond-kolek.html"
+      },
+      "image_checked_at": "2026-12-22T22:15:21.864Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
+      "id": "01bfa9d69ec775a14bc8",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Jalen Smith, Brook Lopez Among Players On Knicks’ Radar",
+      "summary": "The Knicks have been in contact with multiple teams recently as they scour the trade market in search of upgrades at center and guard, according to Ian Begley of SNY.tv, who reports (via Twitter) that the Bulls, Clippers and Pelicans are three of those clubs. League sources tell Begley that Bulls center Jalen Smith, Clippers […]",
+      "author": "Rory Maher",
+      "published_at": "2026-12-16T03:38:25.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/jalen-smith-brook-lopez-among-players-on-knicks-radar.html",
+      "image_url": "https://www.hoopsrumors.com/files/2026/11/Brook-Lopez-vert-194x300.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/jalen-smith-brook-lopez-among-players-on-knicks-radar.html"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "b36890f385a57d15804c",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Injury Notes: Luka, McCollum, Gillespie, Knicks",
+      "summary": "After missing the past two games with a right calf contusion, Lakers guard Luka Doncic has been upgraded to questionable for Wednesday’s contest in Minnesota, tweets Marc Stein of The Stein Line. Lakers head coach JJ Redick indicated on Monday that the team was optimistic the Slovenian star would return to action during the upcoming […]",
+      "author": "Rory Maher",
+      "published_at": "2026-12-16T03:00:22.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-luka-mccollum-gillespie-knicks.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/10/Luka-Doncic-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/injury-notes-luka-mccollum-gillespie-knicks.html"
+      },
+      "image_checked_at": "2026-12-22T22:15:21.864Z",
+      "image_source": "og:image",
+      "image_status": "available"
     }
   ],
   "clusters": [
