@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ready",
-  "generated_at": "2026-12-21T19:33:37.096Z",
+  "generated_at": "2026-12-22T01:51:15.605Z",
   "source": "ESPN; Highlightly when reported",
   "game": {
     "id": "espn:401910160",
@@ -65,16 +65,16 @@
         }
       },
       "lineup": {
-        "status": "estimated",
-        "source": "Estimate from ESPN game logs",
-        "method": "Estimated from starts and minutes in 3 recent games. Out and doubtful players excluded. Not a reported lineup.",
+        "status": "reported",
+        "source": "ESPN",
+        "method": "Starters marked by the data provider. Check availability for late changes.",
         "players": [
           {
-            "id": "3147657",
-            "name": "Mikal Bridges",
-            "position": "G",
-            "jersey": "25",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3147657.png",
+            "id": "3934719",
+            "name": "OG Anunoby",
+            "position": "F",
+            "jersey": "8",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3934719.png",
             "availability": null
           },
           {
@@ -86,14 +86,6 @@
             "availability": null
           },
           {
-            "id": "3934719",
-            "name": "OG Anunoby",
-            "position": "F",
-            "jersey": "8",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3934719.png",
-            "availability": null
-          },
-          {
             "id": "3062679",
             "name": "Josh Hart",
             "position": "G",
@@ -102,11 +94,19 @@
             "availability": null
           },
           {
-            "id": "4432808",
-            "name": "James Wiseman",
-            "position": "C",
-            "jersey": "35",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4432808.png",
+            "id": "3147657",
+            "name": "Mikal Bridges",
+            "position": "G",
+            "jersey": "25",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3147657.png",
+            "availability": null
+          },
+          {
+            "id": "4433225",
+            "name": "Tyler Kolek",
+            "position": "G",
+            "jersey": "13",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4433225.png",
             "availability": null
           }
         ]
@@ -114,6 +114,16 @@
       "availability": {
         "reported": true,
         "players": [
+          {
+            "id": "3934672",
+            "name": "Jalen Brunson",
+            "position": "G",
+            "jersey": "11",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3934672.png",
+            "status": "Out",
+            "detail": "Wrist · Arm",
+            "reported_at": "2026-12-21T22:55Z"
+          },
           {
             "id": "4431823",
             "name": "Miles McBride",
@@ -133,16 +143,6 @@
             "status": "Out",
             "detail": "Calf · Leg",
             "reported_at": "2026-12-20T22:49Z"
-          },
-          {
-            "id": "3934672",
-            "name": "Jalen Brunson",
-            "position": "G",
-            "jersey": "11",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3934672.png",
-            "status": "Out",
-            "detail": "Wrist · Arm",
-            "reported_at": "2026-12-20T22:45Z"
           },
           {
             "id": "5289900",
@@ -253,24 +253,16 @@
         }
       },
       "lineup": {
-        "status": "estimated",
-        "source": "Estimate from ESPN game logs",
-        "method": "Estimated from starts and minutes in 3 recent games. Out and doubtful players excluded. Not a reported lineup.",
+        "status": "reported",
+        "source": "ESPN",
+        "method": "Starters marked by the data provider. Check availability for late changes.",
         "players": [
           {
-            "id": "3908809",
-            "name": "Donovan Mitchell",
-            "position": "G",
-            "jersey": "45",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3908809.png",
-            "availability": null
-          },
-          {
-            "id": "3992",
-            "name": "James Harden",
-            "position": "G",
-            "jersey": "1",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3992.png",
+            "id": "4066328",
+            "name": "Jarrett Allen",
+            "position": "C",
+            "jersey": "31",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4066328.png",
             "availability": null
           },
           {
@@ -282,11 +274,19 @@
             "availability": null
           },
           {
-            "id": "4066328",
-            "name": "Jarrett Allen",
-            "position": "C",
-            "jersey": "31",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4066328.png",
+            "id": "3992",
+            "name": "James Harden",
+            "position": "G",
+            "jersey": "1",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3992.png",
+            "availability": null
+          },
+          {
+            "id": "3908809",
+            "name": "Donovan Mitchell",
+            "position": "G",
+            "jersey": "45",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3908809.png",
             "availability": null
           },
           {
@@ -308,9 +308,9 @@
             "position": "G",
             "jersey": "8",
             "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4576087.png",
-            "status": "Day-To-Day",
+            "status": "Out",
             "detail": "Back · Torso",
-            "reported_at": "2026-12-21T17:35Z"
+            "reported_at": "2026-12-21T23:13Z"
           },
           {
             "id": "5106268",
