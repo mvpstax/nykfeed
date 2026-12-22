@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T15:47:58.228Z",
+  "generated_at": "2026-12-22T16:00:33.708Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 114,
     "game_count": 0,
-    "refresh_duration_ms": 28626,
+    "refresh_duration_ms": 5138,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -59,9 +59,8 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": false,
-        "items": 0,
-        "error": "This operation was aborted"
+        "ok": true,
+        "items": 1
       },
       {
         "source_key": "official_knicks_articles",
@@ -97,26 +96,31 @@
       "missing": 11,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-22T15:47:58.228Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "55ebccbcda4de641b897",
+      "type": "article",
+      "source": "CBS Sports",
+      "source_key": "cbs_sports_nba",
+      "title": "Knicks trade rumors: Why would the defending champions consider moving Josh Hart, Mikal Bridges or OG Anunoby?",
+      "summary": "Amid a disappointing follow-up to their title, the Knicks are reportedly considering a bigger trade deadline shakeup than you might expect",
+      "author": "Sam Quinn",
+      "published_at": "2026-12-22T15:45:27.000Z",
+      "url": "https://www.cbssports.com/nba/news/knicks-trade-rumors-josh-hart-mikal-bridges-og-anunoby/",
+      "image_url": "https://sportshub.cbsistatic.com/i/2026/12/22/f9c6dc44-4978-4b0d-8993-92d691c4e101/knicks-getty-1.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.cbssports.com/nba/news/knicks-trade-rumors-josh-hart-mikal-bridges-og-anunoby/"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "f5e9b7aae55b71c29090",
       "type": "social",
@@ -330,27 +334,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "55ebccbcda4de641b897",
-      "type": "article",
-      "source": "CBS Sports",
-      "source_key": "cbs_sports_nba",
-      "title": "Knicks trade rumors: Why would the defending champions consider moving Josh Hart, Mikal Bridges or OG Anunoby?",
-      "summary": "Amid a disappointing follow-up to their title, the Knicks are reportedly considering a bigger trade deadline shakeup than you might expect",
-      "author": "Sam Quinn",
-      "published_at": "2026-12-22T14:40:13.000Z",
-      "url": "https://www.cbssports.com/nba/news/knicks-trade-rumors-josh-hart-mikal-bridges-og-anunoby/",
-      "image_url": "https://sportshub.cbsistatic.com/i/2026/12/22/f9c6dc44-4978-4b0d-8993-92d691c4e101/knicks-getty-1.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.cbssports.com/nba/news/knicks-trade-rumors-josh-hart-mikal-bridges-og-anunoby/"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "83b9bd8ee7770328777c",
       "type": "social",
       "source": "Bluesky",
@@ -437,6 +420,27 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:zboiz63swilxlltwv3i6yyro/post/3n5b6shc7bs2q",
         "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "4c7c4a31e2eaad31e729",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Cavaliers 107, Knicks 100: “Ship is sinking.”",
+      "summary": "Knicks finish their long road trip with another disappointing loss in Cleveland.",
+      "author": null,
+      "published_at": "2026-12-22T13:44:53.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/cavaliers-107-knicks-100-ship-134453924.html",
+      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/129039bf90bcf2b0d5364e43a8cba296.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/cavaliers-107-knicks-100-ship-134453924.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1658,27 +1662,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://sports.yahoo.com/nba/articles/cavs-vs-knicks-game-thread-000000667.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "2e8f85cbde7161c1237c",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Fanatics Sportsbook Promo Code YAHOO26: Up to $1,000 + Monday Knicks at Cavaliers Picks",
-      "summary": "Use the Fanatics Sportsbook promo code YAHOO26 to earn FanCash that matches your wager, up to $100 a day for 10 days. The New York Knicks at Cleveland Cavaliers is a good game to start with. Tip-off is 7 p.m. ET.",
-      "author": "Alec Cunningham",
-      "published_at": "2026-12-22T00:00:00.000Z",
-      "url": "https://sports.yahoo.com/betting/promos/article/fanatics-sportsbook-promo-code-yahoo26-up-to-1000--monday-knicks-at-cavaliers-picks-000000001.html",
-      "image_url": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/fanatics-banner-cta-121026_5592.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/betting/promos/article/fanatics-sportsbook-promo-code-yahoo26-up-to-1000--monday-knicks-at-cavaliers-picks-000000001.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
