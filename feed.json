@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T19:45:51.452Z",
+  "generated_at": "2026-12-22T20:00:57.195Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 116,
+    "item_count": 117,
     "game_count": 0,
-    "refresh_duration_ms": 6756,
+    "refresh_duration_ms": 29135,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 6
+        "items": 7
       },
       {
         "source_key": "cbs_sports_nba",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,30 +93,70 @@
       }
     ],
     "images": {
-      "available": 109,
+      "available": 110,
       "missing": 7,
       "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-22T19:45:51.452Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "131e2f0ced83c7f5f7a0",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:pu475gkwzjapusiz2rrpie3a/app.bsky.feed.post/3n5btij7n4k2r",
+      "author": "Joe Flynn",
+      "handle": "chinajoeflynn.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:pu475gkwzjapusiz2rrpie3a/bafkreifqsm2wnjk7rzy6eycl356dsxn24xqjegnjepnf57trt5zrmfpawy",
+      "text": "Should I blame Dan for the Knicks' struggles? No.\n\nDo I blame Dan for the Knicks' struggles? Maybe a bit.",
+      "published_at": "2026-12-22T19:55:58.802Z",
+      "url": "https://bsky.app/profile/did:plc:pu475gkwzjapusiz2rrpie3a/post/3n5btij7n4k2r",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:pu475gkwzjapusiz2rrpie3a/post/3n5btij7n4k2r",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
+    {
+      "id": "4cde3b94d5d7d0ad4b7e",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "What's wrong with the Knicks? Why the champs may be open to shaking things up",
+      "summary": "New York is in the midst of a major slump with an NBA Finals rematch against the Spurs coming up on Christmas.",
+      "author": "Dan Devine",
+      "published_at": "2026-12-22T19:48:49.000Z",
+      "url": "https://sports.yahoo.com/nba/article/whats-wrong-with-the-knicks-why-the-champs-may-be-open-to-shaking-things-up-194849606.html",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/dff7590855d0ac95bc7418ef6f200347a7f2589e391f4838f4969a16c744e1ee/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F05019213-d14d-44bd-b2fd-d7216fd41251",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/article/whats-wrong-with-the-knicks-why-the-champs-may-be-open-to-shaking-things-up-194849606.html"
+      },
+      "image_checked_at": "2026-12-22T20:00:56.957Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
     {
       "id": "f9d57713f3f4676b69ff",
       "type": "article",
@@ -134,9 +175,9 @@
         "fallback": "external_browser",
         "url": "https://sports.yahoo.com/nba/article/josh-hart-warns-teammates-that-trades-are-going-to-happen-if-knicks-cant-rebound-after-tough-start-193248619.html"
       },
-      "image_checked_at": "2026-12-22T19:45:24.781Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-22T19:45:24.781Z"
     },
     {
       "id": "12510e452f0ea776bd6b",
@@ -515,7 +556,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 1,
-        "likes": 6
+        "likes": 7
       },
       "team": "NYK",
       "presentation": {
@@ -1707,40 +1748,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "cd0ccb558a9546775361",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:lur5p3tfrlj42k2ph74voo34/app.bsky.feed.post/3n5a2cuuxxc2s",
-      "author": "Josh Kail",
-      "handle": "thatjoshkail.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:lur5p3tfrlj42k2ph74voo34/bafkreiekif5suc73ob7wrrkhtckxbi7x4p264vefrtyfacxjinx3itbcrq",
-      "text": "My prediction: Knicks have a very ugly game against the Jazz that they barely win on Wednesday, then look amazing beating the Spurs on Knicksmas to get the vibes back. We move.",
-      "published_at": "2026-12-22T02:52:46.425Z",
-      "url": "https://bsky.app/profile/did:plc:lur5p3tfrlj42k2ph74voo34/post/3n5a2cuuxxc2s",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:lur5p3tfrlj42k2ph74voo34/post/3n5a2cuuxxc2s",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
     },
     {
       "id": "7b6294bf6050b5af185a",
