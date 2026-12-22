@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T05:30:35.457Z",
+  "generated_at": "2026-12-22T05:45:22.688Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 120,
+    "item_count": 114,
     "game_count": 0,
-    "refresh_duration_ms": 4715,
+    "refresh_duration_ms": 3080,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,8 +28,9 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -49,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 12
+        "items": 11
       },
       {
         "source_key": "cbs_sports_nba",
@@ -91,7 +92,7 @@
       }
     ],
     "images": {
-      "available": 101,
+      "available": 95,
       "missing": 19,
       "article_pages_checked": 0
     },
@@ -99,6 +100,61 @@
   },
   "games": [],
   "items": [
+    {
+      "id": "165b90176bbc36274267",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:dopbstmnsij5ipmn6sr3fd43/app.bsky.feed.post/3n5adr3izn22o",
+      "author": "Seth Rosenthal",
+      "handle": "sethrosenthal.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:dopbstmnsij5ipmn6sr3fd43/bafkreif2nalttdyf2va4pskcdsbq7rji2mggz44j5ccd4sfput37ivsj6q",
+      "text": "already steeling myself to sit through a Knicks-Spurs Christmas debacle among my in-laws. “Whoa that’s not looking good” “didn’t they beat these guys in the Final?” etc",
+      "published_at": "2026-12-22T05:41:46.813Z",
+      "url": "https://bsky.app/profile/did:plc:dopbstmnsij5ipmn6sr3fd43/post/3n5adr3izn22o",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 2
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:dopbstmnsij5ipmn6sr3fd43/post/3n5adr3izn22o",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
+    {
+      "id": "4c47b69b0f3ebb496992",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "Josh Hart warns 'trades will be made' if Knicks don't improve",
+      "summary": "Josh Hart warned that if the Knicks, now a game away from .500 after falling to Cleveland on Monday, don't turn it around, 'trades will be made.\"",
+      "author": "Vincent Goodwill",
+      "published_at": "2026-12-22T05:37:27.000Z",
+      "url": "https://www.espn.com/nba/story/_/id/50855095/hart-warns-knicks-improve-trades-made",
+      "image_url": "https://a.espncdn.com/photo/2026/1222/r1763124_600x400_3-2.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.espn.com/nba/story/_/id/50855095/hart-warns-knicks-improve-trades-made"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "cf35c46e69cf77cc768c",
       "type": "social",
@@ -135,6 +191,28 @@
       "image_source": "source_feed"
     },
     {
+      "id": "e1bd043c39cc29124932",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "Knicks' Jalen Brunson misses first game of season with left wrist soreness",
+      "summary": "Jalen Brunson missed his first game of the season Monday night, sitting out with wrist soreness as the Knicks lost to the Cavaliers.",
+      "author": null,
+      "published_at": "2026-12-22T05:13:23.000Z",
+      "url": "https://www.espn.com/nba/story/_/id/50853171/knicks-jalen-brunson-sits-vs-cavaliers-due-sore-wrist",
+      "image_url": "https://a.espncdn.com/photo/2026/1122/r1749393_600x600_1-1.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.espn.com/nba/story/_/id/50853171/knicks-jalen-brunson-sits-vs-cavaliers-due-sore-wrist"
+      },
+      "image_status": "available",
+      "image_source": "source_feed",
+      "cluster_id": "cluster_47b731da3eac"
+    },
+    {
       "id": "0fb5040c76e5642e46fe",
       "type": "social",
       "source": "Bluesky",
@@ -156,7 +234,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 8
+        "likes": 9
       },
       "team": "NYK",
       "presentation": {
@@ -519,28 +597,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "e1bd043c39cc29124932",
-      "type": "article",
-      "source": "ESPN",
-      "source_key": "espn",
-      "title": "Knicks' Jalen Brunson misses first game of season with left wrist soreness",
-      "summary": "Jalen Brunson missed his first game of the season Monday night, sitting out with wrist soreness as the Knicks lost to the Cavaliers.",
-      "author": null,
-      "published_at": "2026-12-22T02:49:11.000Z",
-      "url": "https://www.espn.com/nba/story/_/id/50853171/knicks-jalen-brunson-sits-vs-cavaliers-due-sore-wrist",
-      "image_url": "https://a.espncdn.com/photo/2026/1122/r1749393_600x600_1-1.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.espn.com/nba/story/_/id/50853171/knicks-jalen-brunson-sits-vs-cavaliers-due-sore-wrist"
-      },
-      "image_status": "available",
-      "image_source": "source_feed",
-      "cluster_id": "cluster_47b731da3eac"
     },
     {
       "id": "fc90359b55d1c45d37eb",
@@ -1245,40 +1301,6 @@
       "image_status": "not_provided"
     },
     {
-      "id": "0cc3e348c921adf24bb1",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:lur5p3tfrlj42k2ph74voo34/app.bsky.feed.post/3n57ukupuek2s",
-      "author": "Josh Kail",
-      "handle": "thatjoshkail.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:lur5p3tfrlj42k2ph74voo34/bafkreiekif5suc73ob7wrrkhtckxbi7x4p264vefrtyfacxjinx3itbcrq",
-      "text": "Down 6 at the half after that start and with the state of the Knicks lineup is analytically a lead — Kenny Atkinson",
-      "published_at": "2026-12-22T01:09:52.242Z",
-      "url": "https://bsky.app/profile/did:plc:lur5p3tfrlj42k2ph74voo34/post/3n57ukupuek2s",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:lur5p3tfrlj42k2ph74voo34/post/3n57ukupuek2s",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
       "id": "f5dda060f3976d8966f0",
       "type": "social",
       "source": "Bluesky",
@@ -1635,27 +1657,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n57dmdgv432y",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "804a393d43ec9acea111",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Four center targets as Knicks try to fill glaring need",
-      "summary": "Unfortunately for the Knicks, centers are a hot commodity during this trade cycle and that tends to raise the price.",
-      "author": null,
-      "published_at": "2026-12-21T19:57:01.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/four-center-targets-knicks-try-195701231.html",
-      "image_url": "https://media.zenfs.com/en/ny_post_sports_articles_389/6799d17c64765dff01648906816a5f17.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/four-center-targets-knicks-try-195701231.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -2022,27 +2023,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-21T13:00:30.858Z"
-    },
-    {
-      "id": "f24881b0126d641a5dc8",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Knicks Trade Primer Part II: Wingstop Edition",
-      "summary": "A newsletter I did not think I’d have to write this season.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-21T10:01:51.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/knicks-trade-primer-part-ii-wingstop",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!7r5m!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdeae7baf-da02-4140-9230-d95a3ccf208e_1530x1018.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/knicks-trade-primer-part-ii-wingstop"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "d1a1496bfe799fddf45a",
@@ -3008,27 +2988,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "eee11302dc7603581a13",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Breaking Point",
-      "summary": "Fan have had enough of the nonsense.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-19T10:00:29.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/breaking-point-ba0",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!xZ9w!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2134122867860094976.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/breaking-point-ba0"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "4dd11eb9ff4c65fa0705",
       "type": "article",
       "source": "Sports Illustrated",
@@ -3141,27 +3100,6 @@
       "image_checked_at": "2026-12-21T21:45:35.409Z"
     },
     {
-      "id": "eb4f14960598ae9211a9",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Friday Subscriber Chat",
-      "summary": "Plus, the Knicks face the Wiz in DC.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-18T10:01:57.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-c86",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-c86"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "00bcdb5fe82f57a9ccd3",
       "type": "article",
       "source": "Hoops Rumors",
@@ -3253,27 +3191,6 @@
       "image_checked_at": "2026-12-21T21:45:35.719Z"
     },
     {
-      "id": "2103c2418508c7694152",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Escape from New Orleans",
-      "summary": "After a deeply unserious second half had them on the ropes, the Knicks were rescued by the welcome return of Captain Clutch.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-17T10:00:39.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/escape-from-new-orleans",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!APEN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHZtmY19XwAA6bRZ.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/escape-from-new-orleans"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "73ca3c5a4c672b8a34ce",
       "type": "article",
       "source": "Sports Illustrated",
@@ -3338,27 +3255,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-21T17:15:26.891Z"
-    },
-    {
-      "id": "41096a3ac189c3fa7f7c",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Knicks Trade Season Primer",
-      "summary": "Let’s set up the next 2 months",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-16T10:02:21.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/knicks-trade-season-primer",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!jz5L!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcf1c00fd-dbb8-4b16-9da2-74dc23aa1d4b_1304x1086.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/knicks-trade-season-primer"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "01bfa9d69ec775a14bc8",
@@ -3447,27 +3343,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "17e568d98448c499909d",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Championship Mettle",
-      "summary": "Against a team that is no picnic to play against, the Knicks reminded us what they’re all about.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-15T10:00:45.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/championship-mettle",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!hNqv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHZjWS97WUAECliB.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/championship-mettle"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "2893a7450c7c4e9ec319",
       "type": "article",
       "source": "ESPN",
@@ -3498,7 +3373,7 @@
         "ef77a294cd05a6d5a2a2"
       ],
       "source_count": 2,
-      "updated_at": "2026-12-22T02:49:11.000Z",
+      "updated_at": "2026-12-22T05:13:23.000Z",
       "title": "Knicks' Jalen Brunson misses first game of season with left wrist soreness",
       "event_type": "injury",
       "entities": [
