@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T05:15:24.517Z",
+  "generated_at": "2026-12-22T05:30:35.457Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 114,
+    "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 5157,
+    "refresh_duration_ms": 4715,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,9 +28,8 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": false,
-        "items": 0,
-        "error": "HTTP 403"
+        "ok": true,
+        "items": 20
       },
       {
         "source_key": "hoops_rumors",
@@ -92,14 +91,49 @@
       }
     ],
     "images": {
-      "available": 94,
-      "missing": 20,
+      "available": 101,
+      "missing": 19,
       "article_pages_checked": 0
     },
     "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "cf35c46e69cf77cc768c",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:2e2ccgbatxsuj6tojncotybe/app.bsky.feed.post/3n5aclzyxjs2e",
+      "author": "KnicksVerse",
+      "handle": "knicksverse.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:2e2ccgbatxsuj6tojncotybe/bafkreifsfc5j4xlnpe2fyc5632qzqg5ntyp46iufdfxuzpllsgz5ppguvi",
+      "text": "🏀 NEW KNICKS RECAP VIDEO 🏀\n\nKNICKS WINGS SPUTTER OUT! No Brunson, No Offense! | #Knicks vs Cavs Postgame Recap \n\nWATCH NOW!\nyoutu.be/xsawXbFwsW0?...",
+      "published_at": "2026-12-22T05:21:03.723Z",
+      "url": "https://bsky.app/profile/did:plc:2e2ccgbatxsuj6tojncotybe/post/3n5aclzyxjs2e",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:2e2ccgbatxsuj6tojncotybe/bafkreiec6j7wg4rqj5zhgjtpchosjn62wca4wmvbrli5743qo6b4my23ue",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:2e2ccgbatxsuj6tojncotybe/post/3n5aclzyxjs2e",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "0fb5040c76e5642e46fe",
       "type": "social",
@@ -122,7 +156,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 6
+        "likes": 8
       },
       "team": "NYK",
       "presentation": {
@@ -1245,40 +1279,6 @@
       "image_status": "not_provided"
     },
     {
-      "id": "9a3c3b219a4282c22379",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:xwa273u2xtoaab4lm5ybj2uy/app.bsky.feed.post/3n57ukkv62kug",
-      "author": "Fred Katz",
-      "handle": "fredkatz.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:xwa273u2xtoaab4lm5ybj2uy/bafkreihuwqnzkph22wzebaorb37pevtt667oe3s3gflqfwvupljbq2ahzu",
-      "text": "Knicks should feel good about the way they closed the half. Some tough shot making and KAT looking like himself in the post and as a passer. Could be in a worse position than down six right now.",
-      "published_at": "2026-12-22T01:09:41.930Z",
-      "url": "https://bsky.app/profile/did:plc:xwa273u2xtoaab4lm5ybj2uy/post/3n57ukkv62kug",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 5
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:xwa273u2xtoaab4lm5ybj2uy/post/3n57ukkv62kug",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
       "id": "f5dda060f3976d8966f0",
       "type": "social",
       "source": "Bluesky",
@@ -2022,6 +2022,27 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-21T13:00:30.858Z"
+    },
+    {
+      "id": "f24881b0126d641a5dc8",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Knicks Trade Primer Part II: Wingstop Edition",
+      "summary": "A newsletter I did not think I’d have to write this season.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-21T10:01:51.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/knicks-trade-primer-part-ii-wingstop",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!7r5m!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdeae7baf-da02-4140-9230-d95a3ccf208e_1530x1018.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/knicks-trade-primer-part-ii-wingstop"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     },
     {
       "id": "d1a1496bfe799fddf45a",
@@ -2987,6 +3008,27 @@
       "image_source": "source_feed"
     },
     {
+      "id": "eee11302dc7603581a13",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Breaking Point",
+      "summary": "Fan have had enough of the nonsense.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-19T10:00:29.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/breaking-point-ba0",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!xZ9w!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2134122867860094976.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/breaking-point-ba0"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "4dd11eb9ff4c65fa0705",
       "type": "article",
       "source": "Sports Illustrated",
@@ -3099,6 +3141,27 @@
       "image_checked_at": "2026-12-21T21:45:35.409Z"
     },
     {
+      "id": "eb4f14960598ae9211a9",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Friday Subscriber Chat",
+      "summary": "Plus, the Knicks face the Wiz in DC.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-18T10:01:57.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-c86",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-c86"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "00bcdb5fe82f57a9ccd3",
       "type": "article",
       "source": "Hoops Rumors",
@@ -3190,6 +3253,27 @@
       "image_checked_at": "2026-12-21T21:45:35.719Z"
     },
     {
+      "id": "2103c2418508c7694152",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Escape from New Orleans",
+      "summary": "After a deeply unserious second half had them on the ropes, the Knicks were rescued by the welcome return of Captain Clutch.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-17T10:00:39.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/escape-from-new-orleans",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!APEN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHZtmY19XwAA6bRZ.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/escape-from-new-orleans"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "73ca3c5a4c672b8a34ce",
       "type": "article",
       "source": "Sports Illustrated",
@@ -3254,6 +3338,27 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-21T17:15:26.891Z"
+    },
+    {
+      "id": "41096a3ac189c3fa7f7c",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Knicks Trade Season Primer",
+      "summary": "Let’s set up the next 2 months",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-16T10:02:21.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/knicks-trade-season-primer",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!jz5L!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcf1c00fd-dbb8-4b16-9da2-74dc23aa1d4b_1304x1086.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/knicks-trade-season-primer"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     },
     {
       "id": "01bfa9d69ec775a14bc8",
@@ -3337,6 +3442,27 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.espn.com/nba/story/_/id/50789260/knicks-star-jalen-brunson-wins-ap-male-athlete-year"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "17e568d98448c499909d",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Championship Mettle",
+      "summary": "Against a team that is no picnic to play against, the Knicks reminded us what they’re all about.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-15T10:00:45.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/championship-mettle",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!hNqv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHZjWS97WUAECliB.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/championship-mettle"
       },
       "image_status": "available",
       "image_source": "source_feed"
