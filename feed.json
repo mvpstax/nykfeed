@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T17:01:10.239Z",
+  "generated_at": "2026-12-22T17:15:51.508Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 116,
+    "item_count": 115,
     "game_count": 0,
-    "refresh_duration_ms": 4265,
+    "refresh_duration_ms": 29315,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 8
+        "items": 7
       },
       {
         "source_key": "cbs_sports_nba",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,30 +93,49 @@
       }
     ],
     "images": {
-      "available": 105,
+      "available": 104,
       "missing": 11,
-      "article_pages_checked": 0
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-22T17:01:10.239Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "e75c9aaf9e68bc7da90d",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_courtside_knicks",
+      "source_feed": "Bluesky · Courtside Knicks",
+      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n5bjx43anr2r",
+      "author": "Courtside Knicks",
+      "handle": "courtsideknicks.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
+      "text": "Knicks host Spurs for a Christmas Finals rematch at MSG. Tickets start at $570. Brunson is day-to-day with a wrist injury. via New York Post",
+      "published_at": "2026-12-22T17:05:10.728Z",
+      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5bjx43anr2r",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreiaqhxkuye3vskgmuzaowj2pajfoafemkqg5smx7zadkcp4ghdutyi",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5bjx43anr2r",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "094aee24aa58489ac0f4",
       "type": "article",
@@ -877,8 +897,7 @@
         "url": "https://basketball.realgm.com/wiretap/289050/Jalen-Brunson-Day-To-Day-After-Getting-Cortisone-Shot-In-Wrist"
       },
       "image_status": "available",
-      "image_source": "source_feed",
-      "cluster_id": "cluster_47b731da3eac"
+      "image_source": "source_feed"
     },
     {
       "id": "d2017d9f5dc0f5fb4c3b",
@@ -1645,29 +1664,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "ef77a294cd05a6d5a2a2",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Knicks star Jalen Brunson misses loss to Cavaliers after reportedly receiving cortisone shot in injured left wrist",
-      "summary": "Brunson underwent surgery on his left wrist in July but had three months to recover and was ready for the 2026-27 season.",
-      "author": "Ian Casselberry",
-      "published_at": "2026-12-22T01:37:45.000Z",
-      "url": "https://sports.yahoo.com/nba/article/knicks-star-jalen-brunson-misses-loss-to-cavaliers-after-reportedly-receiving-cortisone-shot-in-injured-left-wrist-022934968.html",
-      "image_url": "https://s.yimg.com/lo/mysterio/api/eacaaa1da1a02aeac05f2584f42f6326749d42ac1f085714dce689c45559163a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Faef96a89-2b80-4040-af3b-af41a38874ea",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/article/knicks-star-jalen-brunson-misses-loss-to-cavaliers-after-reportedly-receiving-cortisone-shot-in-injured-left-wrist-022934968.html"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-22T04:30:23.822Z",
-      "cluster_id": "cluster_47b731da3eac"
     },
     {
       "id": "f5dda060f3976d8966f0",
@@ -2994,41 +2990,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "891c81882bf50e004458",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_courtside_knicks",
-      "source_feed": "Bluesky · Courtside Knicks",
-      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n52tfj3g7s2i",
-      "author": "Courtside Knicks",
-      "handle": "courtsideknicks.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
-      "text": "Financial hurdles and rival interest complicate a potential Knicks trade for Jalen Smith. via Sports Illustrated",
-      "published_at": "2026-12-20T01:05:39.624Z",
-      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n52tfj3g7s2i",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreibwuw64wdb366rss6ihdvzsq7mw5b7mtmx4bnogxdyqgraxia7kly",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n52tfj3g7s2i",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "b8f733dad7f7d7633fbf",
       "type": "article",
       "source": "Sports Illustrated",
@@ -3401,9 +3362,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-bridges-wings-wiseman-drummond-kolek.html"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-22T17:15:51.371Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-21T17:15:26.891Z"
+      "image_status": "available"
     },
     {
       "id": "01bfa9d69ec775a14bc8",
@@ -3463,21 +3424,6 @@
       "event_type": "trade",
       "entities": [
         "josh hart"
-      ]
-    },
-    {
-      "id": "cluster_47b731da3eac",
-      "lead_item_id": "95c4137439015befe96b",
-      "item_ids": [
-        "95c4137439015befe96b",
-        "ef77a294cd05a6d5a2a2"
-      ],
-      "source_count": 2,
-      "updated_at": "2026-12-22T06:22:39.000Z",
-      "title": "Jalen Brunson Day-To-Day After Getting Cortisone Shot In Wrist",
-      "event_type": "injury",
-      "entities": [
-        "jalen brunson"
       ]
     }
   ]
