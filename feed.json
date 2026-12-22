@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T17:46:16.701Z",
+  "generated_at": "2026-12-22T18:00:33.302Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 115,
+    "item_count": 114,
     "game_count": 0,
-    "refresh_duration_ms": 28670,
+    "refresh_duration_ms": 6034,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 7
+        "items": 5
       },
       {
         "source_key": "cbs_sports_nba",
@@ -59,9 +59,8 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": false,
-        "items": 0,
-        "error": "This operation was aborted"
+        "ok": true,
+        "items": 1
       },
       {
         "source_key": "official_knicks_articles",
@@ -72,7 +71,7 @@
       {
         "source_key": "bluesky_knicks_feed",
         "ok": true,
-        "items": 26
+        "items": 27
       },
       {
         "source_key": "bluesky_courtside_knicks",
@@ -94,29 +93,34 @@
     ],
     "images": {
       "available": 104,
-      "missing": 11,
+      "missing": 10,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-22T17:46:16.701Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "1f54d5235ee185ea5b7f",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Taylor Swift makes controversial appearance on Knicks’ championship SI cover",
+      "summary": "Oh, the haters are gonna hate, hate, hate this one.",
+      "author": null,
+      "published_at": "2026-12-22T17:22:36.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/taylor-swift-makes-controversial-appearance-172236812.html",
+      "image_url": "https://media.zenfs.com/en/ny_post_sports_articles_389/92bb5000880d0b05d4ec18012a88c167.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/taylor-swift-makes-controversial-appearance-172236812.html"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "e75c9aaf9e68bc7da90d",
       "type": "social",
@@ -247,6 +251,79 @@
         "embed_attempt": false,
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5bgma3izs2t",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "6955e975ca6cd370ad7b",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:wcthfe6ptjk4im6m6k7ouh4k/app.bsky.feed.post/3n5bgctklah2p",
+      "author": "Knicks Film School",
+      "handle": "knickfilmskool.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:wcthfe6ptjk4im6m6k7ouh4k/bafkreiaua7de7rkwqcwzge56kmoxfdzuu47lfisptlzntxq3td4u4ek4ki",
+      "text": "TODAY AT NOON...\n\nCAP OR NO CAP?! (2.0) - Is It Time for the Knicks to Trade One of Their Championship Wings?! \n\n@TheCohencidence explores potential trade targets, who the defending champs could realistically acquire & at what cost?\n\nTune in LIVE at 12pm EST!",
+      "published_at": "2026-12-22T16:00:09.640Z",
+      "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n5bgctklah2p",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wcthfe6ptjk4im6m6k7ouh4k/bafkreicicfiwsqmxpyliyevy7r37imabltzz56nfeyevfkwxnn3a5spztm",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 1
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n5bgctklah2p",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "c8eeeed26edfc4564c0d",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:w4rbb3ujmqyqpowtyl7d7zii/app.bsky.feed.post/3n5bfkykqmk23",
+      "author": "Knicks Numbers",
+      "handle": "knicksnumbers.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:w4rbb3ujmqyqpowtyl7d7zii/bafkreidkdfztt6s4fyhts6vzrp3oh2u726m2m7hfnihqp6aqs7n7hlhwtu",
+      "text": "December 22 is money for New York! Clyde the Calculator breaks down a dominant 126-100 rout over the Warriors in 1957 and our historic 22-12 record on this date. Tap in, Knicks Nerds! 🗽📊 #Knicks #NewYorkForever",
+      "published_at": "2026-12-22T15:46:49.612Z",
+      "url": "https://bsky.app/profile/did:plc:w4rbb3ujmqyqpowtyl7d7zii/post/3n5bfkykqmk23",
+      "image_url": "https://video.bsky.app/watch/did%3Aplc%3Aw4rbb3ujmqyqpowtyl7d7zii/bafkreiab7woyw5ttnats4c6uoeogm72lqfkzfuymubcm7cefnjdzerx2xm/thumbnail.jpg",
+      "video_url": "https://video.bsky.app/watch/did%3Aplc%3Aw4rbb3ujmqyqpowtyl7d7zii/bafkreiab7woyw5ttnats4c6uoeogm72lqfkzfuymubcm7cefnjdzerx2xm/playlist.m3u8",
+      "video_type": "application/vnd.apple.mpegurl",
+      "video_poster_url": "https://video.bsky.app/watch/did%3Aplc%3Aw4rbb3ujmqyqpowtyl7d7zii/bafkreiab7woyw5ttnats4c6uoeogm72lqfkzfuymubcm7cefnjdzerx2xm/thumbnail.jpg",
+      "video_alt": null,
+      "video_aspect_ratio": {
+        "height": 1350,
+        "width": 1080
+      },
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:w4rbb3ujmqyqpowtyl7d7zii/post/3n5bfkykqmk23",
         "render_mode": "native_social_card"
       },
       "image_status": "available",
@@ -1392,48 +1469,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "c6742ca223b92a8a7c97",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Josh Hart has Knicks’ dire trade warning: ‘Five games past critical’",
-      "summary": "Without Jalen Brunson, the offense crumbled. And without a plan to stop 3-pointers, the Knicks defense was bombed from deep.",
-      "author": null,
-      "published_at": "2026-12-22T02:50:15.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-burned-cavs-deluge-3s-025015516.html",
-      "image_url": "https://media.zenfs.com/en/ny_post_sports_articles_389/e9b112829ec57f1a33fe15216f863aad.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/knicks-burned-cavs-deluge-3s-025015516.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "6fa87ba02c018535f96b",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Player Grades: Cavs vs Knicks – Winning feels good",
-      "summary": "The Cavs are stacking wins.",
-      "author": null,
-      "published_at": "2026-12-22T02:49:41.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/player-grades-cavs-vs-knicks-024941365.html",
-      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/1961651421e90c3b626aae2efc19e4d5.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/player-grades-cavs-vs-knicks-024941365.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "fc90359b55d1c45d37eb",
       "type": "social",
       "source": "Bluesky",
@@ -1464,27 +1499,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:zboiz63swilxlltwv3i6yyro/post/3n57zvvdejc24",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "1018b61a9ebee7d62771",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Cavaliers 107, Knicks 100: Scenes from the end of the road in Cleveland",
-      "summary": "No Brunson, no offensive rhythm, and no lead for the Knicks in Cleveland.",
-      "author": null,
-      "published_at": "2026-12-22T02:43:54.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/cavaliers-107-knicks-100-scenes-024354987.html",
-      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/9d88d97be78490fa77c2dc3193c0431a.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/cavaliers-107-knicks-100-scenes-024354987.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1608,40 +1622,6 @@
         "embed_attempt": false,
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:bx5nu67ampot23qn6jtkoe5z/post/3n57z6oyvws2m",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
-      "id": "404b1d1db784934d2fd3",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:rxyiusciuniq4bcggehjmxvg/app.bsky.feed.post/3n57z5gbrqk2h",
-      "author": "Omar Zahran",
-      "handle": "omarzahran.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:rxyiusciuniq4bcggehjmxvg/bafkreifch3thfls64d6coznlndbl5llwg43dzccfrm7v6654rz3767br4e",
-      "text": "Honestly not gonna freak out too much about a Knicks loss where Pacome Dadiet played 13 minutes and Dalton Knecht played 17 minutes. But the protect the paint at all costs defense was certainly a choice when Sam Merrill was shooting the ball the way he was tonight.",
-      "published_at": "2026-12-22T02:31:49.602Z",
-      "url": "https://bsky.app/profile/did:plc:rxyiusciuniq4bcggehjmxvg/post/3n57z5gbrqk2h",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 3,
-        "reposts": 0,
-        "likes": 4
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:rxyiusciuniq4bcggehjmxvg/post/3n57z5gbrqk2h",
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
