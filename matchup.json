@@ -1,60 +1,220 @@
 {
   "schema_version": 1,
   "status": "ready",
-  "generated_at": "2026-12-22T01:51:15.605Z",
+  "generated_at": "2026-12-22T04:06:14.490Z",
   "source": "ESPN; Highlightly when reported",
   "game": {
-    "id": "espn:401910160",
-    "date": "2026-12-22T00:00Z",
+    "id": "espn:401910178",
+    "date": "2026-12-24T00:30Z",
     "status": "Scheduled",
     "phase": "Regular season",
     "home": {
-      "name": "Cleveland Cavaliers",
-      "abbreviation": "CLE",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
-      "score": null
-    },
-    "away": {
       "name": "New York Knicks",
       "abbreviation": "NYK",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
       "score": null
     },
+    "away": {
+      "name": "Utah Jazz",
+      "abbreviation": "UTAH",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
+      "score": null
+    },
     "period": null,
     "clock": null,
-    "espn_id": "401910160"
+    "espn_id": "401910178"
   },
   "season": "2026–27",
   "phase": "Regular season",
-  "venue": "Rocket Arena",
-  "broadcasts": [],
+  "venue": "Madison Square Garden",
+  "broadcasts": [
+    "Jazz+"
+  ],
   "teams": {
     "away": {
+      "id": "26",
+      "name": "Utah Jazz",
+      "abbreviation": "UTAH",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
+      "color": "#4e008e",
+      "stats": {
+        "games": 30,
+        "boxes": 19,
+        "wins": 7,
+        "losses": 23,
+        "points": 110.83333333333333,
+        "allowed": 117.43333333333334,
+        "fg": null,
+        "three": null,
+        "rebounds": null,
+        "assists": null,
+        "turnovers": null,
+        "factors": {
+          "efg": null,
+          "tov": null,
+          "orb": null,
+          "ftr": null,
+          "three_rate": null,
+          "fta_rate": null,
+          "games": 30,
+          "samples": {
+            "efg": 19,
+            "tov": 19,
+            "orb": 19,
+            "ftr": 19
+          },
+          "definition_version": 1
+        }
+      },
+      "lineup": {
+        "status": "estimated",
+        "source": "Estimate from ESPN game logs",
+        "method": "Estimated from starts and minutes in 3 recent games. Out and doubtful players excluded. Not a reported lineup.",
+        "players": [
+          {
+            "id": "4873138",
+            "name": "Ace Bailey",
+            "position": "G",
+            "jersey": "19",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4873138.png",
+            "availability": null
+          },
+          {
+            "id": "4433627",
+            "name": "Keyonte George",
+            "position": "G",
+            "jersey": "3",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4433627.png",
+            "availability": null
+          },
+          {
+            "id": "4066336",
+            "name": "Lauri Markkanen",
+            "position": "F",
+            "jersey": "23",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4066336.png",
+            "availability": null
+          },
+          {
+            "id": "3102530",
+            "name": "Jusuf Nurkic",
+            "position": "C",
+            "jersey": "30",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3102530.png",
+            "availability": null
+          },
+          {
+            "id": "4277961",
+            "name": "Jaren Jackson Jr.",
+            "position": "F",
+            "jersey": "20",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4277961.png",
+            "availability": null
+          }
+        ]
+      },
+      "availability": {
+        "reported": true,
+        "players": [
+          {
+            "id": "5041955",
+            "name": "Darryn Peterson",
+            "position": "G",
+            "jersey": "22",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/5041955.png",
+            "status": "Out",
+            "detail": "Groin · Groin",
+            "reported_at": "2026-12-15T17:32Z"
+          },
+          {
+            "id": "4432811",
+            "name": "Josh Green",
+            "position": "G",
+            "jersey": "5",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4432811.png",
+            "status": "Out",
+            "detail": "Ankle · Leg",
+            "reported_at": "2026-12-05T21:34Z"
+          }
+        ]
+      },
+      "rest_days": 2,
+      "recent": [
+        {
+          "id": "401910152",
+          "date": "2026-12-20T23:00Z",
+          "points": 115,
+          "allowed": 119,
+          "home": false,
+          "opponent": "CLE",
+          "result": "L"
+        },
+        {
+          "id": "401910136",
+          "date": "2026-12-19T00:30Z",
+          "points": 129,
+          "allowed": 144,
+          "home": false,
+          "opponent": "BOS",
+          "result": "L"
+        },
+        {
+          "id": "401910124",
+          "date": "2026-12-17T01:00Z",
+          "points": 96,
+          "allowed": 131,
+          "home": false,
+          "opponent": "CHI",
+          "result": "L"
+        },
+        {
+          "id": "401910113",
+          "date": "2026-12-15T02:00Z",
+          "points": 115,
+          "allowed": 119,
+          "home": true,
+          "opponent": "MIN",
+          "result": "L"
+        },
+        {
+          "id": "401910096",
+          "date": "2026-12-13T02:30Z",
+          "points": 123,
+          "allowed": 137,
+          "home": true,
+          "opponent": "DEN",
+          "result": "L"
+        }
+      ],
+      "home_record": "3–12",
+      "away_record": "4–11"
+    },
+    "home": {
       "id": "18",
       "name": "New York Knicks",
       "abbreviation": "NYK",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
       "color": "#1d428a",
       "stats": {
-        "games": 28,
+        "games": 29,
         "boxes": 28,
         "wins": 15,
-        "losses": 13,
-        "points": 109.35714285714286,
-        "allowed": 106.57142857142857,
-        "fg": 44.86552567237164,
-        "three": 36.493738819320214,
-        "rebounds": 44.42857142857143,
-        "assists": 26.892857142857142,
-        "turnovers": 13.857142857142858,
+        "losses": 14,
+        "points": 109.03448275862068,
+        "allowed": 106.58620689655173,
+        "fg": null,
+        "three": null,
+        "rebounds": null,
+        "assists": null,
+        "turnovers": null,
         "factors": {
-          "efg": 53.178484107579465,
-          "tov": 12.538131430639574,
-          "orb": 26.799007444168733,
-          "ftr": 18.418907905460472,
-          "three_rate": 45.558272208638954,
-          "fta_rate": 23.39038304808476,
-          "games": 28,
+          "efg": null,
+          "tov": null,
+          "orb": null,
+          "ftr": null,
+          "three_rate": null,
+          "fta_rate": null,
+          "games": 29,
           "samples": {
             "efg": 28,
             "tov": 28,
@@ -65,32 +225,16 @@
         }
       },
       "lineup": {
-        "status": "reported",
-        "source": "ESPN",
-        "method": "Starters marked by the data provider. Check availability for late changes.",
+        "status": "estimated",
+        "source": "Estimate from ESPN game logs",
+        "method": "Estimated from starts and minutes in 2 recent games. Out and doubtful players excluded. Not a reported lineup.",
         "players": [
-          {
-            "id": "3934719",
-            "name": "OG Anunoby",
-            "position": "F",
-            "jersey": "8",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3934719.png",
-            "availability": null
-          },
           {
             "id": "3136195",
             "name": "Karl-Anthony Towns",
             "position": "C",
             "jersey": "32",
             "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3136195.png",
-            "availability": null
-          },
-          {
-            "id": "3062679",
-            "name": "Josh Hart",
-            "position": "G",
-            "jersey": "3",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3062679.png",
             "availability": null
           },
           {
@@ -102,11 +246,27 @@
             "availability": null
           },
           {
-            "id": "4433225",
-            "name": "Tyler Kolek",
+            "id": "3934719",
+            "name": "OG Anunoby",
+            "position": "F",
+            "jersey": "8",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3934719.png",
+            "availability": null
+          },
+          {
+            "id": "3062679",
+            "name": "Josh Hart",
             "position": "G",
-            "jersey": "13",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4433225.png",
+            "jersey": "3",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3062679.png",
+            "availability": null
+          },
+          {
+            "id": "4897943",
+            "name": "Dalton Knecht",
+            "position": "F",
+            "jersey": "1",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4897943.png",
             "availability": null
           }
         ]
@@ -166,8 +326,17 @@
           }
         ]
       },
-      "rest_days": 2,
+      "rest_days": 1,
       "recent": [
+        {
+          "id": "401910160",
+          "date": "2026-12-22T00:00Z",
+          "points": 100,
+          "allowed": 107,
+          "home": false,
+          "opponent": "CLE",
+          "result": "L"
+        },
         {
           "id": "401910135",
           "date": "2026-12-19T00:00Z",
@@ -203,177 +372,10 @@
           "home": false,
           "opponent": "MIA",
           "result": "L"
-        },
-        {
-          "id": "401937107",
-          "date": "2026-12-11T00:00Z",
-          "points": 114,
-          "allowed": 103,
-          "home": false,
-          "opponent": "CHA",
-          "result": "W"
         }
       ],
       "home_record": "7–6",
-      "away_record": "8–7"
-    },
-    "home": {
-      "id": "5",
-      "name": "Cleveland Cavaliers",
-      "abbreviation": "CLE",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
-      "color": "#860038",
-      "stats": {
-        "games": 29,
-        "boxes": 29,
-        "wins": 12,
-        "losses": 17,
-        "points": 115.27586206896552,
-        "allowed": 117.58620689655173,
-        "fg": 46.82103610675039,
-        "three": 36.43617021276596,
-        "rebounds": 43.172413793103445,
-        "assists": 26.06896551724138,
-        "turnovers": 14.551724137931034,
-        "factors": {
-          "efg": 54.8861852433281,
-          "tov": 12.851278428124202,
-          "orb": 26.10088070456365,
-          "ftr": 21.428571428571427,
-          "three_rate": 44.27001569858713,
-          "fta_rate": 27.982731554160125,
-          "games": 29,
-          "samples": {
-            "efg": 29,
-            "tov": 29,
-            "orb": 29,
-            "ftr": 29
-          },
-          "definition_version": 1
-        }
-      },
-      "lineup": {
-        "status": "reported",
-        "source": "ESPN",
-        "method": "Starters marked by the data provider. Check availability for late changes.",
-        "players": [
-          {
-            "id": "4066328",
-            "name": "Jarrett Allen",
-            "position": "C",
-            "jersey": "31",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4066328.png",
-            "availability": null
-          },
-          {
-            "id": "4432158",
-            "name": "Evan Mobley",
-            "position": "C",
-            "jersey": "4",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4432158.png",
-            "availability": null
-          },
-          {
-            "id": "3992",
-            "name": "James Harden",
-            "position": "G",
-            "jersey": "1",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3992.png",
-            "availability": null
-          },
-          {
-            "id": "3908809",
-            "name": "Donovan Mitchell",
-            "position": "G",
-            "jersey": "45",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3908809.png",
-            "availability": null
-          },
-          {
-            "id": "4066757",
-            "name": "Sam Merrill",
-            "position": "G",
-            "jersey": "5",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4066757.png",
-            "availability": null
-          }
-        ]
-      },
-      "availability": {
-        "reported": true,
-        "players": [
-          {
-            "id": "4576087",
-            "name": "Peyton Watson",
-            "position": "G",
-            "jersey": "8",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4576087.png",
-            "status": "Out",
-            "detail": "Back · Torso",
-            "reported_at": "2026-12-21T23:13Z"
-          },
-          {
-            "id": "5106268",
-            "name": "Nae'Qwan Tomlin",
-            "position": "F",
-            "jersey": "35",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/5106268.png",
-            "status": "Out",
-            "detail": "Back · Torso",
-            "reported_at": "2026-12-14T22:05Z"
-          }
-        ]
-      },
-      "rest_days": 0,
-      "recent": [
-        {
-          "id": "401910152",
-          "date": "2026-12-20T23:00Z",
-          "points": 119,
-          "allowed": 115,
-          "home": true,
-          "opponent": "UTAH",
-          "result": "W"
-        },
-        {
-          "id": "401910138",
-          "date": "2026-12-19T00:30Z",
-          "points": 109,
-          "allowed": 118,
-          "home": false,
-          "opponent": "DET",
-          "result": "L"
-        },
-        {
-          "id": "401910121",
-          "date": "2026-12-17T00:00Z",
-          "points": 130,
-          "allowed": 112,
-          "home": false,
-          "opponent": "ORL",
-          "result": "W"
-        },
-        {
-          "id": "401910115",
-          "date": "2026-12-16T01:00Z",
-          "points": 113,
-          "allowed": 117,
-          "home": true,
-          "opponent": "SA",
-          "result": "L"
-        },
-        {
-          "id": "401910093",
-          "date": "2026-12-13T01:00Z",
-          "points": 106,
-          "allowed": 116,
-          "home": true,
-          "opponent": "GS",
-          "result": "L"
-        }
-      ],
-      "home_record": "8–8",
-      "away_record": "4–9"
+      "away_record": "8–8"
     }
   },
   "meta": {
