@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-23T14:15:52.673Z",
+  "generated_at": "2026-12-23T14:30:41.393Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 117,
+    "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 5373,
+    "refresh_duration_ms": 4417,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,9 +28,8 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": false,
-        "items": 0,
-        "error": "HTTP 403"
+        "ok": true,
+        "items": 20
       },
       {
         "source_key": "hoops_rumors",
@@ -40,7 +39,7 @@
       {
         "source_key": "realgm",
         "ok": true,
-        "items": 9
+        "items": 8
       },
       {
         "source_key": "espn",
@@ -55,7 +54,7 @@
       {
         "source_key": "cbs_sports_nba",
         "ok": true,
-        "items": 3
+        "items": 4
       },
       {
         "source_key": "fox_sports_nba",
@@ -92,30 +91,48 @@
       }
     ],
     "images": {
-      "available": 109,
+      "available": 112,
       "missing": 8,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-23T14:15:52.673Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "4412ab81901a5ce50c70",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:zatuc3eivscvrv3aey3mfvzj/app.bsky.feed.post/3n5drrbbo6s2m",
+      "author": "Spicy Nurse🌶🌶🇦🇬🇬🇧",
+      "handle": "spicynurse38.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:zatuc3eivscvrv3aey3mfvzj/bafkreicfysyfvuehvuppw3jnznfq4fnt3veeydk7ljgcixvnbocblkrnkm",
+      "text": "It's not how you star It's how you end. Knicks doesn't need 1st place, home court, they just need 4 or 5 spots",
+      "published_at": "2026-12-23T14:30:24.459Z",
+      "url": "https://bsky.app/profile/did:plc:zatuc3eivscvrv3aey3mfvzj/post/3n5drrbbo6s2m",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:zatuc3eivscvrv3aey3mfvzj/post/3n5drrbbo6s2m",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
     {
       "id": "5873e69d6c57fb9f5e8d",
       "type": "social",
@@ -152,6 +169,27 @@
       "image_source": "source_feed"
     },
     {
+      "id": "761a7f18d0e565023767",
+      "type": "article",
+      "source": "CBS Sports",
+      "source_key": "cbs_sports_nba",
+      "title": "Knicks mock trade deadline: Four potential deals for reigning champions, including reunion with an old friend",
+      "summary": "Amid a disappointing title defense, the Knicks appear poised for a major shakeup at the deadline",
+      "author": "Sam Quinn",
+      "published_at": "2026-12-23T13:45:39.000Z",
+      "url": "https://www.cbssports.com/nba/news/knicks-mock-trade-deadline-2026-27/",
+      "image_url": "https://sportshub.cbsistatic.com/i/2026/12/22/6dcce6ae-cd83-422d-bf48-1cf4092b0e74/knicks-hartenstein-getty.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.cbssports.com/nba/news/knicks-mock-trade-deadline-2026-27/"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "1657a91d27e1a3292db5",
       "type": "social",
       "source": "Bluesky",
@@ -171,9 +209,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 1,
+        "replies": 2,
         "reposts": 0,
-        "likes": 2
+        "likes": 6
       },
       "team": "NYK",
       "presentation": {
@@ -208,7 +246,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -317,6 +355,27 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://sports.yahoo.com/nba/articles/preview-jazz-rink-knicks-msg-102500507.html"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "78762cf026d8b313c0e2",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "3-Point Barrage",
+      "summary": "Is Mike Brown’s scheme to blame for New York’s woes? Let’s dig into the tape to get answers.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-23T10:01:53.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/3-point-barrage",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!Goeq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F706c832e-74b8-4f41-b796-76301985745f_2548x1396.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/3-point-barrage"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1988,40 +2047,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "83b9bd8ee7770328777c",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:pu475gkwzjapusiz2rrpie3a/app.bsky.feed.post/3n5b7ypwojs2r",
-      "author": "Joe Flynn",
-      "handle": "chinajoeflynn.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:pu475gkwzjapusiz2rrpie3a/bafkreifqsm2wnjk7rzy6eycl356dsxn24xqjegnjepnf57trt5zrmfpawy",
-      "text": "In a way, the Knicks followed a natural progression as a playoff team: 2nd round in 2024, conference finals in 2025, NBA Finals and title in 2026. But they were never a dominant regular-season team, and I doubt anyone expected them to go on a 2010s Warriors run of excellence.",
-      "published_at": "2026-12-22T14:07:07.882Z",
-      "url": "https://bsky.app/profile/did:plc:pu475gkwzjapusiz2rrpie3a/post/3n5b7ypwojs2r",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:pu475gkwzjapusiz2rrpie3a/post/3n5b7ypwojs2r",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
       "id": "653cff704458a9ea3613",
       "type": "article",
       "source": "Hoops Rumors",
@@ -2105,6 +2130,27 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://basketball.realgm.com/wiretap/289054/Josh-Hart-Expects-Knicks-Trades-If-Current-Roster-Doesnt-Turn-It-Around"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "8ecd8a6628ff302bc915",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Undermanned, But Still Underwhelming",
+      "summary": "The Knicks don’t receive a “Get Out of Jail Free” card after this one.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-22T10:02:03.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/undermanned-but-still-underwhelming",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!4fqB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2135244405577498624.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/undermanned-but-still-underwhelming"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -2982,22 +3028,22 @@
       "image_checked_at": "2026-12-23T13:15:46.653Z"
     },
     {
-      "id": "fbc63aa138c1ba995df5",
+      "id": "f24881b0126d641a5dc8",
       "type": "article",
-      "source": "RealGM",
-      "source_key": "realgm",
-      "title": "Karlo Matkovic Receiving 'Good Amount' Of Trade Interest",
-      "summary": "New Orleans Pelicans center Karlo Matkovic is generating a \"good amount\" of trade interest from around the league, according to Marc Stein of The Stein Line. Matkovic is averaging 5.6 points and 3.5 rebounds in eight games this season. Yves Missi is also receiving interest for the Pelicans, with the Knicks reportedly looking into trading for the center. Missi is averaging 5.6 points and 7.8 rebounds on the year.",
-      "author": null,
-      "published_at": "2026-12-21T06:20:14.000Z",
-      "url": "https://basketball.realgm.com/wiretap/289033/Karlo-Matkovic-Receiving-Good-Amount-Of-Trade-Interest",
-      "image_url": "https://basketball.realgm.com/images/nba/4.2/wiretap/photos/2006/nba_neworleanspelicans.jpg",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Knicks Trade Primer Part II: Wingstop Edition",
+      "summary": "A newsletter I did not think I’d have to write this season.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-21T10:01:51.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/knicks-trade-primer-part-ii-wingstop",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!7r5m!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdeae7baf-da02-4140-9230-d95a3ccf208e_1530x1018.png",
       "team": "NYK",
       "presentation": {
         "open_mode": "drawer",
         "embed_attempt": true,
         "fallback": "external_browser",
-        "url": "https://basketball.realgm.com/wiretap/289033/Karlo-Matkovic-Receiving-Good-Amount-Of-Trade-Interest"
+        "url": "https://knicksfilmschool.substack.com/p/knicks-trade-primer-part-ii-wingstop"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -3364,6 +3410,27 @@
       "image_source": "source_feed"
     },
     {
+      "id": "eee11302dc7603581a13",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Breaking Point",
+      "summary": "Fan have had enough of the nonsense.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-19T10:00:29.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/breaking-point-ba0",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!xZ9w!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2134122867860094976.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/breaking-point-ba0"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "4dd11eb9ff4c65fa0705",
       "type": "article",
       "source": "Sports Illustrated",
@@ -3453,6 +3520,27 @@
       "image_checked_at": "2026-12-22T22:00:47.860Z"
     },
     {
+      "id": "eb4f14960598ae9211a9",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Friday Subscriber Chat",
+      "summary": "Plus, the Knicks face the Wiz in DC.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-18T10:01:57.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-c86",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-c86"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "00bcdb5fe82f57a9ccd3",
       "type": "article",
       "source": "Hoops Rumors",
@@ -3473,49 +3561,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-23T07:15:24.702Z"
-    },
-    {
-      "id": "4e2065455d8e9f0fd537",
-      "type": "article",
-      "source": "ESPN",
-      "source_key": "espn",
-      "title": "New York Knicks vs. New Orleans Pelicans: Game Highlights",
-      "summary": "New York Knicks vs. New Orleans Pelicans: Game Highlights",
-      "author": null,
-      "published_at": "2026-12-17T04:10:01.000Z",
-      "url": "https://www.espn.com/video/clip/_/id/50806042/game-highlights",
-      "image_url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1217/32bac24b-245b-4437-a321-abed9c37a52a/32bac24b-245b-4437-a321-abed9c37a52a.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.espn.com/video/clip/_/id/50806042/game-highlights"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "16ad34590b0ffcf0cdd2",
-      "type": "article",
-      "source": "Hoops Rumors",
-      "source_key": "hoops_rumors",
-      "title": "Knicks Notes: Bridges, Wings, Wiseman, Drummond, Kolek",
-      "summary": "The Knicks’ starting wings – OG Anunoby, Mikal Bridges, and Josh Hart – were a key reason why the team won a championship last season, but all three players have seen their production lag behind last year’s level so far this fall. Still, there have been some positive developments as of late. Bridges, for instance, […]",
-      "author": "Luke Adams",
-      "published_at": "2026-12-16T16:36:55.000Z",
-      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-bridges-wings-wiseman-drummond-kolek.html",
-      "image_url": "https://cdn.hoopsrumors.com/files/2026/10/Mikal-Bridges-900x600.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-bridges-wings-wiseman-drummond-kolek.html"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-23T13:30:24.137Z"
     }
   ],
   "clusters": [
