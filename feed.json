@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-23T12:15:48.981Z",
+  "generated_at": "2026-12-23T12:30:50.053Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 114,
+    "item_count": 116,
     "game_count": 0,
-    "refresh_duration_ms": 2970,
+    "refresh_duration_ms": 28477,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 2
+        "items": 3
       },
       {
         "source_key": "cbs_sports_nba",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -71,7 +72,7 @@
       {
         "source_key": "bluesky_knicks_feed",
         "ok": true,
-        "items": 28
+        "items": 29
       },
       {
         "source_key": "bluesky_courtside_knicks",
@@ -92,30 +93,70 @@
       }
     ],
     "images": {
-      "available": 107,
-      "missing": 7,
-      "article_pages_checked": 0
+      "available": 108,
+      "missing": 8,
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-23T12:15:48.981Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "81c917a4da88f96231d3",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:vq76kvbhxplwtmmbi5om6p3v/app.bsky.feed.post/3n5dkewmk4s2y",
+      "author": "Matt 🎙️🏀💙🧡",
+      "handle": "mattraytalk.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:vq76kvbhxplwtmmbi5om6p3v/bafkreifmzp37nn7mzdipc7c3aj2uqto7pzvgdqa4fpt47hzagx2rikdmom",
+      "text": "The Jazz are 4-11 on the road, but will the lifeless Knicks even show up?!",
+      "published_at": "2026-12-23T12:18:14.433Z",
+      "url": "https://bsky.app/profile/did:plc:vq76kvbhxplwtmmbi5om6p3v/post/3n5dkewmk4s2y",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:vq76kvbhxplwtmmbi5om6p3v/post/3n5dkewmk4s2y",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
+    {
+      "id": "f63f7c2097dc1c76ac3c",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "NBA power rankings: Are the Knicks descending into a mini-rebuild?",
+      "summary": "The New York Knicks have lost eight of their past 11 games. Has the championship window already closed?",
+      "author": null,
+      "published_at": "2026-12-23T12:13:54.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/nba-power-rankings-knicks-descending-121354051.html",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/07c4da8308e187632631d96739c99edeb661c35fe1715f48cc46664bca90ef69/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fe7fea36eaa3eca36b86ce8bc9ccae4b4.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/nba-power-rankings-knicks-descending-121354051.html"
+      },
+      "image_checked_at": "2026-12-23T12:30:49.775Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
     {
       "id": "8f068a7a545f751e2a92",
       "type": "article",
