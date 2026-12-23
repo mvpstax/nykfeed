@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-23T07:00:42.797Z",
+  "generated_at": "2026-12-23T07:15:24.754Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 110,
+    "item_count": 113,
     "game_count": 0,
-    "refresh_duration_ms": 3106,
+    "refresh_duration_ms": 4598,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,14 +28,14 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
-        "ok": false,
-        "items": 0,
-        "error": "fetch failed"
+        "ok": true,
+        "items": 15
       },
       {
         "source_key": "realgm",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 3
+        "items": 2
       },
       {
         "source_key": "cbs_sports_nba",
@@ -92,9 +92,9 @@
       }
     ],
     "images": {
-      "available": 104,
+      "available": 107,
       "missing": 6,
-      "article_pages_checked": 0
+      "article_pages_checked": 9
     },
     "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
@@ -204,6 +204,28 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
+    },
+    {
+      "id": "661bc0433ed8a21119da",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Bucks Rumors: Front Office, Herro, Jaquez, Rollins",
+      "summary": "After dismissing general manager Jon Horst on Tuesday, the Bucks don’t intend to name an individual executive as their interim general manager, according to reports from Jim Owczarski of The Milwaukee Journal Sentinel and Marc Stein of The Stein Line (Twitter link). As Owczarski and Stein explain, current executives like Milt Newton (assistant GM), Dave […]",
+      "author": "Luke Adams",
+      "published_at": "2026-12-23T02:32:32.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/bucks-rumors-front-office-herro-jaquez-rollins.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2023/10/Bucks-logo-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/bucks-rumors-front-office-herro-jaquez-rollins.html"
+      },
+      "image_checked_at": "2026-12-23T07:15:24.424Z",
+      "image_source": "og:image",
+      "image_status": "available"
     },
     {
       "id": "06e97c84850531713ccb",
@@ -353,6 +375,28 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-23T01:00:45.881Z"
+    },
+    {
+      "id": "6e45796481153dbc2f47",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Injury Notes: Warriors, Rockets, LeBron, Brunson, Blazers, Wolves",
+      "summary": "The Warriors have ruled out guard Stephen Curry (right elbow injury management), forward Draymond Green (left abdominal injury management), and center Al Horford (bilateral low back injury management) for Tuesday’s home game against Dallas, according to Anthony Slater of ESPN. As Slater observes, Tuesday’s game is the front end of a back-to-back, so he expects […]",
+      "author": "Luke Adams",
+      "published_at": "2026-12-23T00:16:20.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-warriors-rockets-lebron-brunson-blazers-wolves.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/10/Stephen-Curry-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/injury-notes-warriors-rockets-lebron-brunson-blazers-wolves.html"
+      },
+      "image_checked_at": "2026-12-23T07:15:24.424Z",
+      "image_source": "og:image",
+      "image_status": "available"
     },
     {
       "id": "a051102f6bff770e4d89",
@@ -895,27 +939,6 @@
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
-    },
-    {
-      "id": "b963d7b19909d13e0e10",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "It’s not all doom and gloom for the Knicks",
-      "summary": "Some harsh truths, some optimism, and a couple MCU references because why not?",
-      "author": null,
-      "published_at": "2026-12-22T20:30:00.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/not-doom-gloom-knicks-203000269.html",
-      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/1e4e31610db92bceed84a4f3fbedf0ee.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/not-doom-gloom-knicks-203000269.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "0762960c0e3457ad0250",
@@ -1744,6 +1767,28 @@
       "image_status": "not_provided"
     },
     {
+      "id": "653cff704458a9ea3613",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Josh Hart: ‘Trades Will Be Made’ If Knicks Don’t Start Winning",
+      "summary": "The core of the team that brought a long-awaited championship to New York may not get a chance to defend its title if the losing continues, writes Vincent Goodwill of ESPN. After the Knicks fell to 15-14 with a loss Monday at Cleveland, Josh Hart suggested that a shakeup could be coming soon. “I think […]",
+      "author": "Arthur Hill",
+      "published_at": "2026-12-22T14:00:23.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/josh-hart-trades-will-be-made-if-the-knicks-dont-start-winning.html",
+      "image_url": "https://www.hoopsrumors.com/files/2026/12/josh-hart-knicks-200x300.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/josh-hart-trades-will-be-made-if-the-knicks-dont-start-winning.html"
+      },
+      "image_status": "available",
+      "image_source": "source_feed",
+      "cluster_id": "cluster_19f8b8ac0cb5"
+    },
+    {
       "id": "6912dad8dc517bc8d314",
       "type": "social",
       "source": "Bluesky",
@@ -1856,7 +1901,7 @@
       },
       "image_status": "available",
       "image_source": "source_feed",
-      "cluster_id": "cluster_bcfed0271b25"
+      "cluster_id": "cluster_19f8b8ac0cb5"
     },
     {
       "id": "0a92397539da01b180e3",
@@ -1875,27 +1920,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://basketball.realgm.com/wiretap/289054/Josh-Hart-Expects-Knicks-Trades-If-Current-Roster-Doesnt-Turn-It-Around"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "8ecd8a6628ff302bc915",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Undermanned, But Still Underwhelming",
-      "summary": "The Knicks don’t receive a “Get Out of Jail Free” card after this one.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-22T10:02:03.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/undermanned-but-still-underwhelming",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!4fqB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2135244405577498624.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/undermanned-but-still-underwhelming"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1961,8 +1985,7 @@
         "url": "https://basketball.realgm.com/wiretap/289049/Josh-Hart-Says-Trades-Will-Happen-If-Knicks-Dont-Improve-Following-Loss-To-Cavs"
       },
       "image_status": "available",
-      "image_source": "source_feed",
-      "cluster_id": "cluster_bcfed0271b25"
+      "image_source": "source_feed"
     },
     {
       "id": "e1bd043c39cc29124932",
@@ -2189,6 +2212,28 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
+    },
+    {
+      "id": "162b08ffec0a4feb4794",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Knicks Notes: Brunson, Center Targets, Starters, Rings",
+      "summary": "Jalen Brunson recently received a cortisone shot in his sore left wrist, reports Stefan Bondy of The New York Post. The Knicks’ captain and star point guard, who underwent surgery on his shooting wrist in July after initially suffering a tendon injury during the conference finals, is out Monday due to wrist soreness and is […]",
+      "author": "Rory Maher",
+      "published_at": "2026-12-22T00:56:45.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-brunson-center-targets-starters-rings.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/12/Jalen-Brunson-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-brunson-center-targets-starters-rings.html"
+      },
+      "image_checked_at": "2026-12-23T07:15:24.425Z",
+      "image_source": "og:image",
+      "image_status": "available"
     },
     {
       "id": "4618ba769cc996af05a8",
@@ -2752,27 +2797,6 @@
       "image_checked_at": "2026-12-22T13:00:31.322Z"
     },
     {
-      "id": "f24881b0126d641a5dc8",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Knicks Trade Primer Part II: Wingstop Edition",
-      "summary": "A newsletter I did not think I’d have to write this season.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-21T10:01:51.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/knicks-trade-primer-part-ii-wingstop",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!7r5m!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdeae7baf-da02-4140-9230-d95a3ccf208e_1530x1018.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/knicks-trade-primer-part-ii-wingstop"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "fbc63aa138c1ba995df5",
       "type": "article",
       "source": "RealGM",
@@ -2899,6 +2923,28 @@
       "image_source": "source_feed"
     },
     {
+      "id": "e412ab64ba8ad407dcfb",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Atlantic Notes: Brunson, Celtics, Brown, Key",
+      "summary": "Jalen Brunson is still trying to shake off the lingering effects of the wrist surgery he underwent in the summer and is set to miss his first game of the season on Monday as he continues to work through the pain. The continued discomfort has likely been one of the factors in a slow start […]",
+      "author": "Eli Cohen",
+      "published_at": "2026-12-21T00:59:34.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-brunson-celtics-trade-outlook-brown-key.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/11/Jalen-Brunson-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-brunson-celtics-trade-outlook-brown-key.html"
+      },
+      "image_checked_at": "2026-12-23T07:15:24.476Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
       "id": "9ab5ffdee2e7fa101c82",
       "type": "social",
       "source": "Bluesky",
@@ -2990,6 +3036,28 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-22T22:00:47.697Z"
+    },
+    {
+      "id": "e68dbeb13ec5c26e1fcd",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Trade Rumors: H. Jones, Pelicans, J. Smith, Reid, Knicks",
+      "summary": "Pelicans forward/guard Herbert Jones has popped up in several trade rumors already this season, with Brett Siegel of ClutchPoints reporting last week that the former All-Defensive wing has made it clear he prefers a change of scenery. Siegel reiterated on Friday’s Clutch Scoops podcast that Jones is expected to be dealt prior to the February […]",
+      "author": "Rory Maher",
+      "published_at": "2026-12-20T16:04:17.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-h-jones-pelicans-j-smith-reid-knicks.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/10/Herbert-Jones-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-h-jones-pelicans-j-smith-reid-knicks.html"
+      },
+      "image_checked_at": "2026-12-23T07:15:24.652Z",
+      "image_source": "og:image",
+      "image_status": "available"
     },
     {
       "id": "a3901919e74e733ce93d",
@@ -3103,6 +3171,28 @@
       "image_checked_at": "2026-12-22T22:00:47.779Z"
     },
     {
+      "id": "18eda7a12e8956e4d249",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "New York Notes: Brown, Knicks, McBride, Nets, Murphy",
+      "summary": "Head coach Mike Brown called out his starters on Friday after the Knicks lost to Washington, 108-105, even though Anthony Davis didn’t suit up. New York has lost seven of its past 10 games. “Our starting five has to do a better job of trying to put their foot on somebody’s neck and maintain it,” […]",
+      "author": "Dana Gauruder",
+      "published_at": "2026-12-19T15:50:49.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/new-york-notes-brown-knicks-trade-targets-mcbride-nets-trade-targets-murphy.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/09/Miles-McBride-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/new-york-notes-brown-knicks-trade-targets-mcbride-nets-trade-targets-murphy.html"
+      },
+      "image_checked_at": "2026-12-23T07:15:24.654Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
       "id": "702d1bbc01dd38aa8487",
       "type": "article",
       "source": "ESPN",
@@ -3119,27 +3209,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.espn.com/nba/story/_/id/50825105/knicks-wade-too-many-dry-spells-loss-wizards"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "eee11302dc7603581a13",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Breaking Point",
-      "summary": "Fan have had enough of the nonsense.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-19T10:00:29.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/breaking-point-ba0",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!xZ9w!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2134122867860094976.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/breaking-point-ba0"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -3189,6 +3258,28 @@
       "image_source": "source_feed"
     },
     {
+      "id": "bf09cc80928259318bde",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Knicks Notes: Diawara, Shamet, Drummond, Wiseman, Defense",
+      "summary": "Knicks forward Mohamed Diawara will be reevaluated in one week after straining his left calf, the team announced today (Twitter link via Fred Katz of The Athletic). The injury occurred in the second quarter of Monday’s win in Houston. Based on today’s update, Diawara will miss at least the next three games as a result […]",
+      "author": "Rory Maher",
+      "published_at": "2026-12-19T00:03:53.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-diawara-shamet-drummond-wiseman-defense.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/12/Mohamed-Diawara-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-diawara-shamet-drummond-wiseman-defense.html"
+      },
+      "image_checked_at": "2026-12-23T07:15:24.681Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
       "id": "5b93c4d0217d853080d1",
       "type": "article",
       "source": "Sports Illustrated",
@@ -3235,46 +3326,26 @@
       "image_checked_at": "2026-12-22T22:00:47.911Z"
     },
     {
-      "id": "eb4f14960598ae9211a9",
+      "id": "00bcdb5fe82f57a9ccd3",
       "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Friday Subscriber Chat",
-      "summary": "Plus, the Knicks face the Wiz in DC.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-18T10:01:57.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-c86",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Injury Notes: Clarkson, Reed, Green, Gillespie, Kennard, Caruso, Murray",
+      "summary": "Jordan Clarkson, who is dealing with plantar fasciitis, still hasn’t progressed to basketball activities and will be reevaluated in one week, according to Stefan Bondy of the New York Post. The Knicks reserve guard hasn’t played since Nov. 17, a stretch of 15 games. Clarkson is on a veteran’s minimum contract and will be a […]",
+      "author": "Dana Gauruder",
+      "published_at": "2026-12-18T04:45:58.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-clarkson-reed-green-gillespie-kennard-caruso-murray.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/03/Jordan-Clarkson-900x600.jpg",
       "team": "NYK",
       "presentation": {
         "open_mode": "drawer",
         "embed_attempt": true,
         "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-c86"
+        "url": "https://www.hoopsrumors.com/2026/12/injury-notes-clarkson-reed-green-gillespie-kennard-caruso-murray.html"
       },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "2103c2418508c7694152",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Escape from New Orleans",
-      "summary": "After a deeply unserious second half had them on the ropes, the Knicks were rescued by the welcome return of Captain Clutch.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-17T10:00:39.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/escape-from-new-orleans",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!APEN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHZtmY19XwAA6bRZ.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/escape-from-new-orleans"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
+      "image_checked_at": "2026-12-23T07:15:24.702Z",
+      "image_source": "og:image",
+      "image_status": "available"
     },
     {
       "id": "4e2065455d8e9f0fd537",
@@ -3298,38 +3369,39 @@
       "image_source": "source_feed"
     },
     {
-      "id": "41096a3ac189c3fa7f7c",
+      "id": "16ad34590b0ffcf0cdd2",
       "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Knicks Trade Season Primer",
-      "summary": "Let’s set up the next 2 months",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-16T10:02:21.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/knicks-trade-season-primer",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!jz5L!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcf1c00fd-dbb8-4b16-9da2-74dc23aa1d4b_1304x1086.png",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Knicks Notes: Bridges, Wings, Wiseman, Drummond, Kolek",
+      "summary": "The Knicks’ starting wings – OG Anunoby, Mikal Bridges, and Josh Hart – were a key reason why the team won a championship last season, but all three players have seen their production lag behind last year’s level so far this fall. Still, there have been some positive developments as of late. Bridges, for instance, […]",
+      "author": "Luke Adams",
+      "published_at": "2026-12-16T16:36:55.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-bridges-wings-wiseman-drummond-kolek.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/10/Mikal-Bridges-900x600.jpg",
       "team": "NYK",
       "presentation": {
         "open_mode": "drawer",
         "embed_attempt": true,
         "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/knicks-trade-season-primer"
+        "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-bridges-wings-wiseman-drummond-kolek.html"
       },
-      "image_status": "available",
-      "image_source": "source_feed"
+      "image_checked_at": "2026-12-23T07:15:24.703Z",
+      "image_source": "og:image",
+      "image_status": "available"
     }
   ],
   "clusters": [
     {
-      "id": "cluster_bcfed0271b25",
-      "lead_item_id": "4c47b69b0f3ebb496992",
+      "id": "cluster_19f8b8ac0cb5",
+      "lead_item_id": "653cff704458a9ea3613",
       "item_ids": [
-        "4c47b69b0f3ebb496992",
-        "d2017d9f5dc0f5fb4c3b"
+        "653cff704458a9ea3613",
+        "4c47b69b0f3ebb496992"
       ],
       "source_count": 2,
-      "updated_at": "2026-12-22T12:58:59.000Z",
-      "title": "Josh Hart warns 'trades will be made' if Knicks don't improve",
+      "updated_at": "2026-12-22T14:00:23.000Z",
+      "title": "Josh Hart: ‘Trades Will Be Made’ If Knicks Don’t Start Winning",
       "event_type": "trade",
       "entities": [
         "josh hart"
