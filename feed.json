@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-23T21:01:03.257Z",
+  "generated_at": "2026-12-23T21:15:47.070Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 115,
     "game_count": 0,
-    "refresh_duration_ms": 7506,
+    "refresh_duration_ms": 29437,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -94,28 +95,47 @@
     "images": {
       "available": 105,
       "missing": 10,
-      "article_pages_checked": 0
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-23T21:01:03.257Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "c877b686621d21c543b4",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_courtside_knicks",
+      "source_feed": "Bluesky · Courtside Knicks",
+      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n5ehvnophu2y",
+      "author": "Courtside Knicks",
+      "handle": "courtsideknicks.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
+      "text": "Mike Brown's defense is hurting the Knicks. Josh Hart collapsed to help on Jalen Green, leaving Trendon Watford wide open for a corner three because of the paint-first scheme. via New York Post",
+      "published_at": "2026-12-23T21:06:33.814Z",
+      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5ehvnophu2y",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreihifgj2kg5gvrmiddxim5a4jtozqusvxxikqcbhlhfuw4hxuhr2fq",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5ehvnophu2y",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "6a0b0a4815d78a3871b4",
       "type": "social",
@@ -173,7 +193,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 1,
-        "likes": 4
+        "likes": 5
       },
       "team": "NYK",
       "presentation": {
@@ -475,7 +495,7 @@
       "engagement": {
         "replies": 4,
         "reposts": 0,
-        "likes": 8
+        "likes": 9
       },
       "team": "NYK",
       "presentation": {
@@ -909,7 +929,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 0,
-        "likes": 2
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -996,7 +1016,7 @@
       "uri": "at://did:plc:4kxaujevio7kizmcshgxvseq/app.bsky.feed.post/3n5dbdi2b3c2x",
       "author": "KingFitch Channel 1🤴🏿🏀💙🗽🌁🇺🇸🦺",
       "handle": "kingfitch1990.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:4kxaujevio7kizmcshgxvseq/bafkreiadoy3uzrm4sqrhzwet2iaqt5wzs6y57elw3kidbyg3y2okhvoh4a",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:4kxaujevio7kizmcshgxvseq/bafkreifaaonwiw7xliwqkkkzirzaj7ggh62iu25l25lqvpzf7bjnu2zrte",
       "text": "BEEN THE GREATEST, NEVER FAKED IT. WALMART FITCH IN THIS CALIFORNIA MIX AS I CRAVED IT. NEW YORK BRED ✨️ AND SOMEWHAT WELL FED AS I GRADED.. GRADED IN AND OUT OF THE MATRIX.. LAKERS AND KNICKS ARE BOTH MY HOOPS TEAMS AS I PLAYED IT.. ▶️ I AM VERY WITTY BUT ALWAYS GRITTY AS THE GROUND'S PAVEMENT.",
       "published_at": "2026-12-23T09:36:21.929Z",
       "url": "https://bsky.app/profile/did:plc:4kxaujevio7kizmcshgxvseq/post/3n5dbdi2b3c2x",
@@ -1751,9 +1771,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-could-turn-to-the-g-league-and-omer-yurtseven-for-help-at-center-01ma8jv3qab2",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-23T21:15:46.675Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-22T21:00:42.581Z"
+      "image_status": "available"
     },
     {
       "id": "0cca8a54a9bafd7938d0",
@@ -1871,7 +1891,7 @@
       "uri": "at://did:plc:4kxaujevio7kizmcshgxvseq/app.bsky.feed.post/3n5buahtuek2y",
       "author": "KingFitch Channel 1🤴🏿🏀💙🗽🌁🇺🇸🦺",
       "handle": "kingfitch1990.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:4kxaujevio7kizmcshgxvseq/bafkreiadoy3uzrm4sqrhzwet2iaqt5wzs6y57elw3kidbyg3y2okhvoh4a",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:4kxaujevio7kizmcshgxvseq/bafkreifaaonwiw7xliwqkkkzirzaj7ggh62iu25l25lqvpzf7bjnu2zrte",
       "text": "I think James Dolan killed the vibe in the Knicks locker room and things haven’t been the same since lol... \n\n- Maxxthevillain on Threads.\n\n#Knicks",
       "published_at": "2026-12-22T20:09:22.673Z",
       "url": "https://bsky.app/profile/did:plc:4kxaujevio7kizmcshgxvseq/post/3n5buahtuek2y",
@@ -3136,41 +3156,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://basketball.realgm.com/wiretap/289037/Bucks-Lillard-Turner-Trent-Moves-Followed-Five-Minute-Giannis-Antetokounmpo-Meeting"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "f9de10706018daa15ae1",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_courtside_knicks",
-      "source_feed": "Bluesky · Courtside Knicks",
-      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n56sozuvd62r",
-      "author": "Courtside Knicks",
-      "handle": "courtsideknicks.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
-      "text": "Knicks rule out Jalen Brunson, Landry Shamet, Miles McBride, Jordan Clarkson, and Mohamed Diawara for Cleveland. via Yahoo Sports",
-      "published_at": "2026-12-21T15:03:44.447Z",
-      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n56sozuvd62r",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreihig6dsmtoeav4a6bthcjx5xtvryvsmdflxsnzvddsu3cvev7twhi",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n56sozuvd62r",
-        "render_mode": "native_social_card"
       },
       "image_status": "available",
       "image_source": "source_feed"
