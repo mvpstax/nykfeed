@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-23T17:46:17.250Z",
+  "generated_at": "2026-12-23T18:00:31.306Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 118,
+    "item_count": 117,
     "game_count": 0,
-    "refresh_duration_ms": 29086,
+    "refresh_duration_ms": 4453,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 6
+        "items": 5
       },
       {
         "source_key": "cbs_sports_nba",
@@ -59,9 +59,8 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": false,
-        "items": 0,
-        "error": "This operation was aborted"
+        "ok": true,
+        "items": 1
       },
       {
         "source_key": "official_knicks_articles",
@@ -93,30 +92,37 @@
       }
     ],
     "images": {
-      "available": 109,
+      "available": 108,
       "missing": 9,
       "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-23T17:46:17.250Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "d40e8759c11b46733b00",
+      "type": "article",
+      "source": "Sports Illustrated",
+      "source_key": "sports_illustrated_knicks",
+      "title": "Tyler Kolek Is Making It Increasingly Difficult for the Knicks to Justify His Limited Role",
+      "summary": "Tyler Kolek is making a strong case to become the Knicks' full-time backup PG. His impact on the offense and teammates could force Mike Brown to rethink things.",
+      "author": "Kento Kato",
+      "published_at": "2026-12-23T18:00:02.000Z",
+      "url": "https://www.si.com/nba/knicks/onsi/tyler-kolek-making-it-increasingly-difficult-knicks-justify-limited-role-01maha7sv0g4",
+      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_283,y_261,w_3864,h_2173/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01mahrrdzabqajvnc5qx.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://www.si.com/nba/knicks/onsi/tyler-kolek-making-it-increasingly-difficult-knicks-justify-limited-role-01maha7sv0g4",
+        "render_mode": "article_preview"
+      },
+      "image_checked_at": "2026-12-23T18:00:30.989Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
     {
       "id": "e91a21e361d3972b6abb",
       "type": "social",
@@ -172,7 +178,7 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 2,
+        "replies": 3,
         "reposts": 0,
         "likes": 7
       },
@@ -301,7 +307,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 1,
-        "likes": 4
+        "likes": 5
       },
       "team": "NYK",
       "presentation": {
@@ -336,7 +342,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -370,7 +376,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 2
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -738,9 +744,9 @@
         "fallback": "external_browser",
         "url": "https://sports.yahoo.com/fantasy/articles/nba-christmas-day-fantasy-basketball-091600171.html"
       },
-      "image_checked_at": "2026-12-23T17:45:51.441Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-23T17:45:51.441Z"
     },
     {
       "id": "ec28bffbe3d074aeedd3",
@@ -921,27 +927,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n5civqtg3o2n",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "aeb4dc823aeeb0dae08b",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Jalen Brunson’s Knicks injury absence might not be a long one",
-      "summary": "As The Post reported, Brunson received a cortisone injection to ease the discomfort in his surgically repaired wrist.",
-      "author": null,
-      "published_at": "2026-12-23T02:16:38.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/jalen-brunson-knicks-injury-absence-021638019.html",
-      "image_url": "https://media.zenfs.com/en/ny_post_sports_articles_389/5912185d192e8fee6fd294fa9a089afa.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/jalen-brunson-knicks-injury-absence-021638019.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1604,7 +1589,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 0,
-        "likes": 1
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -3381,29 +3366,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "a4f8afb38f9c8520a4ce",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "Possibility of a Huge Knicks Trade Shakeup Just Became Very Real",
-      "summary": "The Knicks have reportedly made nearly everyone available for trade except Jalen Brunson and Karl-Anthony Towns, signaling growing frustration with their disappointing season.",
-      "author": "Kento Kato",
-      "published_at": "2026-12-19T19:00:00.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/possibility-huge-knicks-trade-shakeup-just-became-very-real-01ma7edtzzaa",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_3421,h_1924/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01ma7gygdjresv1q94bv.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/possibility-huge-knicks-trade-shakeup-just-became-very-real-01ma7edtzzaa",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-22T22:00:47.779Z"
     },
     {
       "id": "18eda7a12e8956e4d249",
