@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ready",
-  "generated_at": "2026-12-23T22:07:05.014Z",
+  "generated_at": "2026-12-24T01:23:20.788Z",
   "source": "ESPN; Highlightly when reported",
   "game": {
     "id": "espn:401910178",
@@ -67,16 +67,32 @@
         }
       },
       "lineup": {
-        "status": "estimated",
-        "source": "Estimate from ESPN game logs",
-        "method": "Estimated from starts and minutes in 3 recent games. Out and doubtful players excluded. Not a reported lineup.",
+        "status": "reported",
+        "source": "ESPN",
+        "method": "Starters marked by the data provider. Check availability for late changes.",
         "players": [
           {
-            "id": "4873138",
-            "name": "Ace Bailey",
-            "position": "G",
-            "jersey": "19",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4873138.png",
+            "id": "4066336",
+            "name": "Lauri Markkanen",
+            "position": "F",
+            "jersey": "23",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4066336.png",
+            "availability": null
+          },
+          {
+            "id": "4277961",
+            "name": "Jaren Jackson Jr.",
+            "position": "F",
+            "jersey": "20",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4277961.png",
+            "availability": null
+          },
+          {
+            "id": "5105839",
+            "name": "Brice Sensabaugh",
+            "position": "F",
+            "jersey": "28",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/5105839.png",
             "availability": null
           },
           {
@@ -88,27 +104,11 @@
             "availability": null
           },
           {
-            "id": "4066336",
-            "name": "Lauri Markkanen",
-            "position": "F",
-            "jersey": "23",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4066336.png",
-            "availability": null
-          },
-          {
-            "id": "3102530",
-            "name": "Jusuf Nurkic",
-            "position": "C",
-            "jersey": "30",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3102530.png",
-            "availability": null
-          },
-          {
-            "id": "4277961",
-            "name": "Jaren Jackson Jr.",
-            "position": "F",
-            "jersey": "20",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4277961.png",
+            "id": "4873138",
+            "name": "Ace Bailey",
+            "position": "G",
+            "jersey": "19",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4873138.png",
             "availability": null
           }
         ]
@@ -225,24 +225,24 @@
         }
       },
       "lineup": {
-        "status": "estimated",
-        "source": "Estimate from ESPN game logs",
-        "method": "Estimated from starts and minutes in 3 recent games. Out and doubtful players excluded. Not a reported lineup.",
+        "status": "reported",
+        "source": "ESPN",
+        "method": "Starters marked by the data provider. Check availability for late changes.",
         "players": [
+          {
+            "id": "3934719",
+            "name": "OG Anunoby",
+            "position": "F",
+            "jersey": "8",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3934719.png",
+            "availability": null
+          },
           {
             "id": "3136195",
             "name": "Karl-Anthony Towns",
             "position": "C",
             "jersey": "32",
             "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3136195.png",
-            "availability": null
-          },
-          {
-            "id": "3147657",
-            "name": "Mikal Bridges",
-            "position": "G",
-            "jersey": "25",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3147657.png",
             "availability": null
           },
           {
@@ -254,11 +254,11 @@
             "availability": null
           },
           {
-            "id": "3934719",
-            "name": "OG Anunoby",
-            "position": "F",
-            "jersey": "8",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3934719.png",
+            "id": "3147657",
+            "name": "Mikal Bridges",
+            "position": "G",
+            "jersey": "25",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3147657.png",
             "availability": null
           },
           {
@@ -267,7 +267,7 @@
             "position": "G",
             "jersey": "11",
             "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3934672.png",
-            "availability": "Day-To-Day"
+            "availability": null
           }
         ]
       },
@@ -293,16 +293,6 @@
             "status": "Out",
             "detail": "Calf · Leg",
             "reported_at": "2026-12-22T22:18Z"
-          },
-          {
-            "id": "3934672",
-            "name": "Jalen Brunson",
-            "position": "G",
-            "jersey": "11",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3934672.png",
-            "status": "Day-To-Day",
-            "detail": "Wrist · Arm",
-            "reported_at": "2026-12-22T22:11Z"
           },
           {
             "id": "5289900",
