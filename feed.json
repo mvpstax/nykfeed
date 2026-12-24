@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-24T16:23:30.206Z",
+  "generated_at": "2026-12-24T16:30:25.442Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 111,
+    "item_count": 110,
     "game_count": 0,
-    "refresh_duration_ms": 20325,
+    "refresh_duration_ms": 5507,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -71,7 +71,7 @@
       {
         "source_key": "bluesky_knicks_feed",
         "ok": true,
-        "items": 24
+        "items": 23
       },
       {
         "source_key": "bluesky_courtside_knicks",
@@ -92,30 +92,90 @@
       }
     ],
     "images": {
-      "available": 99,
-      "missing": 12,
-      "article_pages_checked": 0
+      "available": 97,
+      "missing": 13,
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-24T16:23:30.206Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "9cd545cfbdb9f7e21046",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:5snsqcpdjobpqhme4re2jse3/app.bsky.feed.post/3n5git7ybgk2c",
+      "author": "Strictly 4 My Navigators",
+      "handle": "lizzslockeroom.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5snsqcpdjobpqhme4re2jse3/bafkreih72kgdxkajr4o6etlqm4d25vnlwzlqnnlpz5pvop3ucbya7gx3hi",
+      "text": "Le sigh.... I'm still watching the game tomorrow though #KnicksSky",
+      "published_at": "2026-12-24T16:28:25.754Z",
+      "url": "https://bsky.app/profile/did:plc:5snsqcpdjobpqhme4re2jse3/post/3n5git7ybgk2c",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:5snsqcpdjobpqhme4re2jse3/post/3n5git7ybgk2c",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
+    {
+      "id": "4c6bd9a353f1112f3ad8",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "Vincent Goodwill: 'The vibes have been bad' for Knicks",
+      "summary": "Vincent Goodwill: 'The vibes have been bad' for Knicks",
+      "author": null,
+      "published_at": "2026-12-24T16:25:41.000Z",
+      "url": "https://www.espn.com/video/clip/_/id/50873371/vibes-bad-knicks",
+      "image_url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/ss_20261224_100710537_3805461/ss_20261224_100710537_3805461.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.espn.com/video/clip/_/id/50873371/vibes-bad-knicks"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "387c88248f73ceb70287",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "Josh Hart calls for Knicks to reflect as New York falls to .500",
+      "summary": "The Knicks are 15-15 and at square one in myriad ways ahead of a rematch with the league-leading Spurs on Christmas Day.",
+      "author": "Vincent Goodwill",
+      "published_at": "2026-12-24T16:24:02.000Z",
+      "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500",
+      "image_url": "https://a.espncdn.com/photo/2026/1224/r1763870_2_600x400_3-2.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "f24d7756b2c44e459a3a",
       "type": "social",
@@ -141,7 +201,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -179,7 +239,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 1
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -228,27 +288,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "4c6bd9a353f1112f3ad8",
-      "type": "article",
-      "source": "ESPN",
-      "source_key": "espn",
-      "title": "Vincent Goodwill: 'The vibes have been bad' for Knicks",
-      "summary": "Vincent Goodwill: 'The vibes have been bad' for Knicks",
-      "author": null,
-      "published_at": "2026-12-24T15:18:37.000Z",
-      "url": "https://www.espn.com/video/clip/_/id/50873371/vibes-bad-knicks",
-      "image_url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/ss_20261224_100710537_3805461/ss_20261224_100710537_3805461.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.espn.com/video/clip/_/id/50873371/vibes-bad-knicks"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "9372ed76c6fe6f73a4b9",
       "type": "social",
       "source": "Bluesky",
@@ -269,8 +308,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 1,
-        "reposts": 0,
-        "likes": 12
+        "reposts": 1,
+        "likes": 14
       },
       "team": "NYK",
       "presentation": {
@@ -434,7 +473,7 @@
       "engagement": {
         "replies": 3,
         "reposts": 0,
-        "likes": 19
+        "likes": 20
       },
       "team": "NYK",
       "presentation": {
@@ -661,27 +700,6 @@
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
-    },
-    {
-      "id": "387c88248f73ceb70287",
-      "type": "article",
-      "source": "ESPN",
-      "source_key": "espn",
-      "title": "Josh Hart calls for Knicks to reflect as New York falls to .500",
-      "summary": "The Knicks are 15-15 and at square one in myriad ways ahead of a rematch with the league-leading Spurs on Christmas Day.",
-      "author": "Vincent Goodwill",
-      "published_at": "2026-12-24T08:08:43.000Z",
-      "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500",
-      "image_url": "https://a.espncdn.com/photo/2026/1224/r1763870_2_600x400_3-2.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "20b5ab794025ca3251be",
@@ -1259,41 +1277,6 @@
       "image_status": "not_provided"
     },
     {
-      "id": "a231b8f49bace4929f78",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:ck7aajho5ziqo6lrs64rm4oc/app.bsky.feed.post/3n5f4zuqrie2v",
-      "author": "New York Post ",
-      "handle": "nypost.com",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreidiskj7ofw6y7wdvzqtkt4woyd35sgapyfxkl53nmd7okjbsfcdpm",
-      "text": "Knicks crushed by lowly Jazz to fall to .500 as ugly free fall continues",
-      "published_at": "2026-12-24T03:24:44.161Z",
-      "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n5f4zuqrie2v",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreighxm42ukqqxf7iew2n5zoash65jy2rd4vvnhy7rbgt4446ubdwni",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n5f4zuqrie2v",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "258c706b6015ab923572",
       "type": "article",
       "source": "ESPN",
@@ -1331,41 +1314,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.espn.com/video/clip/_/id/50870700/game-highlights"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "71efbb18195ce1c23f25",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:zboiz63swilxlltwv3i6yyro/app.bsky.feed.post/3n5f46w463s26",
-      "author": "Posting and Toasting",
-      "handle": "postingandtoasting.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:zboiz63swilxlltwv3i6yyro/bafkreieyhtesn35kzprlelnytk23ujr5d3qlww2fjxif37yu2t6d4wiv2a",
-      "text": "Jazz 127, Knicks 114: “Sooooo should we start panicking now?”",
-      "published_at": "2026-12-24T03:09:39.667Z",
-      "url": "https://bsky.app/profile/did:plc:zboiz63swilxlltwv3i6yyro/post/3n5f46w463s26",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zboiz63swilxlltwv3i6yyro/bafkreicnxt7xubvder7lv4lnxlzwdpcujtyhqewhfxm3p4kkldbqk4vvsi",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 2,
-        "reposts": 0,
-        "likes": 2
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:zboiz63swilxlltwv3i6yyro/post/3n5f46w463s26",
-        "render_mode": "native_social_card"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -2607,9 +2555,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/1-winner-2-losers-from-knicks-loss-vs-cavaliers-01maf3943s02",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-24T16:30:24.986Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-23T16:30:22.355Z"
+      "image_status": "available"
     },
     {
       "id": "199c013cd15740de8e4b",
