@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-24T12:01:28.218Z",
+  "generated_at": "2026-12-24T12:15:21.142Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 116,
+    "item_count": 111,
     "game_count": 0,
-    "refresh_duration_ms": 16511,
+    "refresh_duration_ms": 2425,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,8 +28,9 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -91,47 +92,31 @@
       }
     ],
     "images": {
-      "available": 99,
+      "available": 94,
       "missing": 17,
-      "article_pages_checked": 1
+      "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-24T12:01:28.218Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
     {
-      "id": "00ff979d8810e165baaf",
+      "id": "346ab9f3ad26c4aa9fd9",
       "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Holiday Blues",
-      "summary": "The Knicks reached a new rock bottom. How long until they reach a new one is anyone’s guess.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-24T10:01:55.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/holiday-blues",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!-lnn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2135919390201688064.jpg",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "NBA on Christmas day: Key storylines, bold predictions, fantasy stats and more",
+      "summary": "Here's everything you need to know about the five key NBA matchups on Christmas day, starting with Spurs-Knicks and ending with Nuggets-Warriors.",
+      "author": "NBA Insiders",
+      "published_at": "2026-12-24T11:52:11.000Z",
+      "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
+      "image_url": "https://a.espncdn.com/photo/2026/1223/nba_christmas_day_preview_new_16x9_576x324.jpg",
       "team": "NYK",
       "presentation": {
         "open_mode": "drawer",
         "embed_attempt": true,
         "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/holiday-blues"
+        "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1791,30 +1776,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/3-best-gifts-knicks-have-been-given-so-far-this-season-01ma638rn3hn",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-24T12:00:45.717Z",
-      "image_source": "og:image",
-      "image_status": "available"
-    },
-    {
-      "id": "78762cf026d8b313c0e2",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "3-Point Barrage",
-      "summary": "Is Mike Brown’s scheme to blame for New York’s woes? Let’s dig into the tape to get answers.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-23T10:01:53.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/3-point-barrage",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!Goeq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F706c832e-74b8-4f41-b796-76301985745f_2548x1396.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/3-point-barrage"
-      },
       "image_status": "available",
-      "image_source": "source_feed"
+      "image_source": "og:image",
+      "image_checked_at": "2026-12-24T12:00:45.717Z"
     },
     {
       "id": "3846516a5daa77330205",
@@ -2648,27 +2612,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "8ecd8a6628ff302bc915",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Undermanned, But Still Underwhelming",
-      "summary": "The Knicks don’t receive a “Get Out of Jail Free” card after this one.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-22T10:02:03.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/undermanned-but-still-underwhelming",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!4fqB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2135244405577498624.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/undermanned-but-still-underwhelming"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "95c4137439015befe96b",
       "type": "article",
       "source": "RealGM",
@@ -3142,27 +3085,6 @@
       "image_checked_at": "2026-12-23T13:15:46.653Z"
     },
     {
-      "id": "f24881b0126d641a5dc8",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Knicks Trade Primer Part II: Wingstop Edition",
-      "summary": "A newsletter I did not think I’d have to write this season.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-21T10:01:51.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/knicks-trade-primer-part-ii-wingstop",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!7r5m!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdeae7baf-da02-4140-9230-d95a3ccf208e_1530x1018.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/knicks-trade-primer-part-ii-wingstop"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "e412ab64ba8ad407dcfb",
       "type": "article",
       "source": "Hoops Rumors",
@@ -3292,27 +3214,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "eee11302dc7603581a13",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Breaking Point",
-      "summary": "Fan have had enough of the nonsense.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-19T10:00:29.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/breaking-point-ba0",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!xZ9w!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2134122867860094976.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/breaking-point-ba0"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "030a473eb5ba33137796",
       "type": "article",
       "source": "ESPN",
@@ -3354,27 +3255,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-24T07:30:25.823Z"
-    },
-    {
-      "id": "eb4f14960598ae9211a9",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Friday Subscriber Chat",
-      "summary": "Plus, the Knicks face the Wiz in DC.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-18T10:01:57.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-c86",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-c86"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "00bcdb5fe82f57a9ccd3",
