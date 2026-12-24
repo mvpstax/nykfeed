@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-24T18:30:49.167Z",
+  "generated_at": "2026-12-24T18:45:47.781Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 109,
     "game_count": 0,
-    "refresh_duration_ms": 3103,
+    "refresh_duration_ms": 29503,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,30 +93,52 @@
       }
     ],
     "images": {
-      "available": 96,
-      "missing": 13,
-      "article_pages_checked": 0
+      "available": 97,
+      "missing": 12,
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-24T18:30:49.167Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "2cd5d4ef0a8be24d2f0f",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:wcthfe6ptjk4im6m6k7ouh4k/app.bsky.feed.post/3n5gpogiwqp2p",
+      "author": "Knicks Film School",
+      "handle": "knickfilmskool.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:wcthfe6ptjk4im6m6k7ouh4k/bafkreiaua7de7rkwqcwzge56kmoxfdzuu47lfisptlzntxq3td4u4ek4ki",
+      "text": "“I don't think that team, that version of that team, is ever coming back. Not as currently constituted.”\n\n@JCMacriNBA wonders if it's time to accept that the Knicks we fell in love with last spring aren't coming back.",
+      "published_at": "2026-12-24T18:31:00.991Z",
+      "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n5gpogiwqp2p",
+      "image_url": "https://video.bsky.app/watch/did%3Aplc%3Awcthfe6ptjk4im6m6k7ouh4k/bafkreihqh37zxxhxf24hax732yvk5qckwnbcjhz4zaklw2hanp6l555ope/thumbnail.jpg",
+      "video_url": "https://video.bsky.app/watch/did%3Aplc%3Awcthfe6ptjk4im6m6k7ouh4k/bafkreihqh37zxxhxf24hax732yvk5qckwnbcjhz4zaklw2hanp6l555ope/playlist.m3u8",
+      "video_type": "application/vnd.apple.mpegurl",
+      "video_poster_url": "https://video.bsky.app/watch/did%3Aplc%3Awcthfe6ptjk4im6m6k7ouh4k/bafkreihqh37zxxhxf24hax732yvk5qckwnbcjhz4zaklw2hanp6l555ope/thumbnail.jpg",
+      "video_alt": null,
+      "video_aspect_ratio": {
+        "height": 1920,
+        "width": 1080
+      },
+      "engagement": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n5gpogiwqp2p",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "f2fc604ec13099b4539a",
       "type": "social",
@@ -243,9 +266,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 0,
+        "replies": 1,
         "reposts": 0,
-        "likes": 2
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -303,7 +326,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 0,
-        "likes": 4
+        "likes": 5
       },
       "team": "NYK",
       "presentation": {
@@ -767,7 +790,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 1,
-        "likes": 9
+        "likes": 11
       },
       "team": "NYK",
       "presentation": {
@@ -1364,40 +1387,6 @@
         "embed_attempt": false,
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:rtnawvgru7pkebpfifmfqhde/post/3n5f6g5f3k22g",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
-      "id": "6fd44e7bb3dc6f265b10",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:rtnawvgru7pkebpfifmfqhde/app.bsky.feed.post/3n5f5s3kozk2g",
-      "author": "Mo Spade",
-      "handle": "mospade.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:rtnawvgru7pkebpfifmfqhde/bafkreiee6v7hjymx2upd4ajvt5wxli2ms2pluz3oixfcdywygix2r3biwy",
-      "text": "Scary to think in an alternative universe where the Knicks didn’t win the title and started out like this, what moves would have  already been made . Fortunately we’ll never know",
-      "published_at": "2026-12-24T03:38:16.663Z",
-      "url": "https://bsky.app/profile/did:plc:rtnawvgru7pkebpfifmfqhde/post/3n5f5s3kozk2g",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:rtnawvgru7pkebpfifmfqhde/post/3n5f5s3kozk2g",
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
@@ -3266,9 +3255,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/injury-notes-clarkson-reed-green-gillespie-kennard-caruso-murray.html"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-24T18:45:47.429Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-23T18:45:25.558Z"
+      "image_status": "available"
     }
   ],
   "clusters": [
