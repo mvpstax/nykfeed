@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-24T19:00:59.872Z",
+  "generated_at": "2026-12-24T19:15:19.684Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 109,
+    "item_count": 108,
     "game_count": 0,
-    "refresh_duration_ms": 4652,
+    "refresh_duration_ms": 3145,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 3
+        "items": 2
       },
       {
         "source_key": "cbs_sports_nba",
@@ -92,30 +92,73 @@
       }
     ],
     "images": {
-      "available": 97,
+      "available": 96,
       "missing": 12,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-24T19:00:59.872Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "f80d8c21b15e5d2f32e9",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_courtside_knicks",
+      "source_feed": "Bluesky · Courtside Knicks",
+      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n5gronnxwp2v",
+      "author": "Courtside Knicks",
+      "handle": "courtsideknicks.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
+      "text": "RON ARTEST WANTED TO BE ON THE KNICKS DRAFT NIGHT! (via r/NYKnicks)",
+      "published_at": "2026-12-24T19:06:55.789Z",
+      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5gronnxwp2v",
+      "image_url": "https://video.bsky.app/watch/did%3Aplc%3A5dhabks5abpuso4lvjddyzmt/bafkreibvqfqeavt35a2l6ahhs4h7ka4cdqehuha746jslvvc4e22ygmduq/thumbnail.jpg",
+      "video_url": "https://video.bsky.app/watch/did%3Aplc%3A5dhabks5abpuso4lvjddyzmt/bafkreibvqfqeavt35a2l6ahhs4h7ka4cdqehuha746jslvvc4e22ygmduq/playlist.m3u8",
+      "video_type": "application/vnd.apple.mpegurl",
+      "video_poster_url": "https://video.bsky.app/watch/did%3Aplc%3A5dhabks5abpuso4lvjddyzmt/bafkreibvqfqeavt35a2l6ahhs4h7ka4cdqehuha746jslvvc4e22ygmduq/thumbnail.jpg",
+      "video_alt": null,
+      "video_aspect_ratio": {
+        "height": 1280,
+        "width": 720
+      },
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5gronnxwp2v",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "346ab9f3ad26c4aa9fd9",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "NBA on Christmas day: Key storylines, bold predictions, fantasy stats and more",
+      "summary": "Here's everything you need to know about the five key NBA matchups on Christmas day, starting with Spurs-Knicks and ending with Nuggets-Warriors.",
+      "author": "NBA Insiders",
+      "published_at": "2026-12-24T18:59:56.000Z",
+      "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
+      "image_url": "https://a.espncdn.com/photo/2026/1223/nba_christmas_day_preview_new_16x9_576x324.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "2cd5d4ef0a8be24d2f0f",
       "type": "social",
@@ -141,7 +184,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -549,7 +592,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 1,
-        "likes": 25
+        "likes": 27
       },
       "team": "NYK",
       "presentation": {
@@ -887,27 +930,6 @@
       "image_status": "not_provided"
     },
     {
-      "id": "346ab9f3ad26c4aa9fd9",
-      "type": "article",
-      "source": "ESPN",
-      "source_key": "espn",
-      "title": "NBA on Christmas day: Key storylines, bold predictions, fantasy stats and more",
-      "summary": "Here's everything you need to know about the five key NBA matchups on Christmas day, starting with Spurs-Knicks and ending with Nuggets-Warriors.",
-      "author": "NBA Insiders",
-      "published_at": "2026-12-24T11:52:11.000Z",
-      "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
-      "image_url": "https://a.espncdn.com/photo/2026/1223/nba_christmas_day_preview_new_16x9_576x324.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "79f3d16bb84349c58d62",
       "type": "social",
       "source": "Bluesky",
@@ -1048,27 +1070,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://basketball.realgm.com/wiretap/289089/Anthony-Davis-Sits-Wizards-Loss-With-Back-Soreness"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "0e47bee502c1561626c3",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Knicks give away Timothee Chalamet ‘Dune’ bobbleheads — with an NBA twist",
-      "summary": "Timothée Chalamet should be going by “Ball Atreides” now around MSG, after the Knicks honored the “Dune 3” star with his own bobblehead on Wednesday.",
-      "author": null,
-      "published_at": "2026-12-24T06:19:18.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-away-timothee-chalamet-dune-061918332.html",
-      "image_url": "https://media.zenfs.com/en/ny_post_sports_articles_389/55a7dd9c5097d7eeedbaef3bf3dcaed7.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/knicks-away-timothee-chalamet-dune-061918332.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -2906,41 +2907,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.espn.com/nba/story/_/id/50853171/knicks-jalen-brunson-sits-vs-cavaliers-due-sore-wrist"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "f6a34d057031958c61af",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_courtside_knicks",
-      "source_feed": "Bluesky · Courtside Knicks",
-      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n5a6ft45452p",
-      "author": "Courtside Knicks",
-      "handle": "courtsideknicks.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
-      "text": "Cavs earn wire-to-wire 107-100 win over Knicks in the fourth and final meeting of the season. via NBC Sports",
-      "published_at": "2026-12-22T04:05:59.985Z",
-      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5a6ft45452p",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreiemmxr3ra7bmfy6235ffqvlyy5p2ubapirwlr5gi2czu32kgbq5gi",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5a6ft45452p",
-        "render_mode": "native_social_card"
       },
       "image_status": "available",
       "image_source": "source_feed"
