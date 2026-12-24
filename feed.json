@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-24T04:15:22.116Z",
+  "generated_at": "2026-12-24T04:31:01.508Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 107,
+    "item_count": 113,
     "game_count": 0,
-    "refresh_duration_ms": 3624,
+    "refresh_duration_ms": 28780,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,9 +28,8 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": false,
-        "items": 0,
-        "error": "HTTP 403"
+        "ok": true,
+        "items": 20
       },
       {
         "source_key": "hoops_rumors",
@@ -40,7 +39,7 @@
       {
         "source_key": "realgm",
         "ok": true,
-        "items": 8
+        "items": 7
       },
       {
         "source_key": "espn",
@@ -59,8 +58,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -71,7 +71,7 @@
       {
         "source_key": "bluesky_knicks_feed",
         "ok": true,
-        "items": 21
+        "items": 22
       },
       {
         "source_key": "bluesky_courtside_knicks",
@@ -92,14 +92,48 @@
       }
     ],
     "images": {
-      "available": 90,
-      "missing": 17,
-      "article_pages_checked": 0
+      "available": 95,
+      "missing": 18,
+      "article_pages_checked": 1
     },
     "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "3822953923f2c4ff24fb",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:rxyiusciuniq4bcggehjmxvg/app.bsky.feed.post/3n5f7uncz2c2w",
+      "author": "Omar Zahran",
+      "handle": "omarzahran.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:rxyiusciuniq4bcggehjmxvg/bafkreifch3thfls64d6coznlndbl5llwg43dzccfrm7v6654rz3767br4e",
+      "text": "Here's something to consider about the Knicks last three losses and their absolutely horrendous three-point defense. \n\nWashington: 18 3PM -> +4.6 over season average\nCleveland: 20 3PM -> +5.6 over season average\nUtah: 17 3PM -> +3.9 over season average",
+      "published_at": "2026-12-24T04:15:29.877Z",
+      "url": "https://bsky.app/profile/did:plc:rxyiusciuniq4bcggehjmxvg/post/3n5f7uncz2c2w",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 1
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:rxyiusciuniq4bcggehjmxvg/post/3n5f7uncz2c2w",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
     {
       "id": "a270e2de0225cf545e86",
       "type": "social",
@@ -225,7 +259,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 1,
-        "likes": 6
+        "likes": 7
       },
       "team": "NYK",
       "presentation": {
@@ -277,7 +311,7 @@
       "type": "article",
       "source": "Yahoo Sports",
       "source_key": "yahoo_sports_nba",
-      "title": "Knicks crushed by lowly Jazz to fall to .500 as ugly free fall continues",
+      "title": "Knicks crushed by lowly Jazz to drop to .500 as ugly free fall continues",
       "summary": "This nightmare before Christmas was all too predictable. It’s the same nightmare game after game. And the Knicks can’t seem to shake themselves awake.",
       "author": null,
       "published_at": "2026-12-24T03:19:52.000Z",
@@ -357,7 +391,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 2
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -734,7 +768,7 @@
       "engagement": {
         "replies": 2,
         "reposts": 0,
-        "likes": 4
+        "likes": 5
       },
       "team": "NYK",
       "presentation": {
@@ -802,7 +836,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 3
+        "likes": 4
       },
       "team": "NYK",
       "presentation": {
@@ -1568,6 +1602,27 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-23T12:00:32.432Z"
+    },
+    {
+      "id": "78762cf026d8b313c0e2",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "3-Point Barrage",
+      "summary": "Is Mike Brown’s scheme to blame for New York’s woes? Let’s dig into the tape to get answers.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-23T10:01:53.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/3-point-barrage",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!Goeq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F706c832e-74b8-4f41-b796-76301985745f_2548x1396.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/3-point-barrage"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     },
     {
       "id": "3846516a5daa77330205",
@@ -2401,6 +2456,27 @@
       "image_source": "source_feed"
     },
     {
+      "id": "8ecd8a6628ff302bc915",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Undermanned, But Still Underwhelming",
+      "summary": "The Knicks don’t receive a “Get Out of Jail Free” card after this one.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-22T10:02:03.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/undermanned-but-still-underwhelming",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!4fqB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2135244405577498624.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/undermanned-but-still-underwhelming"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "60ff06f57f7e28985cd3",
       "type": "article",
       "source": "ESPN",
@@ -2538,9 +2614,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/1-good-3-bad-box-score-numbers-knicks-loss-vs-cavaliers-01madrz0sx7t",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-24T04:31:01.046Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-23T04:15:25.002Z"
+      "image_status": "available"
     },
     {
       "id": "1a59424a250827de5e9a",
@@ -2870,27 +2946,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "f5417c84e37760201f07",
-      "type": "article",
-      "source": "RealGM",
-      "source_key": "realgm",
-      "title": "Bucks' Lillard, Turner, Trent Moves Followed Five-Minute Giannis Antetokounmpo Meeting",
-      "summary": "A conversation of less than five minutes with Giannis Antetokounmpo in late May 2025 persuaded the Milwaukee Bucks to make sweeping moves to keep their superstar, several sources who saw it told ESPN. Antetokounmpo was later traded to the Miami Heat in the 2026 offseason after a disappointing season. Bucks owners Wes Edens and Jimmy Haslam had been meeting with then-coach Doc Rivers and front office staff in a room overlooking the practice court. Instead of debating how open Antetokounmpo was to leaving, Edens and others walked down to talk with their franchise star while he was shooting. Edens described the exchange at the team's media day in September 2025. \"I had a great conversation with Giannis ... and he made it clear that he was very committed to Milwaukee,\" said Edens. \"He likes being here, likes his family being here. ... If we were really going to make the most of our opportunity with Giannis, we felt that we needed to do something substantial, and that's what we did.\" On July 1, 2025, Milwaukee waived Damian Lillard, who had torn his Achilles in April and would miss the 2025-26 season. The Bucks stretched the remaining $113 million on his contract over five seasons and added center Myles Turner on a $107 million deal. Milwaukee also committed a salary cap circumvention violation in re-signing Gary Trent Jr. as they promised him a four-year, $64 million deal in 2026 if he signed a below-market deal in 2025. \"Once we talked to Giannis ... and he reiterated he wanted to be here, we went to work building the team around him,\" said Edens. \"Rather [than waiving-and-stretching Lillard] being a $120 million decision, it's more of a $60 million decision. That's still a lot of money, but you stretch that out over five years and kind of divide by five, it's a much more digestible number. \"So while it seems like a giant number, we'd already spent the money effectively. You're committed to it and you have a player of Damian's caliber who's not going to play, that leaves a big gap. So it may seem like a very committed move and it is committed, but it's also a very rational thing and we thought about it very long and hard obviously.\" Less than an hour after those comments, Antetokounmpo said he did not recall \"that meeting.\" He spoke on a virtual call from Greece, where he was recovering from COVID-19. A few weeks before the meeting, Antetokounmpo's representatives told the Bucks at the draft combine in Chicago that he was open to a future elsewhere, ESPN's Shams Charania reported. Antetokounmpo had a preference for a trade to the New York Knicks during the 2025 offseason.",
-      "author": null,
-      "published_at": "2026-12-21T15:59:43.000Z",
-      "url": "https://basketball.realgm.com/wiretap/289037/Bucks-Lillard-Turner-Trent-Moves-Followed-Five-Minute-Giannis-Antetokounmpo-Meeting",
-      "image_url": "https://basketball.realgm.com/images/nba/4.2/wiretap/photos/2006/Antetokounmpo_Giannis_mia_261009.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://basketball.realgm.com/wiretap/289037/Bucks-Lillard-Turner-Trent-Moves-Followed-Five-Minute-Giannis-Antetokounmpo-Meeting"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "1f34e667f6a6f37cdf40",
       "type": "article",
       "source": "Sports Illustrated",
@@ -2935,6 +2990,27 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-23T13:15:46.653Z"
+    },
+    {
+      "id": "f24881b0126d641a5dc8",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Knicks Trade Primer Part II: Wingstop Edition",
+      "summary": "A newsletter I did not think I’d have to write this season.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-21T10:01:51.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/knicks-trade-primer-part-ii-wingstop",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!7r5m!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdeae7baf-da02-4140-9230-d95a3ccf208e_1530x1018.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/knicks-trade-primer-part-ii-wingstop"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     },
     {
       "id": "e412ab64ba8ad407dcfb",
@@ -3089,6 +3165,27 @@
       "image_source": "source_feed"
     },
     {
+      "id": "eee11302dc7603581a13",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Breaking Point",
+      "summary": "Fan have had enough of the nonsense.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-19T10:00:29.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/breaking-point-ba0",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!xZ9w!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2134122867860094976.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/breaking-point-ba0"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "030a473eb5ba33137796",
       "type": "article",
       "source": "ESPN",
@@ -3132,6 +3229,27 @@
       "image_checked_at": "2026-12-23T07:15:24.681Z"
     },
     {
+      "id": "eb4f14960598ae9211a9",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Friday Subscriber Chat",
+      "summary": "Plus, the Knicks face the Wiz in DC.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-18T10:01:57.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-c86",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-c86"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "00bcdb5fe82f57a9ccd3",
       "type": "article",
       "source": "Hoops Rumors",
@@ -3152,6 +3270,27 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-23T18:45:25.558Z"
+    },
+    {
+      "id": "2103c2418508c7694152",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Escape from New Orleans",
+      "summary": "After a deeply unserious second half had them on the ropes, the Knicks were rescued by the welcome return of Captain Clutch.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-17T10:00:39.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/escape-from-new-orleans",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!APEN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHZtmY19XwAA6bRZ.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/escape-from-new-orleans"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     }
   ],
   "clusters": [
