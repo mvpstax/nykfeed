@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-24T03:15:24.092Z",
+  "generated_at": "2026-12-24T03:30:38.033Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 108,
+    "item_count": 115,
     "game_count": 0,
-    "refresh_duration_ms": 4639,
+    "refresh_duration_ms": 3720,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,9 +28,8 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": false,
-        "items": 0,
-        "error": "HTTP 403"
+        "ok": true,
+        "items": 20
       },
       {
         "source_key": "hoops_rumors",
@@ -45,7 +44,7 @@
       {
         "source_key": "espn",
         "ok": true,
-        "items": 41
+        "items": 42
       },
       {
         "source_key": "yahoo_sports_nba",
@@ -92,14 +91,91 @@
       }
     ],
     "images": {
-      "available": 89,
-      "missing": 19,
+      "available": 97,
+      "missing": 18,
       "article_pages_checked": 0
     },
     "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "a231b8f49bace4929f78",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:ck7aajho5ziqo6lrs64rm4oc/app.bsky.feed.post/3n5f4zuqrie2v",
+      "author": "New York Post ",
+      "handle": "nypost.com",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreidiskj7ofw6y7wdvzqtkt4woyd35sgapyfxkl53nmd7okjbsfcdpm",
+      "text": "Knicks crushed by lowly Jazz to fall to .500 as ugly free fall continues",
+      "published_at": "2026-12-24T03:24:44.161Z",
+      "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n5f4zuqrie2v",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreighxm42ukqqxf7iew2n5zoash65jy2rd4vvnhy7rbgt4446ubdwni",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n5f4zuqrie2v",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "258c706b6015ab923572",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "Jazz rout the Knicks 127-114- at MSG to snap a 5-game losing streak",
+      "summary": "— Lauri Markkanen scored 30 points, Ace Bailey added 22 and the Utah Jazz routed the New York Knicks 127-114 on Wednesday night to snap a five-game losing streak.",
+      "author": null,
+      "published_at": "2026-12-24T03:14:34.000Z",
+      "url": "http://www.espn.com/nba/recap?gameId=401910178",
+      "image_url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910178.png?templateId=espn.applewatch.awayhome.1",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "http://www.espn.com/nba/recap?gameId=401910178"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "011488dd04fafafe9a67",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "Utah Jazz vs. New York Knicks: Game Highlights",
+      "summary": "Utah Jazz vs. New York Knicks: Game Highlights",
+      "author": null,
+      "published_at": "2026-12-24T03:11:39.000Z",
+      "url": "https://www.espn.com/video/clip/_/id/50870700/game-highlights",
+      "image_url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1224/e0fc560a-f173-413d-9094-c33c54e88587/e0fc560a-f173-413d-9094-c33c54e88587.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.espn.com/video/clip/_/id/50870700/game-highlights"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "ee30d1ea24d4eb7b6194",
       "type": "social",
@@ -122,7 +198,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 0
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -156,7 +232,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 0,
-        "likes": 1
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -191,7 +267,7 @@
       "engagement": {
         "replies": 2,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -294,8 +370,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 0,
-        "reposts": 0,
-        "likes": 0
+        "reposts": 1,
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -465,7 +541,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -533,7 +609,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 1
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -567,7 +643,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 2
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -669,7 +745,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 5
+        "likes": 6
       },
       "team": "NYK",
       "presentation": {
@@ -886,40 +962,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "ed776bc875eed220f5a1",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:neajy5oagfyhw4j63jght3eu/app.bsky.feed.post/3n5ezhpwaok2o",
-      "author": "Kris Pursiainen",
-      "handle": "krisap.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:neajy5oagfyhw4j63jght3eu/bafkreiefigdndr635fw4srvk66vjyfo6tnvppxja4fwnx26rlzg3rjq2ea",
-      "text": "With 34 seconds left in the 3Q, the Knicks trail the Jazz 101-87 at home.\n\nFans here at MSG are booing FT shooter Keyonte George loudly. They have plenty of built-up frustration to let out...",
-      "published_at": "2026-12-24T02:20:53.947Z",
-      "url": "https://bsky.app/profile/did:plc:neajy5oagfyhw4j63jght3eu/post/3n5ezhpwaok2o",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:neajy5oagfyhw4j63jght3eu/post/3n5ezhpwaok2o",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
     },
     {
       "id": "c926ec3370e81ec259e5",
@@ -1538,6 +1580,27 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-23T12:00:32.432Z"
+    },
+    {
+      "id": "78762cf026d8b313c0e2",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "3-Point Barrage",
+      "summary": "Is Mike Brown’s scheme to blame for New York’s woes? Let’s dig into the tape to get answers.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-23T10:01:53.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/3-point-barrage",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!Goeq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F706c832e-74b8-4f41-b796-76301985745f_2548x1396.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/3-point-barrage"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     },
     {
       "id": "3846516a5daa77330205",
@@ -2371,6 +2434,27 @@
       "image_source": "source_feed"
     },
     {
+      "id": "8ecd8a6628ff302bc915",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Undermanned, But Still Underwhelming",
+      "summary": "The Knicks don’t receive a “Get Out of Jail Free” card after this one.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-22T10:02:03.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/undermanned-but-still-underwhelming",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!4fqB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2135244405577498624.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/undermanned-but-still-underwhelming"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "60ff06f57f7e28985cd3",
       "type": "article",
       "source": "ESPN",
@@ -2511,27 +2595,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-23T04:15:25.002Z"
-    },
-    {
-      "id": "bc0c81eb3d54c35eb36c",
-      "type": "article",
-      "source": "ESPN",
-      "source_key": "espn",
-      "title": "Merrill makes 8 3-pointers as Cavaliers defeat Knicks 107-100",
-      "summary": "— Sam Merrill scored a season-high 26 points and the Cleveland Cavaliers led wire to wire in a 107-100 victory over the short-handed New York Knicks on Monday night.",
-      "author": null,
-      "published_at": "2026-12-22T03:25:32.000Z",
-      "url": "http://www.espn.com/nba/recap?gameId=401910160",
-      "image_url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910160.png?templateId=espn.applewatch.awayhome.1",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "http://www.espn.com/nba/recap?gameId=401910160"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "1a59424a250827de5e9a",
@@ -2963,6 +3026,27 @@
       "image_checked_at": "2026-12-23T13:15:46.653Z"
     },
     {
+      "id": "f24881b0126d641a5dc8",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Knicks Trade Primer Part II: Wingstop Edition",
+      "summary": "A newsletter I did not think I’d have to write this season.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-21T10:01:51.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/knicks-trade-primer-part-ii-wingstop",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!7r5m!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdeae7baf-da02-4140-9230-d95a3ccf208e_1530x1018.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/knicks-trade-primer-part-ii-wingstop"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "e412ab64ba8ad407dcfb",
       "type": "article",
       "source": "Hoops Rumors",
@@ -3115,6 +3199,27 @@
       "image_source": "source_feed"
     },
     {
+      "id": "eee11302dc7603581a13",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Breaking Point",
+      "summary": "Fan have had enough of the nonsense.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-19T10:00:29.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/breaking-point-ba0",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!xZ9w!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2134122867860094976.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/breaking-point-ba0"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "030a473eb5ba33137796",
       "type": "article",
       "source": "ESPN",
@@ -3158,6 +3263,27 @@
       "image_checked_at": "2026-12-23T07:15:24.681Z"
     },
     {
+      "id": "eb4f14960598ae9211a9",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Friday Subscriber Chat",
+      "summary": "Plus, the Knicks face the Wiz in DC.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-18T10:01:57.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-c86",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/friday-subscriber-chat-c86"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "00bcdb5fe82f57a9ccd3",
       "type": "article",
       "source": "Hoops Rumors",
@@ -3178,6 +3304,27 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-23T18:45:25.558Z"
+    },
+    {
+      "id": "2103c2418508c7694152",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Escape from New Orleans",
+      "summary": "After a deeply unserious second half had them on the ropes, the Knicks were rescued by the welcome return of Captain Clutch.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-17T10:00:39.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/escape-from-new-orleans",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!APEN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHZtmY19XwAA6bRZ.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/escape-from-new-orleans"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     },
     {
       "id": "4e2065455d8e9f0fd537",
