@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-24T14:45:47.451Z",
+  "generated_at": "2026-12-24T15:00:59.023Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 108,
+    "item_count": 109,
     "game_count": 0,
-    "refresh_duration_ms": 3765,
+    "refresh_duration_ms": 30459,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 3
+        "items": 4
       },
       {
         "source_key": "cbs_sports_nba",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,30 +93,35 @@
       }
     ],
     "images": {
-      "available": 94,
+      "available": 95,
       "missing": 14,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-24T14:45:47.451Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "cc66e7e156d1156de7be",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "2026 NBA Christmas Day games, ranked: LeBron vs. Lakers, Spurs-Knicks Finals rematch and renewed rivalries",
+      "summary": "Let's break down the five must-see matchups on Christmas.",
+      "author": "Kelly Iko",
+      "published_at": "2026-12-24T14:51:07.000Z",
+      "url": "https://sports.yahoo.com/nba/article/2026-nba-christmas-day-games-ranked-lebron-vs-lakers-spurs-knicks-finals-rematch-and-renewed-rivalries-145107130.html",
+      "image_url": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/ed-122326-rankingnbachristmasgames_0341.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/article/2026-nba-christmas-day-games-ranked-lebron-vs-lakers-spurs-knicks-finals-rematch-and-renewed-rivalries-145107130.html"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "95b56280e90769624476",
       "type": "social",
@@ -211,7 +217,7 @@
       "engagement": {
         "replies": 3,
         "reposts": 0,
-        "likes": 17
+        "likes": 18
       },
       "team": "NYK",
       "presentation": {
