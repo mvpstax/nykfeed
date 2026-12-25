@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T03:30:47.879Z",
+  "generated_at": "2026-12-25T03:45:25.539Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 4372,
+    "refresh_duration_ms": 7100,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,8 +28,9 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -49,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 11
+        "items": 12
       },
       {
         "source_key": "cbs_sports_nba",
@@ -93,12 +94,46 @@
     "images": {
       "available": 111,
       "missing": 9,
-      "article_pages_checked": 0
+      "article_pages_checked": 2
     },
     "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "c0067a6f7572eb92f7a6",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:vq76kvbhxplwtmmbi5om6p3v/app.bsky.feed.post/3n5hoj2vcls2v",
+      "author": "Matt 🎙️🏀💙🧡",
+      "handle": "mattraytalk.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:vq76kvbhxplwtmmbi5om6p3v/bafkreifmzp37nn7mzdipc7c3aj2uqto7pzvgdqa4fpt47hzagx2rikdmom",
+      "text": "They paid KAT!!! Merry #Knicksmas to all, and to all Knicks in five! #KnicksSky",
+      "published_at": "2026-12-25T03:42:47.058Z",
+      "url": "https://bsky.app/profile/did:plc:vq76kvbhxplwtmmbi5om6p3v/post/3n5hoj2vcls2v",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:vq76kvbhxplwtmmbi5om6p3v/post/3n5hoj2vcls2v",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
     {
       "id": "0821c2c5a60c7a65efb2",
       "type": "social",
@@ -130,6 +165,27 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n5hnefmavl2h",
         "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "749793621a992accb242",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Mike Brown trying to find the right tone during ‘challenging’ Knicks stretch",
+      "summary": "This Knicks slide is testing Mike Brown.",
+      "author": null,
+      "published_at": "2026-12-25T03:19:39.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/mike-brown-trying-tone-during-031939083.html",
+      "image_url": "https://media.zenfs.com/en/ny_post_sports_articles_389/d98372d889f8228ae9335d158a602a32.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/mike-brown-trying-tone-during-031939083.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -412,7 +468,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 1,
-        "likes": 3
+        "likes": 4
       },
       "team": "NYK",
       "presentation": {
@@ -649,7 +705,7 @@
       "engagement": {
         "replies": 2,
         "reposts": 1,
-        "likes": 13
+        "likes": 14
       },
       "team": "NYK",
       "presentation": {
@@ -762,8 +818,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 0,
-        "reposts": 0,
-        "likes": 0
+        "reposts": 1,
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -994,7 +1050,7 @@
       "engagement": {
         "replies": 2,
         "reposts": 3,
-        "likes": 37
+        "likes": 38
       },
       "team": "NYK",
       "presentation": {
@@ -1313,7 +1369,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 0,
-        "likes": 8
+        "likes": 9
       },
       "team": "NYK",
       "presentation": {
@@ -1502,40 +1558,6 @@
         "embed_attempt": false,
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:o27xjpfc7mco63bmn62nzs42/post/3n5hb6l76bc2f",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
-      "id": "489a190b5cecc87000d4",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:cc7tzd4bb5sh6d5taioq256d/app.bsky.feed.post/3n5hb3e6bc22d",
-      "author": "Ace Pedraza 🏳️‍🌈🇵🇷",
-      "handle": "candacepedraza.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:cc7tzd4bb5sh6d5taioq256d/bafkreigqneebffmbfvbumghcp3efqjqoepjcq5363fmt7x6s7nwvr7hqzi",
-      "text": "JUST KIDDING KARL-ANTHONY TOWNS KNICK FOR LIFE",
-      "published_at": "2026-12-24T23:42:28.383Z",
-      "url": "https://bsky.app/profile/did:plc:cc7tzd4bb5sh6d5taioq256d/post/3n5hb3e6bc22d",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 1,
-        "reposts": 1,
-        "likes": 13
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:cc7tzd4bb5sh6d5taioq256d/post/3n5hb3e6bc22d",
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
@@ -2117,27 +2139,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-24T13:30:49.228Z"
-    },
-    {
-      "id": "00ff979d8810e165baaf",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Holiday Blues",
-      "summary": "The Knicks reached a new rock bottom. How long until they reach a new one is anyone’s guess.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-24T10:01:55.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/holiday-blues",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!-lnn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2135919390201688064.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/holiday-blues"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "20b5ab794025ca3251be",
@@ -2871,27 +2872,6 @@
       "image_checked_at": "2026-12-24T12:00:45.717Z"
     },
     {
-      "id": "78762cf026d8b313c0e2",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "3-Point Barrage",
-      "summary": "Is Mike Brown’s scheme to blame for New York’s woes? Let’s dig into the tape to get answers.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-23T10:01:53.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/3-point-barrage",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!Goeq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F706c832e-74b8-4f41-b796-76301985745f_2548x1396.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/3-point-barrage"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "3846516a5daa77330205",
       "type": "social",
       "source": "Bluesky",
@@ -3443,27 +3423,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "8ecd8a6628ff302bc915",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Undermanned, But Still Underwhelming",
-      "summary": "The Knicks don’t receive a “Get Out of Jail Free” card after this one.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-22T10:02:03.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/undermanned-but-still-underwhelming",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!4fqB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2135244405577498624.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/undermanned-but-still-underwhelming"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "e1bd043c39cc29124932",
       "type": "article",
       "source": "ESPN",
@@ -3549,6 +3508,52 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-24T07:15:24.463Z"
+    },
+    {
+      "id": "749bf2a3d8c42febfc38",
+      "type": "article",
+      "source": "Sports Illustrated",
+      "source_key": "sports_illustrated_knicks",
+      "title": "Why Things Won't Be the Same for Knicks Without Landry Shamet",
+      "summary": "Here's why the Knicks could face some obstacles when it comes to navigating life without Landry Shamet.",
+      "author": "Shaz Ally",
+      "published_at": "2026-12-21T22:53:44.000Z",
+      "url": "https://www.si.com/nba/knicks/onsi/why-things-won-t-same-knicks-without-landry-shamet-01mab6q4m8v6",
+      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_71,w_3107,h_1747/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01madbj96v332c602pgs.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://www.si.com/nba/knicks/onsi/why-things-won-t-same-knicks-without-landry-shamet-01mab6q4m8v6",
+        "render_mode": "article_preview"
+      },
+      "image_checked_at": "2026-12-25T03:45:24.484Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
+      "id": "7d4eb4164e5b7bec203b",
+      "type": "article",
+      "source": "Sports Illustrated",
+      "source_key": "sports_illustrated_knicks",
+      "title": "Knicks’ Worst Dalton Knecht Fears Are Coming True",
+      "summary": "Dalton Knecht's defensive struggles and inconsistent production are raising concerns for the Knicks, who may need to rethink their backup wing options.",
+      "author": "Kento Kato",
+      "published_at": "2026-12-21T19:00:00.000Z",
+      "url": "https://www.si.com/nba/knicks/onsi/knicks-worst-dalton-knecht-fears-coming-true-01mac60e523v",
+      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_775,y_198,w_1454,h_817/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01macg04p9tbpk5aqnfx.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://www.si.com/nba/knicks/onsi/knicks-worst-dalton-knecht-fears-coming-true-01mac60e523v",
+        "render_mode": "article_preview"
+      },
+      "image_checked_at": "2026-12-25T03:45:24.485Z",
+      "image_source": "og:image",
+      "image_status": "available"
     }
   ],
   "clusters": [
