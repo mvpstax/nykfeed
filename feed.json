@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T06:00:35.961Z",
+  "generated_at": "2026-12-25T06:15:23.050Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 4332,
+    "refresh_duration_ms": 3873,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,8 +28,9 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -70,7 +71,7 @@
       {
         "source_key": "bluesky_knicks_feed",
         "ok": true,
-        "items": 26
+        "items": 25
       },
       {
         "source_key": "bluesky_courtside_knicks",
@@ -91,9 +92,9 @@
       }
     ],
     "images": {
-      "available": 111,
-      "missing": 9,
-      "article_pages_checked": 0
+      "available": 112,
+      "missing": 8,
+      "article_pages_checked": 4
     },
     "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
@@ -154,27 +155,6 @@
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
-    },
-    {
-      "id": "23ff987bdd8a9753c461",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "BREAKING: KAT Extends",
-      "summary": "A mini-Christmas Eve newsletter to process the big news.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-25T04:33:41.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/breaking-kat-extends",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!p-zA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHaV3wCTWkAAgMqO.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/breaking-kat-extends"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "d2f51de7ec80b5159857",
@@ -875,7 +855,7 @@
       "engagement": {
         "replies": 3,
         "reposts": 2,
-        "likes": 20
+        "likes": 21
       },
       "team": "NYK",
       "presentation": {
@@ -1483,40 +1463,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "da92ca2ad7562b931fdc",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:zgw663lwxmujmen5k4jmjair/app.bsky.feed.post/3n5hbnuxvmc22",
-      "author": "dan favale",
-      "handle": "danfavale.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:zgw663lwxmujmen5k4jmjair/bafkreiheejgmzt4f5tjemx2yzsscee6a4giqqmnsv66puktug3b7hsipnm",
-      "text": "will be interested to see how the knicks structure this. if it's ascending, they can start it as low as ~$49.1 million—nearly $12m less than his player option would've been. would then hit $60.8m in year 4, his age-35 season.",
-      "published_at": "2026-12-24T23:52:49.982Z",
-      "url": "https://bsky.app/profile/did:plc:zgw663lwxmujmen5k4jmjair/post/3n5hbnuxvmc22",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 9
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:zgw663lwxmujmen5k4jmjair/post/3n5hbnuxvmc22",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
       "id": "845e0c8a201f09bd4e20",
       "type": "article",
       "source": "Yahoo Sports",
@@ -2115,27 +2061,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-24T13:30:49.228Z"
-    },
-    {
-      "id": "00ff979d8810e165baaf",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Holiday Blues",
-      "summary": "The Knicks reached a new rock bottom. How long until they reach a new one is anyone’s guess.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-24T10:01:55.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/holiday-blues",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!-lnn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2135919390201688064.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/holiday-blues"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "20b5ab794025ca3251be",
@@ -2869,27 +2794,6 @@
       "image_checked_at": "2026-12-24T12:00:45.717Z"
     },
     {
-      "id": "78762cf026d8b313c0e2",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "3-Point Barrage",
-      "summary": "Is Mike Brown’s scheme to blame for New York’s woes? Let’s dig into the tape to get answers.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-23T10:01:53.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/3-point-barrage",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!Goeq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F706c832e-74b8-4f41-b796-76301985745f_2548x1396.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/3-point-barrage"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "3846516a5daa77330205",
       "type": "social",
       "source": "Bluesky",
@@ -3406,27 +3310,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "8ecd8a6628ff302bc915",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Undermanned, But Still Underwhelming",
-      "summary": "The Knicks don’t receive a “Get Out of Jail Free” card after this one.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-22T10:02:03.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/undermanned-but-still-underwhelming",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!4fqB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2135244405577498624.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/undermanned-but-still-underwhelming"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "e1bd043c39cc29124932",
       "type": "article",
       "source": "ESPN",
@@ -3512,6 +3395,117 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-24T07:15:24.463Z"
+    },
+    {
+      "id": "749bf2a3d8c42febfc38",
+      "type": "article",
+      "source": "Sports Illustrated",
+      "source_key": "sports_illustrated_knicks",
+      "title": "Why Things Won't Be the Same for Knicks Without Landry Shamet",
+      "summary": "Here's why the Knicks could face some obstacles when it comes to navigating life without Landry Shamet.",
+      "author": "Shaz Ally",
+      "published_at": "2026-12-21T22:53:44.000Z",
+      "url": "https://www.si.com/nba/knicks/onsi/why-things-won-t-same-knicks-without-landry-shamet-01mab6q4m8v6",
+      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_71,w_3107,h_1747/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01madbj96v332c602pgs.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://www.si.com/nba/knicks/onsi/why-things-won-t-same-knicks-without-landry-shamet-01mab6q4m8v6",
+        "render_mode": "article_preview"
+      },
+      "image_checked_at": "2026-12-25T06:15:22.586Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
+      "id": "7d4eb4164e5b7bec203b",
+      "type": "article",
+      "source": "Sports Illustrated",
+      "source_key": "sports_illustrated_knicks",
+      "title": "Knicks’ Worst Dalton Knecht Fears Are Coming True",
+      "summary": "Dalton Knecht's defensive struggles and inconsistent production are raising concerns for the Knicks, who may need to rethink their backup wing options.",
+      "author": "Kento Kato",
+      "published_at": "2026-12-21T19:00:00.000Z",
+      "url": "https://www.si.com/nba/knicks/onsi/knicks-worst-dalton-knecht-fears-coming-true-01mac60e523v",
+      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_775,y_198,w_1454,h_817/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01macg04p9tbpk5aqnfx.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://www.si.com/nba/knicks/onsi/knicks-worst-dalton-knecht-fears-coming-true-01mac60e523v",
+        "render_mode": "article_preview"
+      },
+      "image_checked_at": "2026-12-25T06:15:22.587Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
+      "id": "e412ab64ba8ad407dcfb",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Atlantic Notes: Brunson, Celtics, Brown, Key",
+      "summary": "Jalen Brunson is still trying to shake off the lingering effects of the wrist surgery he underwent in the summer and is set to miss his first game of the season on Monday as he continues to work through the pain. The continued discomfort has likely been one of the factors in a slow start […]",
+      "author": "Eli Cohen",
+      "published_at": "2026-12-21T00:59:34.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-brunson-celtics-trade-outlook-brown-key.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/11/Jalen-Brunson-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-brunson-celtics-trade-outlook-brown-key.html"
+      },
+      "image_checked_at": "2026-12-25T06:15:22.587Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
+      "id": "e68dbeb13ec5c26e1fcd",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Trade Rumors: H. Jones, Pelicans, J. Smith, Reid, Knicks",
+      "summary": "Pelicans forward/guard Herbert Jones has popped up in several trade rumors already this season, with Brett Siegel of ClutchPoints reporting last week that the former All-Defensive wing has made it clear he prefers a change of scenery. Siegel reiterated on Friday’s Clutch Scoops podcast that Jones is expected to be dealt prior to the February […]",
+      "author": "Rory Maher",
+      "published_at": "2026-12-20T16:04:17.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-h-jones-pelicans-j-smith-reid-knicks.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/10/Herbert-Jones-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-h-jones-pelicans-j-smith-reid-knicks.html"
+      },
+      "image_checked_at": "2026-12-25T06:15:22.627Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
+      "id": "f7f084a80efabefa1d3a",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "Sources: Knicks coaches, staffers have now all received rings",
+      "summary": "All Knicks coaches and staffers have now received their 2026 NBA championship rings, after months of delay for some, sources told ESPN.",
+      "author": "Vincent Goodwill",
+      "published_at": "2026-12-19T23:20:21.000Z",
+      "url": "https://www.espn.com/nba/story/_/id/50830798/sources-knicks-coaches-staffers-now-all-received-rings",
+      "image_url": "https://a.espncdn.com/photo/2026/1219/r1762119_600x400_3-2.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.espn.com/nba/story/_/id/50830798/sources-knicks-coaches-staffers-now-all-received-rings"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     }
   ],
   "clusters": [
