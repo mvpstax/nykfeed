@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T22:15:47.206Z",
+  "generated_at": "2026-12-25T22:30:24.063Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 3378,
+    "refresh_duration_ms": 2971,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -40,7 +40,7 @@
       {
         "source_key": "realgm",
         "ok": true,
-        "items": 4
+        "items": 3
       },
       {
         "source_key": "espn",
@@ -71,7 +71,7 @@
       {
         "source_key": "bluesky_knicks_feed",
         "ok": true,
-        "items": 29
+        "items": 30
       },
       {
         "source_key": "bluesky_courtside_knicks",
@@ -94,28 +94,47 @@
     "images": {
       "available": 99,
       "missing": 21,
-      "article_pages_checked": 1
+      "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-25T22:15:47.206Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "5d7e69ad09c262f385c8",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:j4spygbxn74y4dx2qejadwvk/app.bsky.feed.post/3n5jmrtmv4k22",
+      "author": "Adam Zagoria",
+      "handle": "adamzagoria.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:j4spygbxn74y4dx2qejadwvk/bafkreihphjbhoytwx4l4nqhz5xg32puaysk7grujsxk4ryscwxv3lqmqoq",
+      "text": "‘It doesn’t compare at all’: Victor Wembanyama reacts to Christmas Day win over Knicks\n\nwww.nj.com/knicks/2026/...",
+      "published_at": "2026-12-25T22:17:13.427Z",
+      "url": "https://bsky.app/profile/did:plc:j4spygbxn74y4dx2qejadwvk/post/3n5jmrtmv4k22",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:j4spygbxn74y4dx2qejadwvk/bafkreihx6aolehmt3g7h2oeuzqmalk72cbz4rqf337ut73ac4sveehemaq",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:j4spygbxn74y4dx2qejadwvk/post/3n5jmrtmv4k22",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "55a3e71f8f69bc82b378",
       "type": "social",
@@ -224,9 +243,9 @@
         "fallback": "external_browser",
         "url": "https://sports.yahoo.com/nba/breaking-news/article/celtics-throttle-heat-by-46-points-for-the-nbas-biggest-christmas-blowout-since-1960-220457886.html"
       },
-      "image_checked_at": "2026-12-25T22:15:21.507Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-25T22:15:21.507Z"
     },
     {
       "id": "cc6e466c069d283f3021",
@@ -802,6 +821,27 @@
       "image_source": "source_feed"
     },
     {
+      "id": "ddf8e2491c0312f92956",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Spurs 93, Knicks 91: “Wemby had more FT attempts than the Knicks….”",
+      "summary": "NY shoots 8% from 3 in their lowest-scoring first half of the season.",
+      "author": null,
+      "published_at": "2026-12-25T20:08:28.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/spurs-93-knicks-91-wemby-200828107.html",
+      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/b5d6a3cf2d71c6b2527dbef6ff866ebf.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/spurs-93-knicks-91-wemby-200828107.html"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "51840273291898b9b415",
       "type": "social",
       "source": "Bluesky",
@@ -1365,7 +1405,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 1,
-        "likes": 10
+        "likes": 11
       },
       "team": "NYK",
       "presentation": {
@@ -2015,27 +2055,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://sports.yahoo.com/nba/articles/christmas-day-preview-knicks-vs-114517626.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "b2bc4f85332e6733850d",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Victor Wembanyama returns to the Garden a Knicks villain — and better than ever",
-      "summary": "The 7-foot-4 Victor Wembanyama keeps reaching new heights.",
-      "author": null,
-      "published_at": "2026-12-25T11:00:00.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-returns-garden-knicks-110000624.html",
-      "image_url": "https://media.zenfs.com/en/ny_post_sports_articles_389/fe3a7abd89d2a173447e298a17b39098.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-returns-garden-knicks-110000624.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -3544,28 +3563,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-25T21:15:19.813Z"
-    },
-    {
-      "id": "661bc0433ed8a21119da",
-      "type": "article",
-      "source": "Hoops Rumors",
-      "source_key": "hoops_rumors",
-      "title": "Bucks Rumors: Front Office, Herro, Jaquez, Rollins",
-      "summary": "After dismissing general manager Jon Horst on Tuesday, the Bucks don’t intend to name an individual executive as their interim general manager, according to reports from Jim Owczarski of The Milwaukee Journal Sentinel and Marc Stein of The Stein Line (Twitter link). As Owczarski and Stein explain, current executives like Milt Newton (assistant GM), Dave […]",
-      "author": "Luke Adams",
-      "published_at": "2026-12-23T02:32:32.000Z",
-      "url": "https://www.hoopsrumors.com/2026/12/bucks-rumors-front-office-herro-jaquez-rollins.html",
-      "image_url": "https://cdn.hoopsrumors.com/files/2023/10/Bucks-logo-900x600.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.hoopsrumors.com/2026/12/bucks-rumors-front-office-herro-jaquez-rollins.html"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-25T21:45:47.579Z"
     }
   ],
   "clusters": [
