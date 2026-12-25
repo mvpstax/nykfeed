@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T00:15:53.572Z",
+  "generated_at": "2026-12-25T00:30:52.820Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,14 +17,14 @@
     ]
   },
   "meta": {
-    "item_count": 118,
+    "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 10647,
+    "refresh_duration_ms": 29457,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
         "ok": true,
-        "items": 14
+        "items": 15
       },
       {
         "source_key": "knicks_film_school",
@@ -55,12 +55,13 @@
       {
         "source_key": "cbs_sports_nba",
         "ok": true,
-        "items": 4
+        "items": 5
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,30 +93,211 @@
       }
     ],
     "images": {
-      "available": 109,
-      "missing": 9,
-      "article_pages_checked": 0
+      "available": 110,
+      "missing": 10,
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-25T00:15:53.572Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "d72129a7589a4525cc88",
+      "type": "article",
+      "source": "Sports Illustrated",
+      "source_key": "sports_illustrated_knicks",
+      "title": "Knicks, Karl-Anthony Towns Agree to $220 Million Extension",
+      "summary": "The Knicks and their All-Star big man agree to a deal that keeps him in New York through 2031",
+      "author": "Matthew Miranda",
+      "published_at": "2026-12-25T00:23:42.000Z",
+      "url": "https://www.si.com/nba/knicks/onsi/knicks-karl-anthony-towns-agree-220-million-extension-01man7y6mhfx",
+      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_6692,h_3764/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01man82pgntphx0tcssr.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://www.si.com/nba/knicks/onsi/knicks-karl-anthony-towns-agree-220-million-extension-01man7y6mhfx",
+        "render_mode": "article_preview"
+      },
+      "image_checked_at": "2026-12-25T00:30:52.418Z",
+      "image_source": "og:image",
+      "image_status": "available",
+      "cluster_id": "cluster_697f7b0f27a1"
+    },
+    {
+      "id": "ba81802206eecbae8dc1",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:n6xcp3cp7o5bxqo25gr4mvcy/app.bsky.feed.post/3n5hdefehgc2a",
+      "author": "Tatted4lifefitness",
+      "handle": "tatted4life.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:n6xcp3cp7o5bxqo25gr4mvcy/bafkreifevni2wuoffrt3zs3acs7cy7detnypxvnjf5nuurz3cfn5feofwe",
+      "text": "Yes ! They finally got it done ! Let's go Knicks ! 🫡🔥💯 #Knicks #KnicksFans #KnicksSky #NBASky #NYKnicks #Knicksin5 #NBA #Basketball",
+      "published_at": "2026-12-25T00:23:19.105Z",
+      "url": "https://bsky.app/profile/did:plc:n6xcp3cp7o5bxqo25gr4mvcy/post/3n5hdefehgc2a",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:n6xcp3cp7o5bxqo25gr4mvcy/bafkreianpqw5w4ykc4w2rnkjjoriyqd7rtqpat5gkf6sbe5kto5betg76y",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:n6xcp3cp7o5bxqo25gr4mvcy/post/3n5hdefehgc2a",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "a542639ef1ba56e0c460",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:5snsqcpdjobpqhme4re2jse3/app.bsky.feed.post/3n5hdd3p6f22j",
+      "author": "Strictly 4 My Navigators",
+      "handle": "lizzslockeroom.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5snsqcpdjobpqhme4re2jse3/bafkreih72kgdxkajr4o6etlqm4d25vnlwzlqnnlpz5pvop3ucbya7gx3hi",
+      "text": "🙌🏾🙌🏾🙌🏾🙌🏾 #KnicksSky",
+      "published_at": "2026-12-25T00:22:35.418Z",
+      "url": "https://bsky.app/profile/did:plc:5snsqcpdjobpqhme4re2jse3/post/3n5hdd3p6f22j",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5snsqcpdjobpqhme4re2jse3/bafkreicsv5zuyskeaplp4ed7cyeemeqheir5zkm7hen3bkqeoluegkck6y",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 3
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:5snsqcpdjobpqhme4re2jse3/post/3n5hdd3p6f22j",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "60624a4b042261b98029",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:xwa273u2xtoaab4lm5ybj2uy/app.bsky.feed.post/3n5hdalln6k23",
+      "author": "Fred Katz",
+      "handle": "fredkatz.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:xwa273u2xtoaab4lm5ybj2uy/bafkreihuwqnzkph22wzebaorb37pevtt667oe3s3gflqfwvupljbq2ahzu",
+      "text": "Sources: Karl-Anthony Towns and Knicks agree to four-year, $220M extension.\n\nStory: www.nytimes.com/athletic/755...",
+      "published_at": "2026-12-25T00:21:11.417Z",
+      "url": "https://bsky.app/profile/did:plc:xwa273u2xtoaab4lm5ybj2uy/post/3n5hdalln6k23",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:xwa273u2xtoaab4lm5ybj2uy/bafkreierid4ojm2pgjm22sqvix3quv3sdteeia7isuotlj26mu263fgpn4",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 1,
+        "likes": 11
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:xwa273u2xtoaab4lm5ybj2uy/post/3n5hdalln6k23",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "57c0635e1a8b5d692628",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:5snsqcpdjobpqhme4re2jse3/app.bsky.feed.post/3n5hd7uz43k2j",
+      "author": "Strictly 4 My Navigators",
+      "handle": "lizzslockeroom.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5snsqcpdjobpqhme4re2jse3/bafkreih72kgdxkajr4o6etlqm4d25vnlwzlqnnlpz5pvop3ucbya7gx3hi",
+      "text": "Glad this is resolved #KnicksSky",
+      "published_at": "2026-12-25T00:20:47.742Z",
+      "url": "https://bsky.app/profile/did:plc:5snsqcpdjobpqhme4re2jse3/post/3n5hd7uz43k2j",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:5snsqcpdjobpqhme4re2jse3/post/3n5hd7uz43k2j",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
+    {
+      "id": "6e830a04081772413aab",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:bx5nu67ampot23qn6jtkoe5z/app.bsky.feed.post/3n5hcxs3bm22c",
+      "author": "BrownGirlNYC🗽",
+      "handle": "browngirlnyc.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:bx5nu67ampot23qn6jtkoe5z/bafkreihrqftxvz6fplarm5ht4nzysmwnegu3a5dyggnyvz7ryxwxyukobq",
+      "text": "Now that KAT got the bag for Xmas, I hope it converts into some “W”ins!! Let’s GOOO!! #Knickssky",
+      "published_at": "2026-12-25T00:16:16.228Z",
+      "url": "https://bsky.app/profile/did:plc:bx5nu67ampot23qn6jtkoe5z/post/3n5hcxs3bm22c",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 2
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:bx5nu67ampot23qn6jtkoe5z/post/3n5hcxs3bm22c",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
     {
       "id": "539efe9cb6ca4e64783c",
       "type": "social",
@@ -137,8 +319,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 0,
-        "reposts": 0,
-        "likes": 0
+        "reposts": 1,
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -319,8 +501,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 0,
-        "reposts": 1,
-        "likes": 8
+        "reposts": 2,
+        "likes": 12
       },
       "team": "NYK",
       "presentation": {
@@ -332,6 +514,28 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
+    },
+    {
+      "id": "50c342a779f7b5e4808b",
+      "type": "article",
+      "source": "CBS Sports",
+      "source_key": "cbs_sports_nba",
+      "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension after ugly standoff, per report",
+      "summary": "The new deal will keep Towns in town through the 2030-31 season",
+      "author": "Sam Quinn",
+      "published_at": "2026-12-24T23:57:28.000Z",
+      "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/",
+      "image_url": "https://sportshub.cbsistatic.com/i/2026/12/24/3f6c5cde-b37d-4cdc-9f5a-3c31c06e4e8b/kat-getty-1.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/"
+      },
+      "image_status": "available",
+      "image_source": "source_feed",
+      "cluster_id": "cluster_697f7b0f27a1"
     },
     {
       "id": "da92ca2ad7562b931fdc",
@@ -353,9 +557,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 0,
+        "replies": 1,
         "reposts": 0,
-        "likes": 6
+        "likes": 8
       },
       "team": "NYK",
       "presentation": {
@@ -423,7 +627,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 1,
-        "likes": 16
+        "likes": 17
       },
       "team": "NYK",
       "presentation": {
@@ -490,8 +694,7 @@
         "url": "https://sports.yahoo.com/nba/articles/karl-anthony-towns-signing-four-234712982.html"
       },
       "image_status": "available",
-      "image_source": "source_feed",
-      "cluster_id": "cluster_697f7b0f27a1"
+      "image_source": "source_feed"
     },
     {
       "id": "04b4ee3c468dcfa1e30b",
@@ -499,11 +702,11 @@
       "source": "Hoops Rumors",
       "source_key": "hoops_rumors",
       "title": "Karl-Anthony Towns, Knicks Agree To Four-Year Extension",
-      "summary": "Star center Karl-Anthony Towns has agreed to a four-year, $220MM extension with the Knicks, agent Jessica Holtz tells ESPN’s Shams Charania (Twitter link). The final season (2030/31) of Towns’ extension features a player option, a league source tells Ian Begley of SNY.tv (Twitter link). Towns sent out a tweet before Charania indicating that a deal […]",
+      "summary": "Star center Karl-Anthony Towns has agreed to a four-year, $220MM extension with the Knicks, agent Jessica Holtz tells ESPN’s Shams Charania (Twitter link). The final season (2030/31) of Towns’ extension is a player option, a league source tells Ian Begley of SNY.tv (Twitter link). Towns sent out a tweet before Charania indicating that a deal […]",
       "author": "Rory Maher",
       "published_at": "2026-12-24T23:45:51.000Z",
       "url": "https://www.hoopsrumors.com/2026/12/karl-anthony-towns-knicks-agree-to-four-year-extension.html",
-      "image_url": "https://cdn.hoopsrumors.com/files/2026/10/Karl-Anthony-Towns-900x600.jpg",
+      "image_url": "https://www.hoopsrumors.com/files/2026/12/Karl-Anthony-Towns-vert-200x300.jpg",
       "team": "NYK",
       "presentation": {
         "open_mode": "drawer",
@@ -512,8 +715,7 @@
         "url": "https://www.hoopsrumors.com/2026/12/karl-anthony-towns-knicks-agree-to-four-year-extension.html"
       },
       "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-25T00:00:28.553Z",
+      "image_source": "source_feed",
       "cluster_id": "cluster_697f7b0f27a1"
     },
     {
@@ -604,7 +806,8 @@
       },
       "image_status": "available",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-25T00:00:28.553Z"
+      "image_checked_at": "2026-12-25T00:00:28.553Z",
+      "cluster_id": "cluster_697f7b0f27a1"
     },
     {
       "id": "ca42ad175b2d24056043",
@@ -1458,79 +1661,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "98810e9385c5154ddc06",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:wcthfe6ptjk4im6m6k7ouh4k/app.bsky.feed.post/3n5ghcovd3i25",
-      "author": "Knicks Film School",
-      "handle": "knickfilmskool.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:wcthfe6ptjk4im6m6k7ouh4k/bafkreiaua7de7rkwqcwzge56kmoxfdzuu47lfisptlzntxq3td4u4ek4ki",
-      "text": "Knicks losing streak continues after another ugly loss. Too many questions, not enough answers. Champs need to get their mind right with the Spurs looking for revenge on Christmas Day\n\nBOCKER BREAKDOWN 🗣️ @jeffjsays.bsky.social",
-      "published_at": "2026-12-24T16:01:17.198Z",
-      "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n5ghcovd3i25",
-      "image_url": "https://video.bsky.app/watch/did%3Aplc%3Awcthfe6ptjk4im6m6k7ouh4k/bafkreibyfsw6curb2i7iu7zi4bjjjv7jpgvvenzku3wrzbwttygtboqfpu/thumbnail.jpg",
-      "video_url": "https://video.bsky.app/watch/did%3Aplc%3Awcthfe6ptjk4im6m6k7ouh4k/bafkreibyfsw6curb2i7iu7zi4bjjjv7jpgvvenzku3wrzbwttygtboqfpu/playlist.m3u8",
-      "video_type": "application/vnd.apple.mpegurl",
-      "video_poster_url": "https://video.bsky.app/watch/did%3Aplc%3Awcthfe6ptjk4im6m6k7ouh4k/bafkreibyfsw6curb2i7iu7zi4bjjjv7jpgvvenzku3wrzbwttygtboqfpu/thumbnail.jpg",
-      "video_alt": null,
-      "video_aspect_ratio": {
-        "height": 1920,
-        "width": 1080
-      },
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 4
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n5ghcovd3i25",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "c0f62cd0f5cb934d2a40",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:vcumvue2gcsxexermtdg6cr7/app.bsky.feed.post/3n5gfsfxlfs2c",
-      "author": "Tommy Beer",
-      "handle": "tommybeernba.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:vcumvue2gcsxexermtdg6cr7/bafkreifi5xitqwmihnc6t7jaskafbqemysh5klbfju44ks527gz43xw6pe",
-      "text": "🚨 New Words 🚨\n\nThe Knicks Are Still Snoozing\n\nThe defending champs will wake up on Christmas morning with a .500 record and some increasingly concerning questions about what’s going on inside their locker room.\n\n📬 Freshly Delivered to Inboxes 📬\n\ntommybeer.substack.com/p/the-knicks...",
-      "published_at": "2026-12-24T15:34:17.244Z",
-      "url": "https://bsky.app/profile/did:plc:vcumvue2gcsxexermtdg6cr7/post/3n5gfsfxlfs2c",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vcumvue2gcsxexermtdg6cr7/bafkreigvps4e7plm2ou6nfq3alvrgshpr7ib3adbafyu5xvaeadmb2cxh4",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 1,
-        "reposts": 1,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:vcumvue2gcsxexermtdg6cr7/post/3n5gfsfxlfs2c",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "c0a332fe2f610aa7dacd",
       "type": "article",
       "source": "Yahoo Sports",
@@ -1547,41 +1677,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-more-lot-other-153000208.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "9372ed76c6fe6f73a4b9",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:cc7tzd4bb5sh6d5taioq256d/app.bsky.feed.post/3n5gejfko222a",
-      "author": "Ace Pedraza 🏳️‍🌈🇵🇷",
-      "handle": "candacepedraza.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:cc7tzd4bb5sh6d5taioq256d/bafkreigqneebffmbfvbumghcp3efqjqoepjcq5363fmt7x6s7nwvr7hqzi",
-      "text": "happy holidays to karl-anthony towns and landry shamet and sara boustany ONLY!",
-      "published_at": "2026-12-24T15:11:21.087Z",
-      "url": "https://bsky.app/profile/did:plc:cc7tzd4bb5sh6d5taioq256d/post/3n5gejfko222a",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cc7tzd4bb5sh6d5taioq256d/bafkreibd2dwrmwid6jvz7f66ackpummii3wmcw3w7zcfjt5cjfbsc2ljem",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 1,
-        "reposts": 1,
-        "likes": 28
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:cc7tzd4bb5sh6d5taioq256d/post/3n5gejfko222a",
-        "render_mode": "native_social_card"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1643,44 +1738,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "95b56280e90769624476",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:7okgq3dsknx6wmzaoltr3pe4/app.bsky.feed.post/3n5gctqkwt22g",
-      "author": "theSoreWinner",
-      "handle": "thesorewinner.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:7okgq3dsknx6wmzaoltr3pe4/bafkreidqr5kdqmnadsowlczvlg5rlonhgajkui7tk27rt34ljefbele4p4",
-      "text": "#KNICKS #KnicksBlueSkies #KnicksSky \n\nget right Christmas Day 🤨",
-      "published_at": "2026-12-24T14:41:20.689Z",
-      "url": "https://bsky.app/profile/did:plc:7okgq3dsknx6wmzaoltr3pe4/post/3n5gctqkwt22g",
-      "image_url": "https://video.bsky.app/watch/did%3Aplc%3A7okgq3dsknx6wmzaoltr3pe4/bafkreibr5pm77sayqjlbppzsjynpvshk6i6zaymlxo7wpsjduc3c6o56yu/thumbnail.jpg",
-      "video_url": "https://video.bsky.app/watch/did%3Aplc%3A7okgq3dsknx6wmzaoltr3pe4/bafkreibr5pm77sayqjlbppzsjynpvshk6i6zaymlxo7wpsjduc3c6o56yu/playlist.m3u8",
-      "video_type": "application/vnd.apple.mpegurl",
-      "video_poster_url": "https://video.bsky.app/watch/did%3Aplc%3A7okgq3dsknx6wmzaoltr3pe4/bafkreibr5pm77sayqjlbppzsjynpvshk6i6zaymlxo7wpsjduc3c6o56yu/thumbnail.jpg",
-      "video_alt": null,
-      "video_aspect_ratio": {
-        "height": 498,
-        "width": 498
-      },
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:7okgq3dsknx6wmzaoltr3pe4/post/3n5gctqkwt22g",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "52c092f4f30bf0277d8b",
       "type": "social",
       "source": "Bluesky",
@@ -1714,40 +1771,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "e17d6457c8d5fed36c35",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:cc7tzd4bb5sh6d5taioq256d/app.bsky.feed.post/3n5g6mavm6224",
-      "author": "Ace Pedraza 🏳️‍🌈🇵🇷",
-      "handle": "candacepedraza.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:cc7tzd4bb5sh6d5taioq256d/bafkreigqneebffmbfvbumghcp3efqjqoepjcq5363fmt7x6s7nwvr7hqzi",
-      "text": "the knicks literally can’t hurt me fr i’m drinking coquito today.",
-      "published_at": "2026-12-24T13:25:34.415Z",
-      "url": "https://bsky.app/profile/did:plc:cc7tzd4bb5sh6d5taioq256d/post/3n5g6mavm6224",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 4,
-        "reposts": 0,
-        "likes": 23
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:cc7tzd4bb5sh6d5taioq256d/post/3n5g6mavm6224",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
     },
     {
       "id": "7c5e22e1fb59f25e169a",
@@ -3511,15 +3534,17 @@
   "clusters": [
     {
       "id": "cluster_697f7b0f27a1",
-      "lead_item_id": "e657fd3b5a0d912cdc7a",
+      "lead_item_id": "d72129a7589a4525cc88",
       "item_ids": [
+        "d72129a7589a4525cc88",
         "e657fd3b5a0d912cdc7a",
-        "845e0c8a201f09bd4e20",
-        "04b4ee3c468dcfa1e30b"
+        "50c342a779f7b5e4808b",
+        "04b4ee3c468dcfa1e30b",
+        "dacde65bdfcbd2c38cce"
       ],
-      "source_count": 3,
-      "updated_at": "2026-12-25T00:09:37.000Z",
-      "title": "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension",
+      "source_count": 5,
+      "updated_at": "2026-12-25T00:23:42.000Z",
+      "title": "Knicks, Karl-Anthony Towns Agree to $220 Million Extension",
       "event_type": "extension",
       "entities": [
         "karl anthony towns"
