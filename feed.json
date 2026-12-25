@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T00:31:18.329Z",
+  "generated_at": "2026-12-25T00:45:23.378Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 29457,
+    "refresh_duration_ms": 4525,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 6
+        "items": 7
       },
       {
         "source_key": "cbs_sports_nba",
@@ -59,9 +59,8 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": false,
-        "items": 0,
-        "error": "This operation was aborted"
+        "ok": true,
+        "items": 1
       },
       {
         "source_key": "official_knicks_articles",
@@ -97,26 +96,32 @@
       "missing": 10,
       "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-25T00:31:18.329Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "e657fd3b5a0d912cdc7a",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension",
+      "summary": "The reigning NBA champion Knicks and Karl-Anthony Towns agreed on a four-year, $220 million extension, securing one of the team's cornerstones through the 2030-31 season.",
+      "author": "Vincent Goodwill",
+      "published_at": "2026-12-25T00:27:39.000Z",
+      "url": "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension",
+      "image_url": "https://a.espncdn.com/photo/2026/1108/r1742757_600x400_3-2.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension"
+      },
+      "image_status": "available",
+      "image_source": "source_feed",
+      "cluster_id": "cluster_697f7b0f27a1"
+    },
     {
       "id": "d72129a7589a4525cc88",
       "type": "article",
@@ -136,9 +141,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-karl-anthony-towns-agree-220-million-extension-01man7y6mhfx",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-25T00:30:52.418Z",
-      "image_source": "og:image",
       "image_status": "available",
+      "image_source": "og:image",
+      "image_checked_at": "2026-12-25T00:30:52.418Z",
       "cluster_id": "cluster_697f7b0f27a1"
     },
     {
@@ -163,7 +168,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -197,7 +202,7 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 0,
-        "reposts": 0,
+        "reposts": 1,
         "likes": 3
       },
       "team": "NYK",
@@ -210,6 +215,29 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
+    },
+    {
+      "id": "60c7d57bb2450f6c6abf",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Karl-Anthony Towns, New York Knicks agree to 4-year, $220 million extension",
+      "summary": "Karl Anthony Towns has agreed to a contract extension with the New York Knicks, ending a months-long stalemate on Christmas Eve.",
+      "author": null,
+      "published_at": "2026-12-25T00:22:22.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/karl-anthony-towns-york-knicks-002222333.html",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/5a44c52e64747ae472c719d29ba6af2853c282184039027157d56958e18abe74/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F32a61515802e0d4b320a18648f5fe1fd.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/karl-anthony-towns-york-knicks-002222333.html"
+      },
+      "image_checked_at": "2026-12-25T00:45:23.205Z",
+      "image_source": "og:image",
+      "image_status": "available",
+      "cluster_id": "cluster_697f7b0f27a1"
     },
     {
       "id": "60624a4b042261b98029",
@@ -231,9 +259,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 0,
+        "replies": 1,
         "reposts": 1,
-        "likes": 11
+        "likes": 14
       },
       "team": "NYK",
       "presentation": {
@@ -336,7 +364,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 1,
-        "likes": 2
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -348,28 +376,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "e657fd3b5a0d912cdc7a",
-      "type": "article",
-      "source": "ESPN",
-      "source_key": "espn",
-      "title": "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension",
-      "summary": "The reigning NBA champion Knicks and Karl-Anthony Towns agreed on a four-year, $220 million extension, securing one of the team's cornerstones through the 2030-31 season.",
-      "author": null,
-      "published_at": "2026-12-25T00:09:37.000Z",
-      "url": "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension",
-      "image_url": "https://a.espncdn.com/photo/2026/1108/r1742757_600x400_3-2.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension"
-      },
-      "image_status": "available",
-      "image_source": "source_feed",
-      "cluster_id": "cluster_697f7b0f27a1"
     },
     {
       "id": "95aae064838d0326044c",
@@ -482,7 +488,7 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 1,
+        "replies": 2,
         "reposts": 0,
         "likes": 2
       },
@@ -516,9 +522,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 0,
+        "replies": 1,
         "reposts": 2,
-        "likes": 12
+        "likes": 16
       },
       "team": "NYK",
       "presentation": {
@@ -643,7 +649,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 1,
-        "likes": 17
+        "likes": 18
       },
       "team": "NYK",
       "presentation": {
@@ -789,8 +795,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 1,
-        "reposts": 0,
-        "likes": 7
+        "reposts": 1,
+        "likes": 10
       },
       "team": "NYK",
       "presentation": {
@@ -822,8 +828,7 @@
       },
       "image_status": "available",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-25T00:00:28.553Z",
-      "cluster_id": "cluster_697f7b0f27a1"
+      "image_checked_at": "2026-12-25T00:00:28.553Z"
     },
     {
       "id": "ca42ad175b2d24056043",
@@ -3523,44 +3528,22 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-24T07:30:25.823Z"
-    },
-    {
-      "id": "00bcdb5fe82f57a9ccd3",
-      "type": "article",
-      "source": "Hoops Rumors",
-      "source_key": "hoops_rumors",
-      "title": "Injury Notes: Clarkson, Reed, Green, Gillespie, Kennard, Caruso, Murray",
-      "summary": "Jordan Clarkson, who is dealing with plantar fasciitis, still hasn’t progressed to basketball activities and will be reevaluated in one week, according to Stefan Bondy of the New York Post. The Knicks reserve guard hasn’t played since Nov. 17, a stretch of 15 games. Clarkson is on a veteran’s minimum contract and will be a […]",
-      "author": "Dana Gauruder",
-      "published_at": "2026-12-18T04:45:58.000Z",
-      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-clarkson-reed-green-gillespie-kennard-caruso-murray.html",
-      "image_url": "https://cdn.hoopsrumors.com/files/2026/03/Jordan-Clarkson-900x600.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.hoopsrumors.com/2026/12/injury-notes-clarkson-reed-green-gillespie-kennard-caruso-murray.html"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-24T18:45:47.429Z"
     }
   ],
   "clusters": [
     {
       "id": "cluster_697f7b0f27a1",
-      "lead_item_id": "d72129a7589a4525cc88",
+      "lead_item_id": "e657fd3b5a0d912cdc7a",
       "item_ids": [
-        "d72129a7589a4525cc88",
         "e657fd3b5a0d912cdc7a",
+        "d72129a7589a4525cc88",
+        "60c7d57bb2450f6c6abf",
         "50c342a779f7b5e4808b",
-        "04b4ee3c468dcfa1e30b",
-        "dacde65bdfcbd2c38cce"
+        "04b4ee3c468dcfa1e30b"
       ],
       "source_count": 5,
-      "updated_at": "2026-12-25T00:23:42.000Z",
-      "title": "Knicks, Karl-Anthony Towns Agree to $220 Million Extension",
+      "updated_at": "2026-12-25T00:27:39.000Z",
+      "title": "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension",
       "event_type": "extension",
       "entities": [
         "karl anthony towns"
