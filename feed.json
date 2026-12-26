@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-26T16:00:53.588Z",
+  "generated_at": "2026-12-26T16:15:26.789Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 3297,
+    "refresh_duration_ms": 4743,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -55,7 +55,7 @@
       {
         "source_key": "cbs_sports_nba",
         "ok": true,
-        "items": 8
+        "items": 7
       },
       {
         "source_key": "fox_sports_nba",
@@ -94,28 +94,47 @@
     "images": {
       "available": 109,
       "missing": 11,
-      "article_pages_checked": 1
+      "article_pages_checked": 2
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-26T16:00:53.588Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "cfdddd9a5df76576537c",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_courtside_knicks",
+      "source_feed": "Bluesky · Courtside Knicks",
+      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n5lieep2se2y",
+      "author": "Courtside Knicks",
+      "handle": "courtsideknicks.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
+      "text": "Knicks fall ninety-three to ninety-one to Spurs on Christmas as losing streak continues. Towns limits Wembanyama's efficiency before fouling out. via Sports Illustrated",
+      "published_at": "2026-12-26T16:03:25.876Z",
+      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5lieep2se2y",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreigy3w4qredhf6co23gn4kwl546szg6624eza4dykk6hxblcjq7byy",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5lieep2se2y",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "d02758e7b29018e92d1c",
       "type": "social",
@@ -196,7 +215,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -230,8 +249,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 1,
-        "reposts": 0,
-        "likes": 1
+        "reposts": 1,
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -297,6 +316,27 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5lbug4dja2c",
         "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "1f7e03f3c56af839a1c2",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "What we learned from the Spurs win over the Knicks",
+      "summary": "Sometimes regular season wins feel like they count extra, considering the history with an opponent.",
+      "author": null,
+      "published_at": "2026-12-26T14:00:00.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/learned-spurs-win-over-knicks-140000104.html",
+      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/f2f2896b5282390214d10f64e2b1e654.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/learned-spurs-win-over-knicks-140000104.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1071,27 +1111,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n5js4yw5ir2p",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "b7bc4b6a0aab20af59ad",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Knicks’ Mike Brown takes aim at referees over wide free-throw discrepancy: ‘Hard to overcome’",
-      "summary": "After the Knicks absorbed their 10th loss in their last 13 games — and fell under .500 for the season — it wasn’t his own team that Mike Brown first addressed in his postgame presser.",
-      "author": null,
-      "published_at": "2026-12-25T23:51:54.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-mike-brown-takes-aim-235154510.html",
-      "image_url": "https://media.zenfs.com/en/ny_post_sports_articles_389/623b4203c1aa8445877c6d984334c2ce.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/knicks-mike-brown-takes-aim-235154510.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -1963,9 +1982,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-mike-brown-taking-too-much-blame-team-s-disappointing-season-01mamkmtj3vm",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-26T16:15:26.467Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-25T16:00:36.659Z"
+      "image_status": "available"
     },
     {
       "id": "41a74e64a9e2123a028d",
@@ -2006,9 +2025,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-towns-trade-talk-brown-clarkson.html"
       },
-      "image_checked_at": "2026-12-26T16:00:31.156Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-26T16:00:31.156Z"
     },
     {
       "id": "575915137acc24f9cd78",
@@ -3146,41 +3165,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "c926ec3370e81ec259e5",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_courtside_knicks",
-      "source_feed": "Bluesky · Courtside Knicks",
-      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n5eylnc2gp22",
-      "author": "Courtside Knicks",
-      "handle": "courtsideknicks.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
-      "text": "Jalen Brunson, Mikal Bridges, Josh Hart, OG Anunoby and Karl-Anthony Towns start Wednesday against Utah. via NBC Sports",
-      "published_at": "2026-12-24T02:05:11.474Z",
-      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5eylnc2gp22",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreicr45gjrzdgkzij7wum4q6oirrxoiqfwjfwss5szt673kzrcago2q",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5eylnc2gp22",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "756dd75618efb547b71a",
       "type": "article",
       "source": "Hoops Rumors",
@@ -3244,9 +3228,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/breakups-hard-knicks-core-trending-towards-separation-01maea2c6xns",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-26T16:15:26.468Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-25T16:15:24.358Z"
+      "image_status": "available"
     },
     {
       "id": "1ad31b351e5e483d64b2",
