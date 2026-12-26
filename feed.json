@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-26T18:15:59.051Z",
+  "generated_at": "2026-12-26T18:30:46.201Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 3521,
+    "refresh_duration_ms": 24440,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -94,28 +94,34 @@
     "images": {
       "available": 111,
       "missing": 9,
-      "article_pages_checked": 0
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-26T18:15:59.051Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "50c342a779f7b5e4808b",
+      "type": "article",
+      "source": "CBS Sports",
+      "source_key": "cbs_sports_nba",
+      "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
+      "summary": "Despite trade rumors amid a disappointing season, this long-term deal looks like a rededication to the Knicks core",
+      "author": "Sam Quinn",
+      "published_at": "2026-12-26T18:26:48.000Z",
+      "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/",
+      "image_url": "https://sportshub.cbsistatic.com/i/2026/12/24/3f6c5cde-b37d-4cdc-9f5a-3c31c06e4e8b/kat-getty-1.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/"
+      },
+      "image_status": "available",
+      "image_source": "source_feed",
+      "cluster_id": "cluster_697f7b0f27a1"
+    },
     {
       "id": "5b272a75a701a051dfcb",
       "type": "social",
@@ -136,9 +142,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 0,
+        "replies": 1,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -2473,28 +2479,6 @@
       "image_checked_at": "2026-12-26T01:00:32.527Z"
     },
     {
-      "id": "50c342a779f7b5e4808b",
-      "type": "article",
-      "source": "CBS Sports",
-      "source_key": "cbs_sports_nba",
-      "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
-      "summary": "Despite trade rumors amid a disappointing season, this long-term deal looks like a rededication to the Knicks core",
-      "author": "Sam Quinn",
-      "published_at": "2026-12-25T00:49:23.000Z",
-      "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/",
-      "image_url": "https://sportshub.cbsistatic.com/i/2026/12/24/3f6c5cde-b37d-4cdc-9f5a-3c31c06e4e8b/kat-getty-1.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/"
-      },
-      "image_status": "available",
-      "image_source": "source_feed",
-      "cluster_id": "cluster_697f7b0f27a1"
-    },
-    {
       "id": "d72129a7589a4525cc88",
       "type": "article",
       "source": "Sports Illustrated",
@@ -3158,9 +3142,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/tyler-kolek-making-it-increasingly-difficult-knicks-justify-limited-role-01maha7sv0g4",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-26T18:30:45.743Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-25T18:15:24.210Z"
+      "image_status": "available"
     },
     {
       "id": "abecdf8c9dfd9380c198",
@@ -3536,6 +3520,24 @@
   ],
   "clusters": [
     {
+      "id": "cluster_697f7b0f27a1",
+      "lead_item_id": "50c342a779f7b5e4808b",
+      "item_ids": [
+        "50c342a779f7b5e4808b",
+        "04b4ee3c468dcfa1e30b",
+        "e657fd3b5a0d912cdc7a",
+        "6c7899afdf6b8aec31f2",
+        "d72129a7589a4525cc88"
+      ],
+      "source_count": 5,
+      "updated_at": "2026-12-26T18:26:48.000Z",
+      "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
+      "event_type": "extension",
+      "entities": [
+        "karl anthony towns"
+      ]
+    },
+    {
       "id": "cluster_452694b55a1e",
       "lead_item_id": "708d50b133580c7427bd",
       "item_ids": [
@@ -3547,24 +3549,6 @@
       "source_count": 4,
       "updated_at": "2026-12-26T14:47:08.000Z",
       "title": "Karl-Anthony Towns’ extension is a godsend for Knicks’ future cap outlook",
-      "event_type": "extension",
-      "entities": [
-        "karl anthony towns"
-      ]
-    },
-    {
-      "id": "cluster_697f7b0f27a1",
-      "lead_item_id": "04b4ee3c468dcfa1e30b",
-      "item_ids": [
-        "04b4ee3c468dcfa1e30b",
-        "e657fd3b5a0d912cdc7a",
-        "6c7899afdf6b8aec31f2",
-        "50c342a779f7b5e4808b",
-        "d72129a7589a4525cc88"
-      ],
-      "source_count": 5,
-      "updated_at": "2026-12-26T03:00:51.000Z",
-      "title": "Karl-Anthony Towns, Knicks Finalize Four-Year Extension",
       "event_type": "extension",
       "entities": [
         "karl anthony towns"
