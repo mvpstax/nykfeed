@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-26T13:30:52.367Z",
+  "generated_at": "2026-12-26T13:45:22.898Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 3985,
+    "refresh_duration_ms": 5035,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -92,30 +92,49 @@
       }
     ],
     "images": {
-      "available": 108,
-      "missing": 12,
-      "article_pages_checked": 0
+      "available": 109,
+      "missing": 11,
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-26T13:30:52.367Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "c12eb916378c02d9bcbd",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:j4spygbxn74y4dx2qejadwvk/app.bsky.feed.post/3n5l7sc6oek2e",
+      "author": "Adam Zagoria",
+      "handle": "adamzagoria.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:j4spygbxn74y4dx2qejadwvk/bafkreihphjbhoytwx4l4nqhz5xg32puaysk7grujsxk4ryscwxv3lqmqoq",
+      "text": "‘That’s a dirty play’: Charles Barkley calls out Knicks’ KAT for dangerous play on Wemby\n\nwww.nj.com/knicks/2026/...",
+      "published_at": "2026-12-26T13:30:09.523Z",
+      "url": "https://bsky.app/profile/did:plc:j4spygbxn74y4dx2qejadwvk/post/3n5l7sc6oek2e",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:j4spygbxn74y4dx2qejadwvk/bafkreibpr2e7rgod2svrbloz5zgs7azug4cwncwmjp2mogqvhowvviea24",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:j4spygbxn74y4dx2qejadwvk/post/3n5l7sc6oek2e",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "e5e3cefab429b42afbe0",
       "type": "social",
@@ -280,7 +299,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -1612,40 +1631,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "09293a9163556e69dbb6",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:rxyiusciuniq4bcggehjmxvg/app.bsky.feed.post/3n5jfqdiqpk2l",
-      "author": "Omar Zahran",
-      "handle": "omarzahran.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:rxyiusciuniq4bcggehjmxvg/bafkreifch3thfls64d6coznlndbl5llwg43dzccfrm7v6654rz3767br4e",
-      "text": "Despite the loss, I thought the Knicks looked good defensively for the first time in weeks today. The close outs had more urgency and the screen navigation was mostly solid. The KAT landing zone fouls being the obvious blemish in the defensive effort of course.",
-      "published_at": "2026-12-25T20:11:06.766Z",
-      "url": "https://bsky.app/profile/did:plc:rxyiusciuniq4bcggehjmxvg/post/3n5jfqdiqpk2l",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 8
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:rxyiusciuniq4bcggehjmxvg/post/3n5jfqdiqpk2l",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
       "id": "e174fbcb4c33862e7d73",
       "type": "social",
       "source": "Bluesky",
@@ -2915,9 +2900,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-fans-shouldnt-hold-their-breaths-for-a-season-saving-trade-01maj6av18xm",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-26T13:45:22.360Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-25T13:45:21.214Z"
+      "image_status": "available"
     },
     {
       "id": "20b5ab794025ca3251be",
