@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-26T23:16:34.680Z",
+  "generated_at": "2026-12-26T23:30:25.522Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 28581,
+    "refresh_duration_ms": 5263,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 7
+        "items": 8
       },
       {
         "source_key": "cbs_sports_nba",
@@ -59,9 +59,8 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": false,
-        "items": 0,
-        "error": "This operation was aborted"
+        "ok": true,
+        "items": 1
       },
       {
         "source_key": "official_knicks_articles",
@@ -97,23 +96,7 @@
       "missing": 10,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-26T23:16:34.680Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -183,6 +166,27 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n5m7wwxeud22",
         "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "5f80c2351de072234c71",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "With Knicks still sputtering, they’re preaching patience as big questions loom",
+      "summary": "The Knicks felt good about their performance against the Spurs, even in a defeat that dropped the defending champions below .500.",
+      "author": null,
+      "published_at": "2026-12-26T23:03:48.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-still-sputtering-preaching-patience-230348622.html",
+      "image_url": "https://media.zenfs.com/en/ny_post_sports_articles_389/92ca479acdd692ef837632b3ce28d53a.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/knicks-still-sputtering-preaching-patience-230348622.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -3489,30 +3493,7 @@
         "url": "https://www.hoopsrumors.com/2026/12/josh-hart-trades-will-be-made-if-the-knicks-dont-start-winning.html"
       },
       "image_status": "available",
-      "image_source": "source_feed",
-      "cluster_id": "cluster_19f8b8ac0cb5"
-    },
-    {
-      "id": "4c47b69b0f3ebb496992",
-      "type": "article",
-      "source": "ESPN",
-      "source_key": "espn",
-      "title": "Josh Hart warns 'trades will be made' if Knicks don't improve",
-      "summary": "Josh Hart warned that if the Knicks, now a game away from .500 after falling at Cleveland on Monday, don't turn it around, \"trades will be made.\"",
-      "author": "Vincent Goodwill",
-      "published_at": "2026-12-22T12:58:59.000Z",
-      "url": "https://www.espn.com/nba/story/_/id/50855095/hart-warns-knicks-improve-trades-made",
-      "image_url": "https://a.espncdn.com/photo/2026/1222/r1763124_600x400_3-2.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.espn.com/nba/story/_/id/50855095/hart-warns-knicks-improve-trades-made"
-      },
-      "image_status": "available",
-      "image_source": "source_feed",
-      "cluster_id": "cluster_19f8b8ac0cb5"
+      "image_source": "source_feed"
     }
   ],
   "clusters": [
@@ -3564,21 +3545,6 @@
       "event_type": "extension",
       "entities": [
         "karl anthony towns"
-      ]
-    },
-    {
-      "id": "cluster_19f8b8ac0cb5",
-      "lead_item_id": "653cff704458a9ea3613",
-      "item_ids": [
-        "653cff704458a9ea3613",
-        "4c47b69b0f3ebb496992"
-      ],
-      "source_count": 2,
-      "updated_at": "2026-12-22T14:00:23.000Z",
-      "title": "Josh Hart: ‘Trades Will Be Made’ If Knicks Don’t Start Winning",
-      "event_type": "trade",
-      "entities": [
-        "josh hart"
       ]
     }
   ]
