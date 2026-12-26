@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-26T15:13:52.943Z",
+  "generated_at": "2026-12-26T15:15:24.104Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 6023,
+    "refresh_duration_ms": 5807,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,12 +50,12 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 3
+        "items": 2
       },
       {
         "source_key": "cbs_sports_nba",
         "ok": true,
-        "items": 7
+        "items": 8
       },
       {
         "source_key": "fox_sports_nba",
@@ -96,26 +96,45 @@
       "missing": 11,
       "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-26T15:13:52.943Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "d02758e7b29018e92d1c",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_courtside_knicks",
+      "source_feed": "Bluesky · Courtside Knicks",
+      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n5lf26l4ek22",
+      "author": "Courtside Knicks",
+      "handle": "courtsideknicks.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
+      "text": "Ben Stiller called out the officiating after the Knicks lost 93-91 to the Spurs on Christmas Day at Madison Square Garden. via ClutchPoints",
+      "published_at": "2026-12-26T15:04:02.697Z",
+      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5lf26l4ek22",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreifpvuxwcs4mphwa3xenup4d23eneuuicrqhghowt7u3mpkvi43pzy",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5lf26l4ek22",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "6f862b97693e30596c44",
       "type": "article",
@@ -135,9 +154,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/2-winners-1-loser-knicks-loss-vs-spurs-01mas9qwsh8w",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-26T15:00:31.642Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-26T15:00:31.642Z"
     },
     {
       "id": "fc55196dcb349c29f310",
@@ -1095,28 +1114,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "36dfb3b96123bdbe338f",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Karl-Anthony Towns explains motivation behind taking discount with Knicks extension",
-      "summary": "“I wanna thank y’all for the last two years, welcoming me into New York,” Towns said before the Knicks’ 93-91 loss to the Spurs on Friday. “And here’s to many more years to come.”",
-      "author": null,
-      "published_at": "2026-12-25T23:35:55.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/karl-anthony-towns-explains-motivation-233555928.html",
-      "image_url": "https://media.zenfs.com/en/ny_post_sports_articles_389/be4871cb667a6edaa1c14266df3d5ed9.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/karl-anthony-towns-explains-motivation-233555928.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed",
-      "cluster_id": "cluster_697f7b0f27a1"
     },
     {
       "id": "4b4c9cabbd1fabf9ee5d",
@@ -3168,41 +3165,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "a69913fbc0b55854922c",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_courtside_knicks",
-      "source_feed": "Bluesky · Courtside Knicks",
-      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n5evbma4or2n",
-      "author": "Courtside Knicks",
-      "handle": "courtsideknicks.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
-      "text": "Three Trade Proposals to Help Knicks Turn Around Their Sputtering Season (via Sports Illustrated)",
-      "published_at": "2026-12-24T01:05:53.593Z",
-      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5evbma4or2n",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreiguamq7bzmuwkmo5x525v52zgeg3rctrulxprxrctdkjuau4k5hvq",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5evbma4or2n",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "756dd75618efb547b71a",
       "type": "article",
       "source": "Hoops Rumors",
@@ -3572,6 +3534,28 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
+    },
+    {
+      "id": "162b08ffec0a4feb4794",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Knicks Notes: Brunson, Center Targets, Starters, Rings",
+      "summary": "Jalen Brunson recently received a cortisone shot in his sore left wrist, reports Stefan Bondy of The New York Post. The Knicks’ captain and star point guard, who underwent surgery on his shooting wrist in July after initially suffering a tendon injury during the conference finals, is out Monday due to wrist soreness and is […]",
+      "author": "Rory Maher",
+      "published_at": "2026-12-22T00:56:45.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-brunson-center-targets-starters-rings.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/12/Jalen-Brunson-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-brunson-center-targets-starters-rings.html"
+      },
+      "image_checked_at": "2026-12-26T15:15:23.913Z",
+      "image_source": "og:image",
+      "image_status": "available"
     }
   ],
   "clusters": [
@@ -3580,13 +3564,12 @@
       "lead_item_id": "04b4ee3c468dcfa1e30b",
       "item_ids": [
         "04b4ee3c468dcfa1e30b",
-        "36dfb3b96123bdbe338f",
         "e657fd3b5a0d912cdc7a",
         "6c7899afdf6b8aec31f2",
         "50c342a779f7b5e4808b",
         "d72129a7589a4525cc88"
       ],
-      "source_count": 6,
+      "source_count": 5,
       "updated_at": "2026-12-26T03:00:51.000Z",
       "title": "Karl-Anthony Towns, Knicks Finalize Four-Year Extension",
       "event_type": "extension",
