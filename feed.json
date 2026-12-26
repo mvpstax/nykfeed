@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-26T02:31:10.523Z",
+  "generated_at": "2026-12-26T02:45:45.718Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 3824,
+    "refresh_duration_ms": 24074,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,8 +28,9 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -93,25 +94,9 @@
     "images": {
       "available": 106,
       "missing": 14,
-      "article_pages_checked": 0
+      "article_pages_checked": 3
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-26T02:31:10.523Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -630,7 +615,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 1,
-        "likes": 9
+        "likes": 10
       },
       "team": "NYK",
       "presentation": {
@@ -2207,27 +2192,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "23ff987bdd8a9753c461",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "BREAKING: KAT Extends",
-      "summary": "A mini-Christmas Eve newsletter to process the big news.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-25T04:33:41.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/breaking-kat-extends",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!p-zA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHaV3wCTWkAAgMqO.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/breaking-kat-extends"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "65889ee08adf1e4b02b0",
       "type": "article",
       "source": "Hoops Rumors",
@@ -3072,27 +3036,6 @@
       "image_checked_at": "2026-12-25T13:45:21.214Z"
     },
     {
-      "id": "00ff979d8810e165baaf",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Holiday Blues",
-      "summary": "The Knicks reached a new rock bottom. How long until they reach a new one is anyone’s guess.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-24T10:01:55.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/holiday-blues",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!-lnn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2135919390201688064.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/holiday-blues"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "20b5ab794025ca3251be",
       "type": "article",
       "source": "ESPN",
@@ -3558,25 +3501,71 @@
       "image_checked_at": "2026-12-26T00:30:41.843Z"
     },
     {
-      "id": "78762cf026d8b313c0e2",
+      "id": "661bc0433ed8a21119da",
       "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "3-Point Barrage",
-      "summary": "Is Mike Brown’s scheme to blame for New York’s woes? Let’s dig into the tape to get answers.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-23T10:01:53.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/3-point-barrage",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!Goeq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F706c832e-74b8-4f41-b796-76301985745f_2548x1396.png",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Bucks Rumors: Front Office, Herro, Jaquez, Rollins",
+      "summary": "After dismissing general manager Jon Horst on Tuesday, the Bucks don’t intend to name an individual executive as their interim general manager, according to reports from Jim Owczarski of The Milwaukee Journal Sentinel and Marc Stein of The Stein Line (Twitter link). As Owczarski and Stein explain, current executives like Milt Newton (assistant GM), Dave […]",
+      "author": "Luke Adams",
+      "published_at": "2026-12-23T02:32:32.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/bucks-rumors-front-office-herro-jaquez-rollins.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2023/10/Bucks-logo-900x600.jpg",
       "team": "NYK",
       "presentation": {
         "open_mode": "drawer",
         "embed_attempt": true,
         "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/3-point-barrage"
+        "url": "https://www.hoopsrumors.com/2026/12/bucks-rumors-front-office-herro-jaquez-rollins.html"
       },
-      "image_status": "available",
-      "image_source": "source_feed"
+      "image_checked_at": "2026-12-26T02:45:45.485Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
+      "id": "5d00ce0b03a6ebaac786",
+      "type": "article",
+      "source": "Sports Illustrated",
+      "source_key": "sports_illustrated_knicks",
+      "title": "Re-Grading 7 of Knicks' Offseason Decisions After 15-14 Start",
+      "summary": "The Knicks brought most of last year's team back in free agency, with one big exception, and those moves have mostly paid off.",
+      "author": "Scott Davis",
+      "published_at": "2026-12-23T01:00:00.000Z",
+      "url": "https://www.si.com/nba/knicks/onsi/re-grading-7-of-knicks-offseason-decisions-after-15-14-start-01ma4h4nx3gj",
+      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_5214,h_2932/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01ma4hnsz6hmbzdbb3rh.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://www.si.com/nba/knicks/onsi/re-grading-7-of-knicks-offseason-decisions-after-15-14-start-01ma4h4nx3gj",
+        "render_mode": "article_preview"
+      },
+      "image_checked_at": "2026-12-26T02:45:45.486Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
+      "id": "6e45796481153dbc2f47",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Injury Notes: Warriors, Rockets, LeBron, Brunson, Blazers, Wolves",
+      "summary": "The Warriors have ruled out guard Stephen Curry (right elbow injury management), forward Draymond Green (left abdominal injury management), and center Al Horford (bilateral low back injury management) for Tuesday’s home game against Dallas, according to Anthony Slater of ESPN. As Slater observes, Tuesday’s game is the front end of a back-to-back, so he expects […]",
+      "author": "Luke Adams",
+      "published_at": "2026-12-23T00:16:20.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-warriors-rockets-lebron-brunson-blazers-wolves.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/10/Stephen-Curry-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/injury-notes-warriors-rockets-lebron-brunson-blazers-wolves.html"
+      },
+      "image_checked_at": "2026-12-26T02:45:45.486Z",
+      "image_source": "og:image",
+      "image_status": "available"
     }
   ],
   "clusters": [
