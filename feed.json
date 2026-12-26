@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-26T00:46:34.134Z",
+  "generated_at": "2026-12-26T01:00:32.947Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 29043,
+    "refresh_duration_ms": 5161,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 14
+        "items": 13
       },
       {
         "source_key": "cbs_sports_nba",
@@ -59,9 +59,8 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": false,
-        "items": 0,
-        "error": "This operation was aborted"
+        "ok": true,
+        "items": 1
       },
       {
         "source_key": "official_knicks_articles",
@@ -97,26 +96,44 @@
       "missing": 15,
       "article_pages_checked": 3
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-26T00:46:34.134Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "0d7138b8d448147ae99a",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:vrahtax2rt4snds5r4bk53d4/app.bsky.feed.post/3n5jvqxosec2l",
+      "author": "🏆KonaBrunson🏆",
+      "handle": "konabrunson.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:vrahtax2rt4snds5r4bk53d4/bafkreifxmn34rxudffcgwa6nlbv5l6cgy3r32ld3olwyyto44msxcya2yy",
+      "text": "Leon Rose…now that im done with the family Christmas presents etc etc \n\nThese Knicks cannot be the same personnel in January. Can’t. \n\nIf you don’t make a trade, we will be booing the team at home. You and Dolan can have fun with that.",
+      "published_at": "2026-12-26T00:57:47.805Z",
+      "url": "https://bsky.app/profile/did:plc:vrahtax2rt4snds5r4bk53d4/post/3n5jvqxosec2l",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:vrahtax2rt4snds5r4bk53d4/post/3n5jvqxosec2l",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
     {
       "id": "3432e3549a6272022ae7",
       "type": "social",
@@ -1589,40 +1606,6 @@
       "image_status": "not_provided"
     },
     {
-      "id": "e011a1cbfd9df57fd466",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:eaqgrmmyl33xtf6uwopzekkw/app.bsky.feed.post/3n5jeohrp7s2n",
-      "author": "theycallmetak",
-      "handle": "theycallmetak.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:eaqgrmmyl33xtf6uwopzekkw/bafkreih77o2ca4wu2uftvhnteoggr6p2rby6xq4ntyjs6rmfdlyci4dtvi",
-      "text": "#KnicksLose on Christmas day at the Garden. KAT fouled out. Poor three point defense and poor three point shooting, plus another really bad whistle. JC is back, and it could be worse. Honestly we've seen worse, and this is about the game I expected. Good effort level, bad refereeing. #NewYorkForever",
-      "published_at": "2026-12-25T19:52:10.404Z",
-      "url": "https://bsky.app/profile/did:plc:eaqgrmmyl33xtf6uwopzekkw/post/3n5jeohrp7s2n",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 1,
-        "likes": 6
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:eaqgrmmyl33xtf6uwopzekkw/post/3n5jeohrp7s2n",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
       "id": "03bccd2fd4eceaddf600",
       "type": "article",
       "source": "Hoops Rumors",
@@ -2061,27 +2044,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "eece867c7f5b7a9edfc7",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "What Karl-Anthony Towns’ new $220 million contract means for Knicks’ cap flexibility",
-      "summary": "By giving Karl-Anthony Towns a four-year, $220 million extension, the Knicks will avoid much tougher decisions this offseason.",
-      "author": null,
-      "published_at": "2026-12-25T13:58:36.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/karl-anthony-towns-220-million-135836554.html",
-      "image_url": "https://media.zenfs.com/en/ny_post_sports_articles_389/60ad414cbdceb889e707845c94762579.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/karl-anthony-towns-220-million-135836554.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "4ea423c0cb5df9b89b44",
       "type": "article",
       "source": "ESPN",
@@ -2391,9 +2353,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/josh-hart-might-beyond-point-no-return-knicks-01mammt69jye",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-26T01:00:32.527Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-25T01:00:29.020Z"
+      "image_status": "available"
     },
     {
       "id": "50c342a779f7b5e4808b",
@@ -2436,9 +2398,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-karl-anthony-towns-agree-220-million-extension-01man7y6mhfx",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-26T00:45:46.626Z",
-      "image_source": "og:image",
       "image_status": "available",
+      "image_source": "og:image",
+      "image_checked_at": "2026-12-26T00:45:46.626Z",
       "cluster_id": "cluster_697f7b0f27a1"
     },
     {
@@ -3255,9 +3217,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/injury-notes-brooks-peat-brunson-morant-wolves-more.html"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-26T01:00:32.528Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-25T01:00:29.021Z"
+      "image_status": "available"
     },
     {
       "id": "c39da7f3d551e6e0f385",
@@ -3564,9 +3526,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/bucks-rumors-front-office-herro-jaquez-rollins.html"
       },
-      "image_checked_at": "2026-12-26T00:45:46.627Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-26T00:45:46.627Z"
     },
     {
       "id": "5d00ce0b03a6ebaac786",
@@ -3587,7 +3549,29 @@
         "url": "https://www.si.com/nba/knicks/onsi/re-grading-7-of-knicks-offseason-decisions-after-15-14-start-01ma4h4nx3gj",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-26T00:45:46.627Z",
+      "image_status": "available",
+      "image_source": "og:image",
+      "image_checked_at": "2026-12-26T00:45:46.627Z"
+    },
+    {
+      "id": "6e45796481153dbc2f47",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Injury Notes: Warriors, Rockets, LeBron, Brunson, Blazers, Wolves",
+      "summary": "The Warriors have ruled out guard Stephen Curry (right elbow injury management), forward Draymond Green (left abdominal injury management), and center Al Horford (bilateral low back injury management) for Tuesday’s home game against Dallas, according to Anthony Slater of ESPN. As Slater observes, Tuesday’s game is the front end of a back-to-back, so he expects […]",
+      "author": "Luke Adams",
+      "published_at": "2026-12-23T00:16:20.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-warriors-rockets-lebron-brunson-blazers-wolves.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/10/Stephen-Curry-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/injury-notes-warriors-rockets-lebron-brunson-blazers-wolves.html"
+      },
+      "image_checked_at": "2026-12-26T01:00:32.528Z",
       "image_source": "og:image",
       "image_status": "available"
     }
