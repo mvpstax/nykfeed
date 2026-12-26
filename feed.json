@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-26T05:15:43.430Z",
+  "generated_at": "2026-12-26T05:30:51.983Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 3698,
+    "refresh_duration_ms": 29347,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 6
+        "items": 5
       },
       {
         "source_key": "cbs_sports_nba",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -96,23 +97,7 @@
       "missing": 14,
       "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-26T05:15:43.430Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -1503,28 +1488,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "60b4244251d977b8f561",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "This time Victor Wembanyama, Spurs are better clutch team, beat Knicks in Madison Square Garden",
-      "summary": "Wembanyama scored 18 of his 41 in the fourth quarter.",
-      "author": null,
-      "published_at": "2026-12-25T20:16:06.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/time-victor-wembanyama-spurs-better-201606817.html",
-      "image_url": "https://s.yimg.com/lo/mysterio/api/96e700784b5a2efa4a7df76dc56e637dea4cb171b95fc2e05f3b62b6ce2542c0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnbcsports.com%2Fe25fdbab62a844ab4a5f483c64e29b76.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/time-victor-wembanyama-spurs-better-201606817.html"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-25T20:30:24.613Z"
     },
     {
       "id": "09293a9163556e69dbb6",
@@ -3054,9 +3017,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/3-things-box-score-won-t-tell-you-after-knicks-loss-vs-jazz-01mak3z8r85p",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-26T05:30:51.531Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-25T05:30:31.781Z"
+      "image_status": "available"
     },
     {
       "id": "a270e2de0225cf545e86",
@@ -3560,9 +3523,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/1-winner-2-losers-from-knicks-loss-vs-cavaliers-01maf3943s02",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-26T05:15:20.379Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-26T05:15:20.379Z"
     },
     {
       "id": "55ebccbcda4de641b897",
@@ -3581,6 +3544,27 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.cbssports.com/nba/news/knicks-trade-rumors-josh-hart-mikal-bridges-og-anunoby/"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "653cff704458a9ea3613",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Josh Hart: ‘Trades Will Be Made’ If Knicks Don’t Start Winning",
+      "summary": "The core of the team that brought a long-awaited championship to New York may not get a chance to defend its title if the losing continues, writes Vincent Goodwill of ESPN. After the Knicks fell to 15-14 with a loss Monday at Cleveland, Josh Hart suggested that a shakeup could be coming soon. “I think […]",
+      "author": "Arthur Hill",
+      "published_at": "2026-12-22T14:00:23.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/josh-hart-trades-will-be-made-if-the-knicks-dont-start-winning.html",
+      "image_url": "https://www.hoopsrumors.com/files/2026/12/josh-hart-knicks-200x300.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/josh-hart-trades-will-be-made-if-the-knicks-dont-start-winning.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
