@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T23:45:45.493Z",
+  "generated_at": "2026-12-26T00:01:09.824Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 5582,
+    "refresh_duration_ms": 28482,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,9 +28,8 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": false,
-        "items": 0,
-        "error": "HTTP 403"
+        "ok": true,
+        "items": 20
       },
       {
         "source_key": "hoops_rumors",
@@ -50,7 +49,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 15
+        "items": 16
       },
       {
         "source_key": "cbs_sports_nba",
@@ -59,8 +58,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,30 +92,84 @@
       }
     ],
     "images": {
-      "available": 102,
-      "missing": 18,
+      "available": 103,
+      "missing": 17,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-25T23:45:45.493Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "dd1451b0545e13b01f41",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_courtside_knicks",
+      "source_feed": "Bluesky · Courtside Knicks",
+      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n5jskalmsv22",
+      "author": "Courtside Knicks",
+      "handle": "courtsideknicks.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
+      "text": "Jalen Brunson is making 67.7 passes a game through 29 games, 2nd among the 228 players averaging 20+ minutes. Nikola Jokić leads at 78.9.\n\nData: NBA tracking",
+      "published_at": "2026-12-26T00:00:20.988Z",
+      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5jskalmsv22",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreiekybr3pqlqmtd3bcd2y77mzrywvckthtnag4a7li4gmhhahoepv4",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5jskalmsv22",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "27f4869d5b1bce5bca7e",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:ck7aajho5ziqo6lrs64rm4oc/app.bsky.feed.post/3n5js4yw5ir2p",
+      "author": "New York Post ",
+      "handle": "nypost.com",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreidiskj7ofw6y7wdvzqtkt4woyd35sgapyfxkl53nmd7okjbsfcdpm",
+      "text": "Knicks' Mike Brown takes aim at referees over wide free-throw discrepancy: 'Hard to overcome'",
+      "published_at": "2026-12-25T23:52:56.552Z",
+      "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n5js4yw5ir2p",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreieokopjrv7yhao5ct5y7yy665zrz4oyrv6mk2yb2c2aixyz7m22ry",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n5js4yw5ir2p",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "151ae146d04ad8355749",
       "type": "social",
@@ -150,6 +204,28 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
+    },
+    {
+      "id": "36dfb3b96123bdbe338f",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Karl-Anthony Towns explains motivation behind taking discount with Knicks extension",
+      "summary": "“I wanna thank y’all for the last two years, welcoming me into New York,” Towns said before the Knicks’ 93-91 loss to the Spurs on Friday. “And here’s to many more years to come.”",
+      "author": null,
+      "published_at": "2026-12-25T23:35:55.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/karl-anthony-towns-explains-motivation-233555928.html",
+      "image_url": "https://media.zenfs.com/en/ny_post_sports_articles_389/be4871cb667a6edaa1c14266df3d5ed9.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/karl-anthony-towns-explains-motivation-233555928.html"
+      },
+      "image_status": "available",
+      "image_source": "source_feed",
+      "cluster_id": "cluster_697f7b0f27a1"
     },
     {
       "id": "4b4c9cabbd1fabf9ee5d",
@@ -664,7 +740,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 1,
-        "likes": 4
+        "likes": 5
       },
       "team": "NYK",
       "presentation": {
@@ -873,7 +949,7 @@
       "engagement": {
         "replies": 7,
         "reposts": 0,
-        "likes": 47
+        "likes": 48
       },
       "team": "NYK",
       "presentation": {
@@ -1467,40 +1543,6 @@
         "embed_attempt": false,
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:4kxaujevio7kizmcshgxvseq/post/3n5jem5ymjs2h",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
-      "id": "97147749e16098163c09",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:qof4zqprgyiouvvslujfmjtn/app.bsky.feed.post/3n5jeluusnc2y",
-      "author": "Bobby B 🏆🏆",
-      "handle": "rudeboynyk.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:qof4zqprgyiouvvslujfmjtn/bafkreihj7srjkasfcqdkxmncwmkr6cysqt5n4nj2lluu7cikpqrsuvbhrm",
-      "text": "Every single Knicks player should be handed a stocking with a brick in it (a lump of coal is too good for them)\n\n🤦🏾‍♂️",
-      "published_at": "2026-12-25T19:50:43.473Z",
-      "url": "https://bsky.app/profile/did:plc:qof4zqprgyiouvvslujfmjtn/post/3n5jeluusnc2y",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 2
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:qof4zqprgyiouvvslujfmjtn/post/3n5jeluusnc2y",
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
@@ -2109,6 +2151,27 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.cbssports.com/betting/news/best-nba-christmas-day-odds-parlay-unwrapping-a-600-five-legger-featuring-spurs-knicks-76ers-lakers/"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "23ff987bdd8a9753c461",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "BREAKING: KAT Extends",
+      "summary": "A mini-Christmas Eve newsletter to process the big news.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-25T04:33:41.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/breaking-kat-extends",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!p-zA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHaV3wCTWkAAgMqO.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/breaking-kat-extends"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -2958,6 +3021,27 @@
       "image_checked_at": "2026-12-25T13:45:21.214Z"
     },
     {
+      "id": "00ff979d8810e165baaf",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Holiday Blues",
+      "summary": "The Knicks reached a new rock bottom. How long until they reach a new one is anyone’s guess.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-24T10:01:55.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/holiday-blues",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!-lnn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2135919390201688064.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/holiday-blues"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "20b5ab794025ca3251be",
       "type": "article",
       "source": "ESPN",
@@ -3416,41 +3500,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "303d037b28fd78024b86",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_courtside_knicks",
-      "source_feed": "Bluesky · Courtside Knicks",
-      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n5e5urog3t2h",
-      "author": "Courtside Knicks",
-      "handle": "courtsideknicks.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
-      "text": "Josh Hart warned that trades could be coming as the Knicks sit at 15-14. Rival teams have called about Hart, OG Anunoby, and Bridges. via AOL",
-      "published_at": "2026-12-23T18:07:07.023Z",
-      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5e5urog3t2h",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreicp37ww7r2m42ynxvneikvd2di54g3wsqao4dvviybuuaoczh3cfi",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5e5urog3t2h",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "d40e8759c11b46733b00",
       "type": "article",
       "source": "Sports Illustrated",
@@ -3517,88 +3566,23 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-25T15:30:23.002Z"
-    },
-    {
-      "id": "761a7f18d0e565023767",
-      "type": "article",
-      "source": "CBS Sports",
-      "source_key": "cbs_sports_nba",
-      "title": "Knicks mock trade deadline: Four potential deals for reigning champions, including reunion with an old friend",
-      "summary": "Amid a disappointing title defense, the Knicks appear poised for a major shakeup at the deadline",
-      "author": "Sam Quinn",
-      "published_at": "2026-12-23T13:45:39.000Z",
-      "url": "https://www.cbssports.com/nba/news/knicks-mock-trade-deadline-2026-27/",
-      "image_url": "https://sportshub.cbsistatic.com/i/2026/12/22/6dcce6ae-cd83-422d-bf48-1cf4092b0e74/knicks-hartenstein-getty.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.cbssports.com/nba/news/knicks-mock-trade-deadline-2026-27/"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "8f068a7a545f751e2a92",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "3 Best Gifts the Knicks Have Been Given So Far This Season",
-      "summary": "Though the Knicks' current season hasn't gone smoothly, there's still a few major bright spots worth celebrating.",
-      "author": "Isaiah De Los Santos",
-      "published_at": "2026-12-23T12:00:08.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/3-best-gifts-knicks-have-been-given-so-far-this-season-01ma638rn3hn",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_44,w_3099,h_1743/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01ma666jxds9c7qpzrw7.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/3-best-gifts-knicks-have-been-given-so-far-this-season-01ma638rn3hn",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-25T23:15:28.435Z"
-    },
-    {
-      "id": "661bc0433ed8a21119da",
-      "type": "article",
-      "source": "Hoops Rumors",
-      "source_key": "hoops_rumors",
-      "title": "Bucks Rumors: Front Office, Herro, Jaquez, Rollins",
-      "summary": "After dismissing general manager Jon Horst on Tuesday, the Bucks don’t intend to name an individual executive as their interim general manager, according to reports from Jim Owczarski of The Milwaukee Journal Sentinel and Marc Stein of The Stein Line (Twitter link). As Owczarski and Stein explain, current executives like Milt Newton (assistant GM), Dave […]",
-      "author": "Luke Adams",
-      "published_at": "2026-12-23T02:32:32.000Z",
-      "url": "https://www.hoopsrumors.com/2026/12/bucks-rumors-front-office-herro-jaquez-rollins.html",
-      "image_url": "https://cdn.hoopsrumors.com/files/2023/10/Bucks-logo-900x600.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.hoopsrumors.com/2026/12/bucks-rumors-front-office-herro-jaquez-rollins.html"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-25T23:15:28.436Z"
     }
   ],
   "clusters": [
     {
       "id": "cluster_697f7b0f27a1",
-      "lead_item_id": "e657fd3b5a0d912cdc7a",
+      "lead_item_id": "36dfb3b96123bdbe338f",
       "item_ids": [
+        "36dfb3b96123bdbe338f",
         "e657fd3b5a0d912cdc7a",
         "6c7899afdf6b8aec31f2",
         "50c342a779f7b5e4808b",
         "d72129a7589a4525cc88",
         "04b4ee3c468dcfa1e30b"
       ],
-      "source_count": 5,
-      "updated_at": "2026-12-25T18:04:50.000Z",
-      "title": "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension",
+      "source_count": 6,
+      "updated_at": "2026-12-25T23:35:55.000Z",
+      "title": "Karl-Anthony Towns explains motivation behind taking discount with Knicks extension",
       "event_type": "extension",
       "entities": [
         "karl anthony towns"
