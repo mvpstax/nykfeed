@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-26T22:16:13.622Z",
+  "generated_at": "2026-12-26T22:30:50.944Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 28705,
+    "refresh_duration_ms": 28690,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -40,7 +40,7 @@
       {
         "source_key": "realgm",
         "ok": true,
-        "items": 4
+        "items": 5
       },
       {
         "source_key": "espn",
@@ -95,25 +95,9 @@
     "images": {
       "available": 110,
       "missing": 10,
-      "article_pages_checked": 1
+      "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-26T22:16:13.622Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -135,9 +119,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/eastern-notes-towns-shamet-vukcevic-nelson.html"
       },
-      "image_checked_at": "2026-12-26T22:15:47.466Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-26T22:15:47.466Z"
     },
     {
       "id": "24953651d758811df23f",
@@ -173,6 +157,28 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
+    },
+    {
+      "id": "d26709148950dcf9f602",
+      "type": "article",
+      "source": "RealGM",
+      "source_key": "realgm",
+      "title": "Karl-Anthony Towns' Extension Starts At Lowest Salary For Next Season",
+      "summary": "Karl-Anthony Towns' four-year, $220 million extension with the New York Knicks will rise each season and doesn't have a no trade kicker, a source tells The Athletic. The structure saves the Knicks money in the short term and gives them more flexibility. The deal starts at the lowest first-year salary that still gets Towns to $220 million. From there, he gets the maximum 8% raise in each of the following three seasons. Here is the year-by-year breakdown: 2027-28: $49,107,145 2028-29: $53,035,714 2029-30: $56,964,285 2030-31: $60,892,856 (player option) Towns is making $57.1 million this season. He declined a $61 million player option for 2027-28 to sign the extension, which gives the Knicks a $12 million discount next season. In exchange, Towns locks in about $170 million in new money over three additional years. The deal could run through his age-35 season. Without a trade kicker, Towns will not receive a bonus if he is traded during the contract. The savings could be significant for the Knicks as they try to keep their core together around Towns and Jalen Brunson. New York is now $55 million below next season's projected second apron, with four of its five starters plus reserves Jose Alvarado and Landry Shamet under contract. That should let the Knicks either keep Josh Hart, who has a $22 million team option for next season, or use his contract in a trade. They could also use the taxpayer midlevel exception on a backup big man and still stay under the second apron, a line owner James Dolan has said the team will not cross.",
+      "author": null,
+      "published_at": "2026-12-26T21:26:57.000Z",
+      "url": "https://basketball.realgm.com/wiretap/289114/Karl-Anthony-Towns-Extension-Starts-At-Lowest-Salary-For-Next-Season",
+      "image_url": "https://basketball.realgm.com/images/nba/4.2/wiretap/photos/2006/Towns_Karlanthony_nyk_250429.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://basketball.realgm.com/wiretap/289114/Karl-Anthony-Towns-Extension-Starts-At-Lowest-Salary-For-Next-Season"
+      },
+      "image_status": "available",
+      "image_source": "source_feed",
+      "cluster_id": "cluster_05be6cf1db6c"
     },
     {
       "id": "9093c588d9f4fb04b48a",
@@ -431,7 +437,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 1,
-        "likes": 11
+        "likes": 12
       },
       "team": "NYK",
       "presentation": {
@@ -703,9 +709,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 1,
+        "replies": 2,
         "reposts": 0,
-        "likes": 1
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -975,7 +981,8 @@
         "url": "https://sports.yahoo.com/nba/articles/karl-anthony-towns-extension-godsend-144708958.html"
       },
       "image_status": "available",
-      "image_source": "source_feed"
+      "image_source": "source_feed",
+      "cluster_id": "cluster_05be6cf1db6c"
     },
     {
       "id": "c68ee9b1d4b062a52a6b",
@@ -3493,31 +3500,24 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "162b08ffec0a4feb4794",
-      "type": "article",
-      "source": "Hoops Rumors",
-      "source_key": "hoops_rumors",
-      "title": "Knicks Notes: Brunson, Center Targets, Starters, Rings",
-      "summary": "Jalen Brunson recently received a cortisone shot in his sore left wrist, reports Stefan Bondy of The New York Post. The Knicks’ captain and star point guard, who underwent surgery on his shooting wrist in July after initially suffering a tendon injury during the conference finals, is out Monday due to wrist soreness and is […]",
-      "author": "Rory Maher",
-      "published_at": "2026-12-22T00:56:45.000Z",
-      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-brunson-center-targets-starters-rings.html",
-      "image_url": "https://cdn.hoopsrumors.com/files/2026/12/Jalen-Brunson-900x600.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-brunson-center-targets-starters-rings.html"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-26T20:45:25.996Z"
     }
   ],
   "clusters": [
+    {
+      "id": "cluster_05be6cf1db6c",
+      "lead_item_id": "d26709148950dcf9f602",
+      "item_ids": [
+        "d26709148950dcf9f602",
+        "708d50b133580c7427bd"
+      ],
+      "source_count": 2,
+      "updated_at": "2026-12-26T21:26:57.000Z",
+      "title": "Karl-Anthony Towns' Extension Starts At Lowest Salary For Next Season",
+      "event_type": "extension",
+      "entities": [
+        "karl anthony towns"
+      ]
+    },
     {
       "id": "cluster_452694b55a1e",
       "lead_item_id": "c2632bf1e10e42e9db02",
