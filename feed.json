@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-26T16:45:51.964Z",
+  "generated_at": "2026-12-26T17:00:27.008Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 5044,
+    "refresh_duration_ms": 5699,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 2
+        "items": 3
       },
       {
         "source_key": "cbs_sports_nba",
@@ -96,23 +96,7 @@
       "missing": 10,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-26T16:45:51.964Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -137,8 +121,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 2,
-        "reposts": 0,
-        "likes": 1
+        "reposts": 1,
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -172,7 +156,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -366,7 +350,7 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 1,
+        "replies": 0,
         "reposts": 1,
         "likes": 4
       },
@@ -380,6 +364,28 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
+    },
+    {
+      "id": "708d50b133580c7427bd",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Karl-Anthony Towns’ extension is a godsend for Knicks’ future cap outlook",
+      "summary": "The Big Bodega seems to be retiring a Knick, but what does his deal mean for a team strapped with cash?",
+      "author": null,
+      "published_at": "2026-12-26T14:47:08.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/karl-anthony-towns-extension-godsend-144708958.html",
+      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/99e27a2a5f1b3783efd377f83c63728c.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/karl-anthony-towns-extension-godsend-144708958.html"
+      },
+      "image_status": "available",
+      "image_source": "source_feed",
+      "cluster_id": "cluster_452694b55a1e"
     },
     {
       "id": "c68ee9b1d4b062a52a6b",
@@ -3536,31 +3542,26 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-26T15:30:24.442Z"
-    },
-    {
-      "id": "e68dbeb13ec5c26e1fcd",
-      "type": "article",
-      "source": "Hoops Rumors",
-      "source_key": "hoops_rumors",
-      "title": "Trade Rumors: H. Jones, Pelicans, J. Smith, Reid, Knicks",
-      "summary": "Pelicans forward/guard Herbert Jones has popped up in several trade rumors already this season, with Brett Siegel of ClutchPoints reporting last week that the former All-Defensive wing has made it clear he prefers a change of scenery. Siegel reiterated on Friday’s Clutch Scoops podcast that Jones is expected to be dealt prior to the February […]",
-      "author": "Rory Maher",
-      "published_at": "2026-12-20T16:04:17.000Z",
-      "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-h-jones-pelicans-j-smith-reid-knicks.html",
-      "image_url": "https://cdn.hoopsrumors.com/files/2026/10/Herbert-Jones-900x600.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-h-jones-pelicans-j-smith-reid-knicks.html"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-26T16:30:27.214Z"
     }
   ],
   "clusters": [
+    {
+      "id": "cluster_452694b55a1e",
+      "lead_item_id": "708d50b133580c7427bd",
+      "item_ids": [
+        "708d50b133580c7427bd",
+        "104533a95c9a94be75b3",
+        "0ab45136efd7b8fa48d2",
+        "4ea423c0cb5df9b89b44"
+      ],
+      "source_count": 4,
+      "updated_at": "2026-12-26T14:47:08.000Z",
+      "title": "Karl-Anthony Towns’ extension is a godsend for Knicks’ future cap outlook",
+      "event_type": "extension",
+      "entities": [
+        "karl anthony towns"
+      ]
+    },
     {
       "id": "cluster_697f7b0f27a1",
       "lead_item_id": "04b4ee3c468dcfa1e30b",
@@ -3574,22 +3575,6 @@
       "source_count": 5,
       "updated_at": "2026-12-26T03:00:51.000Z",
       "title": "Karl-Anthony Towns, Knicks Finalize Four-Year Extension",
-      "event_type": "extension",
-      "entities": [
-        "karl anthony towns"
-      ]
-    },
-    {
-      "id": "cluster_452694b55a1e",
-      "lead_item_id": "104533a95c9a94be75b3",
-      "item_ids": [
-        "104533a95c9a94be75b3",
-        "0ab45136efd7b8fa48d2",
-        "4ea423c0cb5df9b89b44"
-      ],
-      "source_count": 3,
-      "updated_at": "2026-12-26T02:00:00.000Z",
-      "title": "What the Towns Extension Means for Knicks Moving Forward",
       "event_type": "extension",
       "entities": [
         "karl anthony towns"
