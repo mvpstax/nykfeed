@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-26T22:01:13.904Z",
+  "generated_at": "2026-12-26T22:15:47.657Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 5261,
+    "refresh_duration_ms": 28705,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -94,28 +95,69 @@
     "images": {
       "available": 110,
       "missing": 10,
-      "article_pages_checked": 0
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-26T22:01:13.904Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "536522e1c639eb3cb21b",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Eastern Notes: Towns, Shamet, Vukcevic, Nelson",
+      "summary": "The Knicks put out a press release on Saturday confirming they signed Karl-Anthony Towns to a lucrative long-term extension. “Since arriving in New York, Karl has exceeded our expectations in every way – both on and off the court. He has showcased his extraordinary talent on the biggest stage, embraced every challenge, and consistently made […]",
+      "author": "Rory Maher",
+      "published_at": "2026-12-26T22:07:19.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/eastern-notes-towns-shamet-vukcevic-nelson.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/12/Karl-Anthony-Towns-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/eastern-notes-towns-shamet-vukcevic-nelson.html"
+      },
+      "image_checked_at": "2026-12-26T22:15:47.466Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
+      "id": "24953651d758811df23f",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_courtside_knicks",
+      "source_feed": "Bluesky · Courtside Knicks",
+      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n5m4mvipnq2r",
+      "author": "Courtside Knicks",
+      "handle": "courtsideknicks.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
+      "text": "Jalen Brunson scored thirty-two points after the Knicks fell ninety-three to ninety-one to the Spurs, calling the loss a step forward. via Yahoo Sports",
+      "published_at": "2026-12-26T22:06:06.750Z",
+      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5m4mvipnq2r",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreiearhtzkrskriqnqmfmzlkrqvantbijxotkbqtei6y7nwavm3i33u",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5m4mvipnq2r",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "9093c588d9f4fb04b48a",
       "type": "social",
@@ -452,7 +494,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 0,
-        "likes": 5
+        "likes": 6
       },
       "team": "NYK",
       "presentation": {
@@ -2936,44 +2978,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "f2fc604ec13099b4539a",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_courtside_knicks",
-      "source_feed": "Bluesky · Courtside Knicks",
-      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n5goezxzzu2i",
-      "author": "Courtside Knicks",
-      "handle": "courtsideknicks.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
-      "text": "[Begley] Extension uncertainty, trade possibilities factor in to what you’ve seen on the floor from the Knicks: (via r/NYKnicks)",
-      "published_at": "2026-12-24T18:07:51.931Z",
-      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5goezxzzu2i",
-      "image_url": "https://video.bsky.app/watch/did%3Aplc%3A5dhabks5abpuso4lvjddyzmt/bafkreiciz7owbspz5lr2vampty6l7h7anz4s4lxltkvfeazijxbjxdi6h4/thumbnail.jpg",
-      "video_url": "https://video.bsky.app/watch/did%3Aplc%3A5dhabks5abpuso4lvjddyzmt/bafkreiciz7owbspz5lr2vampty6l7h7anz4s4lxltkvfeazijxbjxdi6h4/playlist.m3u8",
-      "video_type": "application/vnd.apple.mpegurl",
-      "video_poster_url": "https://video.bsky.app/watch/did%3Aplc%3A5dhabks5abpuso4lvjddyzmt/bafkreiciz7owbspz5lr2vampty6l7h7anz4s4lxltkvfeazijxbjxdi6h4/thumbnail.jpg",
-      "video_alt": null,
-      "video_aspect_ratio": {
-        "height": 1280,
-        "width": 720
-      },
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5goezxzzu2i",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "0bdd62628cc1375ab445",
       "type": "article",
       "source": "Sports Illustrated",
@@ -3491,28 +3495,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-brunson-center-targets-starters-rings.html"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-26T20:45:25.996Z"
-    },
-    {
-      "id": "e412ab64ba8ad407dcfb",
-      "type": "article",
-      "source": "Hoops Rumors",
-      "source_key": "hoops_rumors",
-      "title": "Atlantic Notes: Brunson, Celtics, Brown, Key",
-      "summary": "Jalen Brunson is still trying to shake off the lingering effects of the wrist surgery he underwent in the summer and is set to miss his first game of the season on Monday as he continues to work through the pain. The continued discomfort has likely been one of the factors in a slow start […]",
-      "author": "Eli Cohen",
-      "published_at": "2026-12-21T00:59:34.000Z",
-      "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-brunson-celtics-trade-outlook-brown-key.html",
-      "image_url": "https://cdn.hoopsrumors.com/files/2026/11/Jalen-Brunson-900x600.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-brunson-celtics-trade-outlook-brown-key.html"
       },
       "image_status": "available",
       "image_source": "og:image",
