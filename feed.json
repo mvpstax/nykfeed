@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-27T02:46:00.897Z",
+  "generated_at": "2026-12-27T03:00:54.790Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 2504,
+    "refresh_duration_ms": 29812,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,8 +28,9 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -49,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 8
+        "items": 7
       },
       {
         "source_key": "cbs_sports_nba",
@@ -58,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -95,23 +97,7 @@
       "missing": 9,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-27T02:46:00.897Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -752,8 +738,7 @@
         "url": "https://basketball.realgm.com/wiretap/289114/Karl-Anthony-Towns-Extension-Starts-At-Lowest-Salary-For-Next-Season"
       },
       "image_status": "available",
-      "image_source": "source_feed",
-      "cluster_id": "cluster_05be6cf1db6c"
+      "image_source": "source_feed"
     },
     {
       "id": "9093c588d9f4fb04b48a",
@@ -1536,28 +1521,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "708d50b133580c7427bd",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Karl-Anthony Towns’ extension is a godsend for Knicks’ future cap outlook",
-      "summary": "The Big Bodega seems to be retiring a Knick, but what does his deal mean for a team strapped with cash?",
-      "author": null,
-      "published_at": "2026-12-26T14:47:08.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/karl-anthony-towns-extension-godsend-144708958.html",
-      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/99e27a2a5f1b3783efd377f83c63728c.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/karl-anthony-towns-extension-godsend-144708958.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed",
-      "cluster_id": "cluster_05be6cf1db6c"
     },
     {
       "id": "c68ee9b1d4b062a52a6b",
@@ -2782,27 +2745,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "23ff987bdd8a9753c461",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "BREAKING: KAT Extends",
-      "summary": "A mini-Christmas Eve newsletter to process the big news.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-25T04:33:41.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/breaking-kat-extends",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!p-zA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHaV3wCTWkAAgMqO.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/breaking-kat-extends"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "65889ee08adf1e4b02b0",
       "type": "article",
       "source": "Hoops Rumors",
@@ -3244,27 +3186,6 @@
       "image_checked_at": "2026-12-26T13:45:22.360Z"
     },
     {
-      "id": "00ff979d8810e165baaf",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Holiday Blues",
-      "summary": "The Knicks reached a new rock bottom. How long until they reach a new one is anyone’s guess.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-24T10:01:55.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/holiday-blues",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!-lnn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2135919390201688064.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/holiday-blues"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "20b5ab794025ca3251be",
       "type": "article",
       "source": "ESPN",
@@ -3462,27 +3383,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "78762cf026d8b313c0e2",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "3-Point Barrage",
-      "summary": "Is Mike Brown’s scheme to blame for New York’s woes? Let’s dig into the tape to get answers.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-23T10:01:53.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/3-point-barrage",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!Goeq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F706c832e-74b8-4f41-b796-76301985745f_2548x1396.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/3-point-barrage"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "661bc0433ed8a21119da",
       "type": "article",
       "source": "Hoops Rumors",
@@ -3525,24 +3425,93 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-26T03:30:23.445Z"
+    },
+    {
+      "id": "b9272949648893585685",
+      "type": "article",
+      "source": "CBS Sports",
+      "source_key": "cbs_sports_nba",
+      "title": "Josh Hart offers candid response to trade rumors swirling around 'underachieving' Knicks",
+      "summary": "Hart said it's up to the team to prove why they should stay together to continue their title defense",
+      "author": "Robby Kalland",
+      "published_at": "2026-12-22T18:14:38.000Z",
+      "url": "https://www.cbssports.com/nba/news/josh-hart-trade-rumors-knicks-underachieving/",
+      "image_url": "https://sportshub.cbsistatic.com/i/2026/12/22/38bac73c-5c4e-4782-b769-85965ad06379/josh-hart.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.cbssports.com/nba/news/josh-hart-trade-rumors-knicks-underachieving/"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "094aee24aa58489ac0f4",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "Stephen A.: Knicks spent too much time celebrating instead of preparing",
+      "summary": "Stephen A.: Knicks spent too much time celebrating instead of preparing",
+      "author": null,
+      "published_at": "2026-12-22T16:35:22.000Z",
+      "url": "https://www.espn.com/video/clip/_/id/50858756/knicks-spent-too-much-celebrating-preparing",
+      "image_url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/ss_20261222_111511291_3803158680/ss_20261222_111511291_3803158680.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.espn.com/video/clip/_/id/50858756/knicks-spent-too-much-celebrating-preparing"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "55ebccbcda4de641b897",
+      "type": "article",
+      "source": "CBS Sports",
+      "source_key": "cbs_sports_nba",
+      "title": "Knicks trade rumors: Why would the defending champions consider moving Josh Hart, Mikal Bridges or OG Anunoby?",
+      "summary": "Amid a disappointing follow-up to their title, the Knicks are reportedly considering a bigger trade deadline shakeup than you might expect",
+      "author": "Sam Quinn",
+      "published_at": "2026-12-22T15:45:27.000Z",
+      "url": "https://www.cbssports.com/nba/news/knicks-trade-rumors-josh-hart-mikal-bridges-og-anunoby/",
+      "image_url": "https://sportshub.cbsistatic.com/i/2026/12/22/f9c6dc44-4978-4b0d-8993-92d691c4e101/knicks-getty-1.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.cbssports.com/nba/news/knicks-trade-rumors-josh-hart-mikal-bridges-og-anunoby/"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "653cff704458a9ea3613",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Josh Hart: ‘Trades Will Be Made’ If Knicks Don’t Start Winning",
+      "summary": "The core of the team that brought a long-awaited championship to New York may not get a chance to defend its title if the losing continues, writes Vincent Goodwill of ESPN. After the Knicks fell to 15-14 with a loss Monday at Cleveland, Josh Hart suggested that a shakeup could be coming soon. “I think […]",
+      "author": "Arthur Hill",
+      "published_at": "2026-12-22T14:00:23.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/josh-hart-trades-will-be-made-if-the-knicks-dont-start-winning.html",
+      "image_url": "https://www.hoopsrumors.com/files/2026/12/josh-hart-knicks-200x300.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/josh-hart-trades-will-be-made-if-the-knicks-dont-start-winning.html"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     }
   ],
   "clusters": [
-    {
-      "id": "cluster_05be6cf1db6c",
-      "lead_item_id": "d26709148950dcf9f602",
-      "item_ids": [
-        "d26709148950dcf9f602",
-        "708d50b133580c7427bd"
-      ],
-      "source_count": 2,
-      "updated_at": "2026-12-26T21:26:57.000Z",
-      "title": "Karl-Anthony Towns' Extension Starts At Lowest Salary For Next Season",
-      "event_type": "extension",
-      "entities": [
-        "karl anthony towns"
-      ]
-    },
     {
       "id": "cluster_452694b55a1e",
       "lead_item_id": "c2632bf1e10e42e9db02",
