@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-27T22:16:09.558Z",
+  "generated_at": "2026-12-27T22:30:25.915Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 4043,
+    "refresh_duration_ms": 4784,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,8 +28,9 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -39,7 +40,7 @@
       {
         "source_key": "realgm",
         "ok": true,
-        "items": 5
+        "items": 6
       },
       {
         "source_key": "espn",
@@ -93,25 +94,9 @@
     "images": {
       "available": 109,
       "missing": 11,
-      "article_pages_checked": 0
+      "article_pages_checked": 3
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-27T22:16:09.558Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -192,9 +177,9 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 0,
+        "replies": 1,
         "reposts": 1,
-        "likes": 1
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -205,6 +190,27 @@
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
+    },
+    {
+      "id": "06f94d9a4753c4874fb3",
+      "type": "article",
+      "source": "RealGM",
+      "source_key": "realgm",
+      "title": "Victor Wembanyama Out Against Hawks With Sprained Left Ankle",
+      "summary": "The San Antonio Spurs have ruled out Victor Wembanyama for Sunday's game against the Atlanta Hawks with a sprained left ankle. Wembanyama had been listed as doubtful. Wembanyama was hurt in the Spurs' 93-91 Christmas Day win over the New York Knicks. He rolled both ankles within 4 minutes, 21 seconds in the third quarter. He first rolled his left ankle with 5:10 left in the quarter after landing on Karl-Anthony Towns' foot. After a review, Towns was called for a Flagrant 1 foul for a reckless closeout. Wembanyama sat on the floor holding his ankle before making both free throws. He then went to the locker room, where staffers retaped the ankle, and returned with 1:03 left in the quarter. Shortly after returning, he rolled his right ankle when he landed on Towns' foot again on another closeout. He still finished with 41 points. Wembanyama, 22, is a leading MVP candidate this season. He is averaging 31.9 points, 12.7 rebounds, 3.6 blocks and 1.4 steals for the 27-6 Spurs, who have the NBA's best record. Wembanyama has 18 career 40-point games, the third most by a player 22 or younger.",
+      "author": null,
+      "published_at": "2026-12-27T21:40:22.000Z",
+      "url": "https://basketball.realgm.com/wiretap/289118/Victor-Wembanyama-Out-Against-Hawks-With-Sprained-Left-Ankle",
+      "image_url": "https://basketball.realgm.com/images/nba/4.2/wiretap/photos/2006/Wembanyama_Victor_sas_260607b.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://basketball.realgm.com/wiretap/289118/Victor-Wembanyama-Out-Against-Hawks-With-Sprained-Left-Ankle"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     },
     {
       "id": "4797d0367d2555e96a22",
@@ -318,7 +324,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -351,8 +357,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 3,
-        "reposts": 0,
-        "likes": 21
+        "reposts": 1,
+        "likes": 24
       },
       "team": "NYK",
       "presentation": {
@@ -864,7 +870,7 @@
       "engagement": {
         "replies": 3,
         "reposts": 0,
-        "likes": 14
+        "likes": 15
       },
       "team": "NYK",
       "presentation": {
@@ -1058,27 +1064,6 @@
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
-    },
-    {
-      "id": "c76d9ca8d59840b9ec69",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Now or Never?",
-      "summary": "The Spurs loss was a fitting coda on an uneven first 10 weeks. The next six will determine just how different the team looks for the remainder of their title defense.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-27T10:01:52.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/now-or-never",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!2HTe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa2ebb690-0bba-4662-a0cb-79d5ddf5cabd_1518x1098.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/now-or-never"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "5cb5fba328898b0b60ec",
@@ -1630,9 +1615,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/eastern-notes-towns-shamet-vukcevic-nelson.html"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-27T22:30:25.789Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-26T22:15:47.466Z"
+      "image_status": "available"
     },
     {
       "id": "24953651d758811df23f",
@@ -3072,27 +3057,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "23ff987bdd8a9753c461",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "BREAKING: KAT Extends",
-      "summary": "A mini-Christmas Eve newsletter to process the big news.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-25T04:33:41.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/breaking-kat-extends",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!p-zA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHaV3wCTWkAAgMqO.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/breaking-kat-extends"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "65889ee08adf1e4b02b0",
       "type": "article",
       "source": "Hoops Rumors",
@@ -3359,27 +3323,6 @@
       "image_checked_at": "2026-12-27T14:01:11.697Z"
     },
     {
-      "id": "00ff979d8810e165baaf",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Holiday Blues",
-      "summary": "The Knicks reached a new rock bottom. How long until they reach a new one is anyone’s guess.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-24T10:01:55.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/holiday-blues",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!-lnn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2135919390201688064.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/holiday-blues"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "f4b79a271a549f67c6ae",
       "type": "article",
       "source": "RealGM",
@@ -3533,22 +3476,66 @@
       "image_source": "source_feed"
     },
     {
-      "id": "78762cf026d8b313c0e2",
+      "id": "661bc0433ed8a21119da",
       "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "3-Point Barrage",
-      "summary": "Is Mike Brown’s scheme to blame for New York’s woes? Let’s dig into the tape to get answers.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-23T10:01:53.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/3-point-barrage",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!Goeq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F706c832e-74b8-4f41-b796-76301985745f_2548x1396.png",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Bucks Rumors: Front Office, Herro, Jaquez, Rollins",
+      "summary": "After dismissing general manager Jon Horst on Tuesday, the Bucks don’t intend to name an individual executive as their interim general manager, according to reports from Jim Owczarski of The Milwaukee Journal Sentinel and Marc Stein of The Stein Line (Twitter link). As Owczarski and Stein explain, current executives like Milt Newton (assistant GM), Dave […]",
+      "author": "Luke Adams",
+      "published_at": "2026-12-23T02:32:32.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/bucks-rumors-front-office-herro-jaquez-rollins.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2023/10/Bucks-logo-900x600.jpg",
       "team": "NYK",
       "presentation": {
         "open_mode": "drawer",
         "embed_attempt": true,
         "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/3-point-barrage"
+        "url": "https://www.hoopsrumors.com/2026/12/bucks-rumors-front-office-herro-jaquez-rollins.html"
+      },
+      "image_checked_at": "2026-12-27T22:30:25.790Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
+      "id": "6e45796481153dbc2f47",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Injury Notes: Warriors, Rockets, LeBron, Brunson, Blazers, Wolves",
+      "summary": "The Warriors have ruled out guard Stephen Curry (right elbow injury management), forward Draymond Green (left abdominal injury management), and center Al Horford (bilateral low back injury management) for Tuesday’s home game against Dallas, according to Anthony Slater of ESPN. As Slater observes, Tuesday’s game is the front end of a back-to-back, so he expects […]",
+      "author": "Luke Adams",
+      "published_at": "2026-12-23T00:16:20.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-warriors-rockets-lebron-brunson-blazers-wolves.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/10/Stephen-Curry-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/injury-notes-warriors-rockets-lebron-brunson-blazers-wolves.html"
+      },
+      "image_checked_at": "2026-12-27T22:30:25.790Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
+      "id": "b9272949648893585685",
+      "type": "article",
+      "source": "CBS Sports",
+      "source_key": "cbs_sports_nba",
+      "title": "Josh Hart offers candid response to trade rumors swirling around 'underachieving' Knicks",
+      "summary": "Hart said it's up to the team to prove why they should stay together to continue their title defense",
+      "author": "Robby Kalland",
+      "published_at": "2026-12-22T18:14:38.000Z",
+      "url": "https://www.cbssports.com/nba/news/josh-hart-trade-rumors-knicks-underachieving/",
+      "image_url": "https://sportshub.cbsistatic.com/i/2026/12/22/38bac73c-5c4e-4782-b769-85965ad06379/josh-hart.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.cbssports.com/nba/news/josh-hart-trade-rumors-knicks-underachieving/"
       },
       "image_status": "available",
       "image_source": "source_feed"
