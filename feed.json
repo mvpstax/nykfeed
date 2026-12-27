@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-27T01:16:01.811Z",
+  "generated_at": "2026-12-27T01:30:51.591Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 2803,
+    "refresh_duration_ms": 29308,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -71,7 +72,7 @@
       {
         "source_key": "bluesky_knicks_feed",
         "ok": true,
-        "items": 24
+        "items": 25
       },
       {
         "source_key": "bluesky_courtside_knicks",
@@ -92,30 +93,48 @@
       }
     ],
     "images": {
-      "available": 112,
-      "missing": 8,
-      "article_pages_checked": 2
+      "available": 111,
+      "missing": 9,
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-27T01:16:01.811Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "ee5c6f0e29e41908746d",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:bnrvxigpgotzdtuz6c5wahcb/app.bsky.feed.post/3n5mhi5a6hc2j",
+      "author": "BugsySig",
+      "handle": "bugsysig.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:bnrvxigpgotzdtuz6c5wahcb/bafkreiavtbn4jceohrlp4syqgt5bq7egen3htbfh3pcelzdsvvo3tm3jye",
+      "text": "#Knicks potential trade partners & targets:\n\nCHA: Reid, Diabate, Sion James\nMIL: Green, Jaquez, Rollins, Ware\nMEM: Murray, Pippin\nPOR: Sharpe, R. Williams\nSAC: Cardwell\nNOP: Herb Jones, Mathurin, Bey, Missi, Matkovic",
+      "published_at": "2026-12-27T01:20:18.458Z",
+      "url": "https://bsky.app/profile/did:plc:bnrvxigpgotzdtuz6c5wahcb/post/3n5mhi5a6hc2j",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 1
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:bnrvxigpgotzdtuz6c5wahcb/post/3n5mhi5a6hc2j",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
     {
       "id": "74b8c46b6f6b6524a550",
       "type": "social",
@@ -2038,9 +2057,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-bench-needs-starting-lineup-shamet-towns.html"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-27T01:30:51.456Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-26T01:15:40.417Z"
+      "image_status": "available"
     },
     {
       "id": "a9d57845ad9e013c8f4b",
@@ -2958,9 +2977,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/josh-hart-might-beyond-point-no-return-knicks-01mammt69jye",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-27T01:15:20.979Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-27T01:15:20.979Z"
     },
     {
       "id": "d72129a7589a4525cc88",
@@ -3314,9 +3333,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/injury-notes-brooks-peat-brunson-morant-wolves-more.html"
       },
-      "image_checked_at": "2026-12-27T01:15:20.979Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-27T01:15:20.979Z"
     },
     {
       "id": "d40e8759c11b46733b00",
@@ -3489,27 +3508,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.espn.com/video/clip/_/id/50858756/knicks-spent-too-much-celebrating-preparing"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "55ebccbcda4de641b897",
-      "type": "article",
-      "source": "CBS Sports",
-      "source_key": "cbs_sports_nba",
-      "title": "Knicks trade rumors: Why would the defending champions consider moving Josh Hart, Mikal Bridges or OG Anunoby?",
-      "summary": "Amid a disappointing follow-up to their title, the Knicks are reportedly considering a bigger trade deadline shakeup than you might expect",
-      "author": "Sam Quinn",
-      "published_at": "2026-12-22T15:45:27.000Z",
-      "url": "https://www.cbssports.com/nba/news/knicks-trade-rumors-josh-hart-mikal-bridges-og-anunoby/",
-      "image_url": "https://sportshub.cbsistatic.com/i/2026/12/22/f9c6dc44-4978-4b0d-8993-92d691c4e101/knicks-getty-1.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.cbssports.com/nba/news/knicks-trade-rumors-josh-hart-mikal-bridges-og-anunoby/"
       },
       "image_status": "available",
       "image_source": "source_feed"
