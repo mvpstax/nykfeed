@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-27T17:30:58.267Z",
+  "generated_at": "2026-12-27T17:45:25.268Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 4272,
+    "refresh_duration_ms": 5833,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,8 +28,9 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -93,25 +94,9 @@
     "images": {
       "available": 111,
       "missing": 9,
-      "article_pages_checked": 1
+      "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-27T17:30:58.267Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -303,7 +288,7 @@
       "engagement": {
         "replies": 2,
         "reposts": 0,
-        "likes": 7
+        "likes": 8
       },
       "team": "NYK",
       "presentation": {
@@ -497,27 +482,6 @@
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
-    },
-    {
-      "id": "c76d9ca8d59840b9ec69",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Now or Never?",
-      "summary": "The Spurs loss was a fitting coda on an uneven first 10 weeks. The next six will determine just how different the team looks for the remainder of their title defense.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-27T10:01:52.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/now-or-never",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!2HTe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa2ebb690-0bba-4662-a0cb-79d5ddf5cabd_1518x1098.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/now-or-never"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "5cb5fba328898b0b60ec",
@@ -2946,27 +2910,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "23ff987bdd8a9753c461",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "BREAKING: KAT Extends",
-      "summary": "A mini-Christmas Eve newsletter to process the big news.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-25T04:33:41.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/breaking-kat-extends",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!p-zA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHaV3wCTWkAAgMqO.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/breaking-kat-extends"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "65889ee08adf1e4b02b0",
       "type": "article",
       "source": "Hoops Rumors",
@@ -3198,9 +3141,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/0-winners-3-losers-from-knicks-loss-vs-jazz-01mamb813p2e",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-27T17:30:32.928Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-27T17:30:32.928Z"
     },
     {
       "id": "4c6bd9a353f1112f3ad8",
@@ -3266,27 +3209,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-27T14:01:11.697Z"
-    },
-    {
-      "id": "00ff979d8810e165baaf",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Holiday Blues",
-      "summary": "The Knicks reached a new rock bottom. How long until they reach a new one is anyone’s guess.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-24T10:01:55.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/holiday-blues",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!-lnn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2135919390201688064.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/holiday-blues"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "f4b79a271a549f67c6ae",
@@ -3465,27 +3387,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "78762cf026d8b313c0e2",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "3-Point Barrage",
-      "summary": "Is Mike Brown’s scheme to blame for New York’s woes? Let’s dig into the tape to get answers.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-23T10:01:53.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/3-point-barrage",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!Goeq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F706c832e-74b8-4f41-b796-76301985745f_2548x1396.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/3-point-barrage"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "661bc0433ed8a21119da",
       "type": "article",
       "source": "Hoops Rumors",
@@ -3528,6 +3429,90 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-27T03:30:26.843Z"
+    },
+    {
+      "id": "b9272949648893585685",
+      "type": "article",
+      "source": "CBS Sports",
+      "source_key": "cbs_sports_nba",
+      "title": "Josh Hart offers candid response to trade rumors swirling around 'underachieving' Knicks",
+      "summary": "Hart said it's up to the team to prove why they should stay together to continue their title defense",
+      "author": "Robby Kalland",
+      "published_at": "2026-12-22T18:14:38.000Z",
+      "url": "https://www.cbssports.com/nba/news/josh-hart-trade-rumors-knicks-underachieving/",
+      "image_url": "https://sportshub.cbsistatic.com/i/2026/12/22/38bac73c-5c4e-4782-b769-85965ad06379/josh-hart.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.cbssports.com/nba/news/josh-hart-trade-rumors-knicks-underachieving/"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "094aee24aa58489ac0f4",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "Stephen A.: Knicks spent too much time celebrating instead of preparing",
+      "summary": "Stephen A.: Knicks spent too much time celebrating instead of preparing",
+      "author": null,
+      "published_at": "2026-12-22T16:35:22.000Z",
+      "url": "https://www.espn.com/video/clip/_/id/50858756/knicks-spent-too-much-celebrating-preparing",
+      "image_url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/ss_20261222_111511291_3803158680/ss_20261222_111511291_3803158680.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.espn.com/video/clip/_/id/50858756/knicks-spent-too-much-celebrating-preparing"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "55ebccbcda4de641b897",
+      "type": "article",
+      "source": "CBS Sports",
+      "source_key": "cbs_sports_nba",
+      "title": "Knicks trade rumors: Why would the defending champions consider moving Josh Hart, Mikal Bridges or OG Anunoby?",
+      "summary": "Amid a disappointing follow-up to their title, the Knicks are reportedly considering a bigger trade deadline shakeup than you might expect",
+      "author": "Sam Quinn",
+      "published_at": "2026-12-22T15:45:27.000Z",
+      "url": "https://www.cbssports.com/nba/news/knicks-trade-rumors-josh-hart-mikal-bridges-og-anunoby/",
+      "image_url": "https://sportshub.cbsistatic.com/i/2026/12/22/f9c6dc44-4978-4b0d-8993-92d691c4e101/knicks-getty-1.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.cbssports.com/nba/news/knicks-trade-rumors-josh-hart-mikal-bridges-og-anunoby/"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "653cff704458a9ea3613",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Josh Hart: ‘Trades Will Be Made’ If Knicks Don’t Start Winning",
+      "summary": "The core of the team that brought a long-awaited championship to New York may not get a chance to defend its title if the losing continues, writes Vincent Goodwill of ESPN. After the Knicks fell to 15-14 with a loss Monday at Cleveland, Josh Hart suggested that a shakeup could be coming soon. “I think […]",
+      "author": "Arthur Hill",
+      "published_at": "2026-12-22T14:00:23.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/josh-hart-trades-will-be-made-if-the-knicks-dont-start-winning.html",
+      "image_url": "https://www.hoopsrumors.com/files/2026/12/josh-hart-knicks-200x300.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/josh-hart-trades-will-be-made-if-the-knicks-dont-start-winning.html"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     }
   ],
   "clusters": [
