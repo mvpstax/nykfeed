@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-27T00:16:23.467Z",
+  "generated_at": "2026-12-27T00:30:23.404Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 3416,
+    "refresh_duration_ms": 3176,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,8 +28,9 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -49,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 8
+        "items": 9
       },
       {
         "source_key": "cbs_sports_nba",
@@ -91,30 +92,106 @@
       }
     ],
     "images": {
-      "available": 110,
-      "missing": 10,
-      "article_pages_checked": 0
+      "available": 112,
+      "missing": 8,
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-27T00:16:23.467Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "95f8f667b18942246c6f",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Spurs' Victor Wembanyama doubtful against Hawks with left ankle sprain after Christmas performance",
+      "summary": "The Spurs say Victor Wembanyama has a left ankle sprain from their Christmas Day game against the Knicks and is doubtful for tomorrow night’s game against Atlanta.",
+      "author": "Gabriel Jackson",
+      "published_at": "2026-12-27T00:23:31.000Z",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/spurs-victor-wembanyama-doubtful-against-hawks-with-left-ankle-sprain-after-christmas-performance-002331549.html",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/37f8dd3b38c02566ec63ce73bba07d152ab0c90b21f69eb7526b0aa524fa42b9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F3de7d542-6312-4163-a3dc-884d8b786caa",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/breaking-news/article/spurs-victor-wembanyama-doubtful-against-hawks-with-left-ankle-sprain-after-christmas-performance-002331549.html"
+      },
+      "image_checked_at": "2026-12-27T00:30:23.251Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
+      "id": "9d6335b91e691129e7de",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:zboiz63swilxlltwv3i6yyro/app.bsky.feed.post/3n5mdxv66xs2n",
+      "author": "Posting and Toasting",
+      "handle": "postingandtoasting.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:zboiz63swilxlltwv3i6yyro/bafkreieyhtesn35kzprlelnytk23ujr5d3qlww2fjxif37yu2t6d4wiv2a",
+      "text": "Five takeaways from the Knicks’ Christmas Day loss to the Spurs",
+      "published_at": "2026-12-27T00:17:31.908Z",
+      "url": "https://bsky.app/profile/did:plc:zboiz63swilxlltwv3i6yyro/post/3n5mdxv66xs2n",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zboiz63swilxlltwv3i6yyro/bafkreid42qys33vycm2jzlpqrl2qnlnc3dbsxfkx5uvxj3og5nbtsl4ucq",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:zboiz63swilxlltwv3i6yyro/post/3n5mdxv66xs2n",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "5975837bcd052daa8f12",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:zboiz63swilxlltwv3i6yyro/app.bsky.feed.post/3n5mdwk75yk2n",
+      "author": "Posting and Toasting",
+      "handle": "postingandtoasting.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:zboiz63swilxlltwv3i6yyro/bafkreieyhtesn35kzprlelnytk23ujr5d3qlww2fjxif37yu2t6d4wiv2a",
+      "text": "Knicks Bulletin: ‘17 free throws, but they had one guy outshoot our whole team by five’",
+      "published_at": "2026-12-27T00:16:46.849Z",
+      "url": "https://bsky.app/profile/did:plc:zboiz63swilxlltwv3i6yyro/post/3n5mdwk75yk2n",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zboiz63swilxlltwv3i6yyro/bafkreic4fv63z4hbnjpovmy3b3m3uznpzkwn55zgvtsdjawoinj3zob7hi",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:zboiz63swilxlltwv3i6yyro/post/3n5mdwk75yk2n",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "675530ab386b63705fa0",
       "type": "social",
@@ -759,7 +836,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 1,
-        "likes": 15
+        "likes": 16
       },
       "team": "NYK",
       "presentation": {
@@ -1892,74 +1969,6 @@
       "image_status": "not_provided"
     },
     {
-      "id": "3432e3549a6272022ae7",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:4kxaujevio7kizmcshgxvseq/app.bsky.feed.post/3n5jtzvnibs26",
-      "author": "KingFitch Channel 1🤴🏿🏀💙🗽🌁🇺🇸🦺",
-      "handle": "kingfitch1990.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:4kxaujevio7kizmcshgxvseq/bafkreig7bk6bqz3fcptwixuhvm7ttswlpilnmzxkzjo432bp62qgv5tucq",
-      "text": "\" The defense was okay low scoring game but too many foul calls. Towns needs to play smarter man and Again playing well in the last 2-5 minutes of a 48 minute game will not cut it this season.. it’s bugging me how low seeded we are right now 😣\"\n\n#Knicks",
-      "published_at": "2026-12-26T00:27:00.172Z",
-      "url": "https://bsky.app/profile/did:plc:4kxaujevio7kizmcshgxvseq/post/3n5jtzvnibs26",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 2
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:4kxaujevio7kizmcshgxvseq/post/3n5jtzvnibs26",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
-      "id": "ba8fdf4abc2dbd79d581",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:4kxaujevio7kizmcshgxvseq/app.bsky.feed.post/3n5jtkmdwc226",
-      "author": "KingFitch Channel 1🤴🏿🏀💙🗽🌁🇺🇸🦺",
-      "handle": "kingfitch1990.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:4kxaujevio7kizmcshgxvseq/bafkreig7bk6bqz3fcptwixuhvm7ttswlpilnmzxkzjo432bp62qgv5tucq",
-      "text": "The  □ Knicks look very bad offensively .",
-      "published_at": "2026-12-26T00:18:27.105Z",
-      "url": "https://bsky.app/profile/did:plc:4kxaujevio7kizmcshgxvseq/post/3n5jtkmdwc226",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 1
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:4kxaujevio7kizmcshgxvseq/post/3n5jtkmdwc226",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
       "id": "a9d57845ad9e013c8f4b",
       "type": "social",
       "source": "Bluesky",
@@ -2652,27 +2661,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "23ff987bdd8a9753c461",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "BREAKING: KAT Extends",
-      "summary": "A mini-Christmas Eve newsletter to process the big news.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-25T04:33:41.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/breaking-kat-extends",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!p-zA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHaV3wCTWkAAgMqO.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/breaking-kat-extends"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "65889ee08adf1e4b02b0",
       "type": "article",
       "source": "Hoops Rumors",
@@ -3184,27 +3172,6 @@
       "image_checked_at": "2026-12-26T13:45:22.360Z"
     },
     {
-      "id": "00ff979d8810e165baaf",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Holiday Blues",
-      "summary": "The Knicks reached a new rock bottom. How long until they reach a new one is anyone’s guess.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-24T10:01:55.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/holiday-blues",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!-lnn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2135919390201688064.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/holiday-blues"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "20b5ab794025ca3251be",
       "type": "article",
       "source": "ESPN",
@@ -3425,27 +3392,6 @@
       "image_checked_at": "2026-12-26T00:30:41.843Z"
     },
     {
-      "id": "78762cf026d8b313c0e2",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "3-Point Barrage",
-      "summary": "Is Mike Brown’s scheme to blame for New York’s woes? Let’s dig into the tape to get answers.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-23T10:01:53.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/3-point-barrage",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!Goeq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F706c832e-74b8-4f41-b796-76301985745f_2548x1396.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/3-point-barrage"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "661bc0433ed8a21119da",
       "type": "article",
       "source": "Hoops Rumors",
@@ -3506,6 +3452,48 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.cbssports.com/nba/news/josh-hart-trade-rumors-knicks-underachieving/"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "094aee24aa58489ac0f4",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "Stephen A.: Knicks spent too much time celebrating instead of preparing",
+      "summary": "Stephen A.: Knicks spent too much time celebrating instead of preparing",
+      "author": null,
+      "published_at": "2026-12-22T16:35:22.000Z",
+      "url": "https://www.espn.com/video/clip/_/id/50858756/knicks-spent-too-much-celebrating-preparing",
+      "image_url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/ss_20261222_111511291_3803158680/ss_20261222_111511291_3803158680.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.espn.com/video/clip/_/id/50858756/knicks-spent-too-much-celebrating-preparing"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "55ebccbcda4de641b897",
+      "type": "article",
+      "source": "CBS Sports",
+      "source_key": "cbs_sports_nba",
+      "title": "Knicks trade rumors: Why would the defending champions consider moving Josh Hart, Mikal Bridges or OG Anunoby?",
+      "summary": "Amid a disappointing follow-up to their title, the Knicks are reportedly considering a bigger trade deadline shakeup than you might expect",
+      "author": "Sam Quinn",
+      "published_at": "2026-12-22T15:45:27.000Z",
+      "url": "https://www.cbssports.com/nba/news/knicks-trade-rumors-josh-hart-mikal-bridges-og-anunoby/",
+      "image_url": "https://sportshub.cbsistatic.com/i/2026/12/22/f9c6dc44-4978-4b0d-8993-92d691c4e101/knicks-getty-1.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.cbssports.com/nba/news/knicks-trade-rumors-josh-hart-mikal-bridges-og-anunoby/"
       },
       "image_status": "available",
       "image_source": "source_feed"
