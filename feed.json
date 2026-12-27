@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-27T06:30:26.734Z",
+  "generated_at": "2026-12-27T06:45:25.537Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 5596,
+    "refresh_duration_ms": 5988,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 7
+        "items": 6
       },
       {
         "source_key": "cbs_sports_nba",
@@ -1350,27 +1350,6 @@
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
-    },
-    {
-      "id": "daee869381fc55971a54",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Knicks Bulletin: ‘17 free throws, but they had one guy outshoot our whole team by five’",
-      "summary": "What did you expect? No, these Knicks can’t help themselves. New York hosted their tallest foes and surrendered yet another game thanks to the Knicks’ own futility and the charity of the refs. Here’s what the protagonists had to say. Mike Brown On the Knicks’ inconsistencies amid a four-game losing skid: “We’re up and down. […]",
-      "author": null,
-      "published_at": "2026-12-26T16:30:00.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-17-free-throws-163000626.html",
-      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/a712d4c7657d571326e2fcc6b15d79e1.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-17-free-throws-163000626.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "9ba152b380f03599fa65",
@@ -3507,7 +3486,30 @@
         "url": "https://www.hoopsrumors.com/2026/12/josh-hart-trades-will-be-made-if-the-knicks-dont-start-winning.html"
       },
       "image_status": "available",
-      "image_source": "source_feed"
+      "image_source": "source_feed",
+      "cluster_id": "cluster_19f8b8ac0cb5"
+    },
+    {
+      "id": "4c47b69b0f3ebb496992",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "Josh Hart warns 'trades will be made' if Knicks don't improve",
+      "summary": "Josh Hart warned that if the Knicks, now a game away from .500 after falling at Cleveland on Monday, don't turn it around, \"trades will be made.\"",
+      "author": "Vincent Goodwill",
+      "published_at": "2026-12-22T12:58:59.000Z",
+      "url": "https://www.espn.com/nba/story/_/id/50855095/hart-warns-knicks-improve-trades-made",
+      "image_url": "https://a.espncdn.com/photo/2026/1222/r1763124_600x400_3-2.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.espn.com/nba/story/_/id/50855095/hart-warns-knicks-improve-trades-made"
+      },
+      "image_status": "available",
+      "image_source": "source_feed",
+      "cluster_id": "cluster_19f8b8ac0cb5"
     }
   ],
   "clusters": [
@@ -3544,6 +3546,21 @@
       "event_type": "extension",
       "entities": [
         "karl anthony towns"
+      ]
+    },
+    {
+      "id": "cluster_19f8b8ac0cb5",
+      "lead_item_id": "653cff704458a9ea3613",
+      "item_ids": [
+        "653cff704458a9ea3613",
+        "4c47b69b0f3ebb496992"
+      ],
+      "source_count": 2,
+      "updated_at": "2026-12-22T14:00:23.000Z",
+      "title": "Josh Hart: ‘Trades Will Be Made’ If Knicks Don’t Start Winning",
+      "event_type": "trade",
+      "entities": [
+        "josh hart"
       ]
     }
   ]
