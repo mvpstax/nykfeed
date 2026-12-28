@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-28T03:15:21.832Z",
+  "generated_at": "2026-12-28T03:30:43.430Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 3243,
+    "refresh_duration_ms": 3290,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,9 +28,8 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": false,
-        "items": 0,
-        "error": "HTTP 403"
+        "ok": true,
+        "items": 20
       },
       {
         "source_key": "hoops_rumors",
@@ -40,7 +39,7 @@
       {
         "source_key": "realgm",
         "ok": true,
-        "items": 5
+        "items": 6
       },
       {
         "source_key": "espn",
@@ -92,14 +91,49 @@
       }
     ],
     "images": {
-      "available": 106,
-      "missing": 14,
+      "available": 107,
+      "missing": 13,
       "article_pages_checked": 0
     },
     "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "456ac9616c7ce082420e",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:ck7aajho5ziqo6lrs64rm4oc/app.bsky.feed.post/3n5p7537nww2v",
+      "author": "New York Post ",
+      "handle": "nypost.com",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreidiskj7ofw6y7wdvzqtkt4woyd35sgapyfxkl53nmd7okjbsfcdpm",
+      "text": "Nets melt down against Knicks as rivalry embarrassment continues",
+      "published_at": "2026-12-28T03:28:56.216Z",
+      "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n5p7537nww2v",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ck7aajho5ziqo6lrs64rm4oc/bafkreidfzovfubdkhmitbbepg6ijwopwhbd4ymv3fi7gxbpaqahmuiwdiu",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n5p7537nww2v",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "7f9881e9a4d0e8c0e0f0",
       "type": "social",
@@ -337,6 +371,27 @@
       "image_source": "source_feed"
     },
     {
+      "id": "ff8588b5e34107ff9992",
+      "type": "article",
+      "source": "RealGM",
+      "source_key": "realgm",
+      "title": "Josh Hart Hopes For Extension With Knicks, Ready To 'Sacrifice A Little Bit'",
+      "summary": "Josh Hart joked that he \"might be playing for free next year\" after Karl-Anthony Towns became the latest New York Knicks star to take a discount on a contract. Hart is now the only Knicks starter eligible for an extension, and he wants one. \"Jalen (Brunson) took, what, a hundred (million) less? KAT took fifty (million) less?\" said Hart. \"I might be playing for free next year. I'm looking. I might be paying them to play next year.\" Brunson signed a team-friendly extension in 2024. Towns agreed to a four-year, $220 million extension on Christmas Eve, which was well below his max. \"Obviously, you see that, obviously that's great leadership on their behalf,\" said Hart. \"I don't think it'll stop there. I think when you have a good group of guys, and you want to keep it all together, I think everyone makes a conscious effort to work with them and sacrifice a little bit for the common good of the team.\" Hart's situation is different as the Knicks hold a $22.4 million team option on him for next season, so they don't face the same urgency they did with Towns. \"We all know this league. It's a crazy business,\" said Hart. \"I can get extended tomorrow. I can get traded tomorrow. The NBA is an interesting place. So, you just go with it. We'll see. Hopefully, we can figure something out.\" Hart said his agent and the front office know he loves playing in New York. he Athletic has reported they are open to trading any of their three starting wings: Hart, Mikal Bridges and OG Anunoby. Hart is averaging 8.5 points, 6.7 rebounds and 4.7 assists in 26 starts this season.",
+      "author": null,
+      "published_at": "2026-12-28T02:33:56.000Z",
+      "url": "https://basketball.realgm.com/wiretap/289122/Josh-Hart-Hopes-For-Extension-With-Knicks-Ready-To-Sacrifice-A-Little-Bit",
+      "image_url": "https://basketball.realgm.com/images/nba/4.2/wiretap/photos/2006/Hart_Josh_nyk_250429.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://basketball.realgm.com/wiretap/289122/Josh-Hart-Hopes-For-Extension-With-Knicks-Ready-To-Sacrifice-A-Little-Bit"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "2ca5a0277198f89507e1",
       "type": "social",
       "source": "Bluesky",
@@ -358,7 +413,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 1,
-        "likes": 2
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -532,7 +587,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 2,
-        "likes": 9
+        "likes": 10
       },
       "team": "NYK",
       "presentation": {
@@ -880,7 +935,7 @@
       "engagement": {
         "replies": 2,
         "reposts": 1,
-        "likes": 7
+        "likes": 10
       },
       "team": "NYK",
       "presentation": {
@@ -1017,8 +1072,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 0,
-        "reposts": 3,
-        "likes": 10
+        "reposts": 4,
+        "likes": 11
       },
       "team": "NYK",
       "presentation": {
@@ -1050,7 +1105,7 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 1,
+        "replies": 2,
         "reposts": 0,
         "likes": 21
       },
@@ -1196,40 +1251,6 @@
         "embed_attempt": false,
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:dzr4tacpol2pt6xit4376i46/post/3n5oyqcbbjs2a",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
-      "id": "a5d676b690c7844aa428",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:4ovpvfq55k7foxyh37yzyqll/app.bsky.feed.post/3n5oypazbok2f",
-      "author": "Knickas Wit Attitude",
-      "handle": "knickaswitattitude.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:4ovpvfq55k7foxyh37yzyqll/bafkreibcoy3ap7pir2ggqhszuui2stytwoqcgs3l5iu2mf2d2ldpqlbgja",
-      "text": "Knicks tryin 2 kill all the gud will they built up this game…\n\n#Knicks #KnicksSky #NBASky",
-      "published_at": "2026-12-28T01:33:50.394Z",
-      "url": "https://bsky.app/profile/did:plc:4ovpvfq55k7foxyh37yzyqll/post/3n5oypazbok2f",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 2
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:4ovpvfq55k7foxyh37yzyqll/post/3n5oypazbok2f",
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
@@ -1851,6 +1872,27 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-27T12:00:31.304Z"
+    },
+    {
+      "id": "c76d9ca8d59840b9ec69",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Now or Never?",
+      "summary": "The Spurs loss was a fitting coda on an uneven first 10 weeks. The next six will determine just how different the team looks for the remainder of their title defense.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-27T10:01:52.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/now-or-never",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!2HTe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa2ebb690-0bba-4662-a0cb-79d5ddf5cabd_1518x1098.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/now-or-never"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     },
     {
       "id": "5cb5fba328898b0b60ec",
@@ -3265,6 +3307,27 @@
       "image_source": "source_feed"
     },
     {
+      "id": "23ff987bdd8a9753c461",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "BREAKING: KAT Extends",
+      "summary": "A mini-Christmas Eve newsletter to process the big news.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-25T04:33:41.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/breaking-kat-extends",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!p-zA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHaV3wCTWkAAgMqO.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/breaking-kat-extends"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "65889ee08adf1e4b02b0",
       "type": "article",
       "source": "Hoops Rumors",
@@ -3464,73 +3527,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "387c88248f73ceb70287",
-      "type": "article",
-      "source": "ESPN",
-      "source_key": "espn",
-      "title": "Josh Hart calls for Knicks to reflect as New York falls to .500",
-      "summary": "The Knicks are 15-15 and at square one in myriad ways ahead of a rematch with the league-leading Spurs on Christmas Day.",
-      "author": "Vincent Goodwill",
-      "published_at": "2026-12-24T16:24:02.000Z",
-      "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500",
-      "image_url": "https://a.espncdn.com/photo/2026/1224/r1763870_2_600x400_3-2.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "7c5e22e1fb59f25e169a",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "Knicks Fans Shouldn’t Hold Their Breaths for a Season-Saving Trade",
-      "summary": "The Knicks may be engulfed in trade rumors, but it's hard to imagine them making a deal that would truly improve their team this season.",
-      "author": "Scott Davis",
-      "published_at": "2026-12-24T13:18:29.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/knicks-fans-shouldnt-hold-their-breaths-for-a-season-saving-trade-01maj6av18xm",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_1018,y_102,w_1288,h_724/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01maj70kbvz8qqrwbhtz.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/knicks-fans-shouldnt-hold-their-breaths-for-a-season-saving-trade-01maj6av18xm",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-27T14:01:11.697Z"
-    },
-    {
-      "id": "a80389133e6ee2469b23",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "3 Things the Box Score Won't Tell You After Knicks Loss vs. Jazz",
-      "summary": "The numbers reveal some facts around the Knicks' loss in Cleveland, but it's what they can't tell us where we find their most essential truths",
-      "author": "Matthew Miranda",
-      "published_at": "2026-12-24T05:21:26.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/3-things-box-score-won-t-tell-you-after-knicks-loss-vs-jazz-01mak3z8r85p",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_166,w_5232,h_2943/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01mak44g930cs3zfn5xh.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/3-things-box-score-won-t-tell-you-after-knicks-loss-vs-jazz-01mak3z8r85p",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-27T05:45:21.784Z"
     }
   ],
   "clusters": [
