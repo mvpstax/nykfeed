@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-28T17:00:57.699Z",
+  "generated_at": "2026-12-28T17:15:25.606Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 6292,
+    "refresh_duration_ms": 4819,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 4
+        "items": 3
       },
       {
         "source_key": "cbs_sports_nba",
@@ -94,28 +94,47 @@
     "images": {
       "available": 116,
       "missing": 4,
-      "article_pages_checked": 1
+      "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-28T17:00:57.699Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "1fb3ae8f7d1f4fb12e39",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_courtside_knicks",
+      "source_feed": "Bluesky · Courtside Knicks",
+      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n5qmshc2zi23",
+      "author": "Courtside Knicks",
+      "handle": "courtsideknicks.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
+      "text": "Celtics and Knicks have identical NBA trade deadline need (via Yahoo Sports)",
+      "published_at": "2026-12-28T17:06:12.003Z",
+      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5qmshc2zi23",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreihhgi2htkerplc7nly6uphx4avv2hazgw34i6u2ytkpjw2h2cmnwe",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5qmshc2zi23",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "18a1844814441f763b10",
       "type": "article",
@@ -135,9 +154,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/3-studs-and-no-duds-from-knicks-win-vs-nets-01mayehb4hgn",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-28T17:00:30.387Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-28T17:00:30.387Z"
     },
     {
       "id": "583f705f54d4b1bccdc1",
@@ -729,7 +748,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 6
+        "likes": 7
       },
       "team": "NYK",
       "presentation": {
@@ -1048,27 +1067,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n5p7537nww2v",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "0b0a6909214dafbaa11e",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Nets melt down against Knicks as rivalry embarrassment continues",
-      "summary": "While a couple of calls didn’t go their way and the reigning champs were certainly allowed to rough them up, the Nets (12-20) lost their composure.",
-      "author": null,
-      "published_at": "2026-12-28T03:26:38.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/nets-melt-down-against-knicks-032638357.html",
-      "image_url": "https://media.zenfs.com/en/ny_post_sports_articles_389/f05f5bc0fea8ae4f83662ec65286c6a5.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/nets-melt-down-against-knicks-032638357.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -3055,41 +3053,6 @@
       "cluster_id": "cluster_1312ba4c3b2d"
     },
     {
-      "id": "61f2261215f02ea81b95",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_courtside_knicks",
-      "source_feed": "Bluesky · Courtside Knicks",
-      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n5jw3mv4ru2i",
-      "author": "Courtside Knicks",
-      "handle": "courtsideknicks.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
-      "text": "Jalen Brunson discusses what playing on Christmas Day means to him ahead of the Knicks matchup with the Spurs via ClutchPoints",
-      "published_at": "2026-12-26T01:03:45.366Z",
-      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5jw3mv4ru2i",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreicztqelthldphdouc3achx2nt6q5yfjuharrus37ifrqry7tu2tya",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5jw3mv4ru2i",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "2ef6ceb24104d38f86aa",
       "type": "article",
       "source": "Hoops Rumors",
@@ -3573,6 +3536,27 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-28T16:30:28.457Z"
+    },
+    {
+      "id": "4c6bd9a353f1112f3ad8",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "Vincent Goodwill: 'The vibes have been bad' for Knicks",
+      "summary": "Vincent Goodwill: 'The vibes have been bad' for Knicks",
+      "author": null,
+      "published_at": "2026-12-24T16:25:41.000Z",
+      "url": "https://www.espn.com/video/clip/_/id/50873371/vibes-bad-knicks",
+      "image_url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/ss_20261224_100710537_3805461/ss_20261224_100710537_3805461.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.espn.com/video/clip/_/id/50873371/vibes-bad-knicks"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     }
   ],
   "clusters": [
