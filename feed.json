@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-28T04:45:24.742Z",
+  "generated_at": "2026-12-28T05:00:53.509Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 3241,
+    "refresh_duration_ms": 29302,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 11
+        "items": 10
       },
       {
         "source_key": "cbs_sports_nba",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -94,7 +95,7 @@
     "images": {
       "available": 109,
       "missing": 11,
-      "article_pages_checked": 1
+      "article_pages_checked": 0
     },
     "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
@@ -122,7 +123,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 1,
-        "likes": 2
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -1805,27 +1806,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "9b5e1e7940879b747012",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Knicks Bulletin: ‘I don’t care what the score is at the end of the game’",
-      "summary": "If the Knicks don’t win today, nothing will make sense. No, seriously. New York might have lost four straight and 10 of their last 13 games, but the Knicks have beaten the Nets 15 consecutive games. Win-or-get-fired type of game for Mike Brown, if you ask me. Mike Brown On the gap between the Knicks’ […]",
-      "author": null,
-      "published_at": "2026-12-27T17:45:00.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-don-t-care-174500761.html",
-      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/768e5af4e63161f4b05bb4b909287e7a.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-don-t-care-174500761.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "1c67f497c94e9f11d07c",
       "type": "social",
       "source": "Bluesky",
@@ -3371,9 +3351,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-curry-nuggets-knicks-caruso-kuminga.html"
       },
-      "image_checked_at": "2026-12-28T04:45:24.700Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-28T04:45:24.700Z"
     },
     {
       "id": "6c7899afdf6b8aec31f2",
@@ -3532,6 +3512,27 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-27T17:30:32.928Z"
+    },
+    {
+      "id": "4c6bd9a353f1112f3ad8",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "Vincent Goodwill: 'The vibes have been bad' for Knicks",
+      "summary": "Vincent Goodwill: 'The vibes have been bad' for Knicks",
+      "author": null,
+      "published_at": "2026-12-24T16:25:41.000Z",
+      "url": "https://www.espn.com/video/clip/_/id/50873371/vibes-bad-knicks",
+      "image_url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/ss_20261224_100710537_3805461/ss_20261224_100710537_3805461.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.espn.com/video/clip/_/id/50873371/vibes-bad-knicks"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     }
   ],
   "clusters": [
