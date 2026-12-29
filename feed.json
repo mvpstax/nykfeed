@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-29T09:15:51.214Z",
+  "generated_at": "2026-12-29T09:30:58.177Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 5860,
+    "refresh_duration_ms": 29069,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,30 +93,48 @@
       }
     ],
     "images": {
-      "available": 116,
-      "missing": 4,
-      "article_pages_checked": 2
+      "available": 115,
+      "missing": 5,
+      "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-29T09:15:51.214Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "37dd3372cb4789539f54",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:dopbstmnsij5ipmn6sr3fd43/app.bsky.feed.post/3n5sdgwm4tc2s",
+      "author": "Seth Rosenthal",
+      "handle": "sethrosenthal.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:dopbstmnsij5ipmn6sr3fd43/bafkreif2nalttdyf2va4pskcdsbq7rji2mggz44j5ccd4sfput37ivsj6q",
+      "text": "I can’t believe I’m fixating on this in the middle of the night but: \n\nYou do not trade OG Anunoby. Ever. You pay him to do as he pleases for the rest of his career. He can just loaf. Whatever. Then you retire 8 and build a statue of his right hand that kids can play on. Do not make it weird",
+      "published_at": "2026-12-29T09:24:01.417Z",
+      "url": "https://bsky.app/profile/did:plc:dopbstmnsij5ipmn6sr3fd43/post/3n5sdgwm4tc2s",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:dopbstmnsij5ipmn6sr3fd43/post/3n5sdgwm4tc2s",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
     {
       "id": "423b4fcfd6ef22bb1d10",
       "type": "article",
@@ -1904,44 +1923,6 @@
       "image_status": "not_provided"
     },
     {
-      "id": "7cb7c77c1e27c69e1dd2",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:wcthfe6ptjk4im6m6k7ouh4k/app.bsky.feed.post/3n5p4h6ae4e22",
-      "author": "Knicks Film School",
-      "handle": "knickfilmskool.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:wcthfe6ptjk4im6m6k7ouh4k/bafkreiaua7de7rkwqcwzge56kmoxfdzuu47lfisptlzntxq3td4u4ek4ki",
-      "text": "Nets provide the Knicks with some regular season chicken soup as the Champs break their 4-game losing streak. Bridges and Brunson drop 27 a piece. KAT a 24pt double-double. Hart and OG do HART and OG things and Dhamet returns with two big threes. \n\nBOCKER BREAKDOWN:🗣️ @JeffJSays.Bsky.social",
-      "published_at": "2026-12-28T02:40:53.988Z",
-      "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n5p4h6ae4e22",
-      "image_url": "https://video.bsky.app/watch/did%3Aplc%3Awcthfe6ptjk4im6m6k7ouh4k/bafkreib4dpl6lfehvrepvnmac227gtdo47vy3sjxb3ql6glg6yjeqq6ewq/thumbnail.jpg",
-      "video_url": "https://video.bsky.app/watch/did%3Aplc%3Awcthfe6ptjk4im6m6k7ouh4k/bafkreib4dpl6lfehvrepvnmac227gtdo47vy3sjxb3ql6glg6yjeqq6ewq/playlist.m3u8",
-      "video_type": "application/vnd.apple.mpegurl",
-      "video_poster_url": "https://video.bsky.app/watch/did%3Aplc%3Awcthfe6ptjk4im6m6k7ouh4k/bafkreib4dpl6lfehvrepvnmac227gtdo47vy3sjxb3ql6glg6yjeqq6ewq/thumbnail.jpg",
-      "video_alt": null,
-      "video_aspect_ratio": {
-        "height": 1920,
-        "width": 1080
-      },
-      "engagement": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 7
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n5p4h6ae4e22",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "ff8588b5e34107ff9992",
       "type": "article",
       "source": "RealGM",
@@ -3529,9 +3510,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-slump-reserves-towns-bridges.html"
       },
-      "image_checked_at": "2026-12-29T09:15:25.391Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-29T09:15:25.391Z"
     },
     {
       "id": "0bdd62628cc1375ab445",
@@ -3552,9 +3533,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/0-winners-3-losers-from-knicks-loss-vs-jazz-01mamb813p2e",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-29T09:15:25.392Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-29T09:15:25.392Z"
     },
     {
       "id": "4c6bd9a353f1112f3ad8",
