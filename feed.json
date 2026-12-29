@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-29T18:15:48.145Z",
+  "generated_at": "2026-12-29T18:30:51.465Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 4506,
+    "refresh_duration_ms": 5012,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,9 +28,8 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": false,
-        "items": 0,
-        "error": "HTTP 403"
+        "ok": true,
+        "items": 20
       },
       {
         "source_key": "hoops_rumors",
@@ -71,7 +70,7 @@
       {
         "source_key": "bluesky_knicks_feed",
         "ok": true,
-        "items": 28
+        "items": 27
       },
       {
         "source_key": "bluesky_courtside_knicks",
@@ -96,23 +95,7 @@
       "missing": 6,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-29T18:15:48.145Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -173,7 +156,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 1
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -711,6 +694,27 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n5sivmrhx22r",
         "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "a40a3e21bb913553fb62",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Year of the KAT",
+      "summary": "Let’s start to wrap up 2026 with an ode to New York’s top guy.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-29T10:02:00.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/year-of-the-kat",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!7bHR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fba572835-b85d-4fa2-967a-679b743ebbe4_1294x1060.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/year-of-the-kat"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -2083,36 +2087,22 @@
       "image_source": "source_feed"
     },
     {
-      "id": "338f1b57983ae08baf9d",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:4kxaujevio7kizmcshgxvseq/app.bsky.feed.post/3n5pt5r7j7c2d",
-      "author": "KingFitch Channel 1🤴🏿🏀💙🗽🌁🇺🇸🦺",
-      "handle": "kingfitch1990.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:4kxaujevio7kizmcshgxvseq/bafkreig7bk6bqz3fcptwixuhvm7ttswlpilnmzxkzjo432bp62qgv5tucq",
-      "text": "#Knicks set!",
-      "published_at": "2026-12-28T09:27:14.421Z",
-      "url": "https://bsky.app/profile/did:plc:4kxaujevio7kizmcshgxvseq/post/3n5pt5r7j7c2d",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:4kxaujevio7kizmcshgxvseq/bafkreihd6qvcfo3arctetpdfmjawgzgyrvrk5fsmlmnv3rrjij4ru3bzti",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 4
-      },
+      "id": "4f7fd6ea462bc7a2392e",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Chicken Soup",
+      "summary": "The Knicks go their 16th consecutive win over the Nets, but it gave us more to chew on than many of the previous 15.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-28T10:00:36.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/chicken-soup",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!XVNp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2137374991263883265.jpg",
       "team": "NYK",
       "presentation": {
         "open_mode": "drawer",
-        "embed_attempt": false,
+        "embed_attempt": true,
         "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:4kxaujevio7kizmcshgxvseq/post/3n5pt5r7j7c2d",
-        "render_mode": "native_social_card"
+        "url": "https://knicksfilmschool.substack.com/p/chicken-soup"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -2405,8 +2395,7 @@
         "url": "https://www.espn.com/nba/story/_/id/50880554/knicks-towns-surprised-timing-contract-extension"
       },
       "image_status": "available",
-      "image_source": "source_feed",
-      "cluster_id": "cluster_c8f1f35a6f6d"
+      "image_source": "source_feed"
     },
     {
       "id": "b2611c53aefc9b19212e",
@@ -2801,6 +2790,27 @@
       "image_checked_at": "2026-12-29T12:15:26.666Z"
     },
     {
+      "id": "c76d9ca8d59840b9ec69",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "Now or Never?",
+      "summary": "The Spurs loss was a fitting coda on an uneven first 10 weeks. The next six will determine just how different the team looks for the remainder of their title defense.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-27T10:01:52.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/now-or-never",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!2HTe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa2ebb690-0bba-4662-a0cb-79d5ddf5cabd_1518x1098.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/now-or-never"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "44b85f493eb6d9542561",
       "type": "social",
       "source": "Bluesky",
@@ -2970,7 +2980,7 @@
       },
       "image_status": "available",
       "image_source": "source_feed",
-      "cluster_id": "cluster_c8f1f35a6f6d"
+      "cluster_id": "cluster_697f7b0f27a1"
     },
     {
       "id": "29084ba9392427f2a212",
@@ -3127,7 +3137,7 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-29T02:30:27.775Z",
-      "cluster_id": "cluster_452694b55a1e"
+      "cluster_id": "cluster_697f7b0f27a1"
     },
     {
       "id": "2ef6ceb24104d38f86aa",
@@ -3366,8 +3376,7 @@
         "url": "https://www.espn.com/video/clip/_/id/50878224/why-did-kat-knicks-extension-come-together-now"
       },
       "image_status": "available",
-      "image_source": "source_feed",
-      "cluster_id": "cluster_452694b55a1e"
+      "image_source": "source_feed"
     },
     {
       "id": "a3da5c5abbbbcfb7f3e1",
@@ -3430,6 +3439,27 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.cbssports.com/betting/news/best-nba-christmas-day-odds-parlay-unwrapping-a-600-five-legger-featuring-spurs-knicks-76ers-lakers/"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "23ff987bdd8a9753c461",
+      "type": "article",
+      "source": "Knicks Film School",
+      "source_key": "knicks_film_school",
+      "title": "BREAKING: KAT Extends",
+      "summary": "A mini-Christmas Eve newsletter to process the big news.",
+      "author": "Jonathan Macri",
+      "published_at": "2026-12-25T04:33:41.000Z",
+      "url": "https://knicksfilmschool.substack.com/p/breaking-kat-extends",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!p-zA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHaV3wCTWkAAgMqO.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://knicksfilmschool.substack.com/p/breaking-kat-extends"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -3499,120 +3529,22 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-29T01:30:45.882Z"
-    },
-    {
-      "id": "d72129a7589a4525cc88",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "Knicks, Karl-Anthony Towns Agree to $220 Million Extension",
-      "summary": "The Knicks and their All-Star big man agree to a deal that keeps him in New York through 2031",
-      "author": "Matthew Miranda",
-      "published_at": "2026-12-25T00:23:42.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/knicks-karl-anthony-towns-agree-220-million-extension-01man7y6mhfx",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_6692,h_3764/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01man82pgntphx0tcssr.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/knicks-karl-anthony-towns-agree-220-million-extension-01man7y6mhfx",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-29T01:15:26.360Z",
-      "cluster_id": "cluster_697f7b0f27a1"
-    },
-    {
-      "id": "a670c65d72196bad3c79",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "4 Knicks Who Deserve Extra Gifts Under Their Christmas Tree",
-      "summary": "Ahead of Christmas, these Knicks players are extra deserving of being spoiled for what they've done this season.",
-      "author": "Isaiah De Los Santos",
-      "published_at": "2026-12-24T20:00:01.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/4-knicks-who-deserve-extra-gifts-under-their-christmas-tree-01ma6390cgc9",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_111,w_4150,h_2334/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01ma63ax0pqgs5hej672.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/4-knicks-who-deserve-extra-gifts-under-their-christmas-tree-01ma6390cgc9",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-29T15:45:24.606Z"
-    },
-    {
-      "id": "430f2d354d5b5cf9bed4",
-      "type": "article",
-      "source": "Hoops Rumors",
-      "source_key": "hoops_rumors",
-      "title": "Knicks Notes: Slump, Reserves, Towns, Bridges",
-      "summary": "The Knicks suffered one of their worst losses of the season on Wednesday to fall to .500. New York was defeated at home by a score of 127-114 to a Jazz team that entered the game with a 7-23 record. The loss was the Knicks’ third in a row and the 13-point margin in the […]",
-      "author": "Luke Adams",
-      "published_at": "2026-12-24T19:32:37.000Z",
-      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-slump-reserves-towns-bridges.html",
-      "image_url": "https://cdn.hoopsrumors.com/files/2026/10/Josh-Hart-900x600.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-slump-reserves-towns-bridges.html"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-29T15:45:24.607Z"
     }
   ],
   "clusters": [
     {
-      "id": "cluster_c8f1f35a6f6d",
-      "lead_item_id": "2b398f1050f19460ae13",
-      "item_ids": [
-        "2b398f1050f19460ae13",
-        "d26709148950dcf9f602"
-      ],
-      "source_count": 2,
-      "updated_at": "2026-12-27T23:33:07.000Z",
-      "title": "Knicks' Towns 'surprised' by timing of contract extension",
-      "event_type": "extension",
-      "entities": [
-        "karl anthony towns"
-      ]
-    },
-    {
       "id": "cluster_697f7b0f27a1",
-      "lead_item_id": "50c342a779f7b5e4808b",
+      "lead_item_id": "d26709148950dcf9f602",
       "item_ids": [
+        "d26709148950dcf9f602",
         "50c342a779f7b5e4808b",
         "04b4ee3c468dcfa1e30b",
-        "e657fd3b5a0d912cdc7a",
-        "d72129a7589a4525cc88"
-      ],
-      "source_count": 4,
-      "updated_at": "2026-12-26T18:26:48.000Z",
-      "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
-      "event_type": "extension",
-      "entities": [
-        "karl anthony towns"
-      ]
-    },
-    {
-      "id": "cluster_452694b55a1e",
-      "lead_item_id": "104533a95c9a94be75b3",
-      "item_ids": [
         "104533a95c9a94be75b3",
-        "4ea423c0cb5df9b89b44"
+        "e657fd3b5a0d912cdc7a"
       ],
-      "source_count": 2,
-      "updated_at": "2026-12-26T02:00:00.000Z",
-      "title": "What the Towns Extension Means for Knicks Moving Forward",
+      "source_count": 5,
+      "updated_at": "2026-12-26T21:26:57.000Z",
+      "title": "Karl-Anthony Towns' Extension Starts At Lowest Salary For Next Season",
       "event_type": "extension",
       "entities": [
         "karl anthony towns"
