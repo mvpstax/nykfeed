@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-30T20:45:43.292Z",
+  "generated_at": "2026-12-30T21:00:58.716Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 2686,
+    "refresh_duration_ms": 29017,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,30 +93,48 @@
       }
     ],
     "images": {
-      "available": 112,
-      "missing": 8,
-      "article_pages_checked": 0
+      "available": 111,
+      "missing": 9,
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-30T20:45:43.292Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "4bd6f194556af61f3f1d",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:pu475gkwzjapusiz2rrpie3a/app.bsky.feed.post/3n5vzyhmys22g",
+      "author": "Joe Flynn",
+      "handle": "chinajoeflynn.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:pu475gkwzjapusiz2rrpie3a/bafkreifqsm2wnjk7rzy6eycl356dsxn24xqjegnjepnf57trt5zrmfpawy",
+      "text": "Wow, today is the three year anniversary of the OG Anunoby trade. I guess you could say it worked out. @robertsilverman.bsky.social @sydney-bauer.com @sethrosenthal.bsky.social",
+      "published_at": "2026-12-30T20:45:31.228Z",
+      "url": "https://bsky.app/profile/did:plc:pu475gkwzjapusiz2rrpie3a/post/3n5vzyhmys22g",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 2,
+        "reposts": 0,
+        "likes": 5
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:pu475gkwzjapusiz2rrpie3a/post/3n5vzyhmys22g",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
     {
       "id": "a335a88fb782e1aeca4b",
       "type": "article",
@@ -546,7 +565,7 @@
       "engagement": {
         "replies": 2,
         "reposts": 5,
-        "likes": 14
+        "likes": 15
       },
       "team": "NYK",
       "presentation": {
@@ -581,7 +600,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 1,
-        "likes": 8
+        "likes": 9
       },
       "team": "NYK",
       "presentation": {
@@ -1408,9 +1427,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/3-knicks-whose-seats-are-getting-warmer-trade-deadline-looms-01mb1hvvrjrv",
         "render_mode": "article_preview"
       },
-      "image_status": "available",
+      "image_checked_at": "2026-12-30T21:00:58.369Z",
       "image_source": "og:image",
-      "image_checked_at": "2026-12-29T21:00:33.204Z"
+      "image_status": "available"
     },
     {
       "id": "dfbe5360321deb5247f1",
@@ -1843,41 +1862,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.cbssports.com/nba/news/nba-trade-rumors-knicks-pacers-magic-aaron-gordon/"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "481f6d45c16646120513",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:w4rbb3ujmqyqpowtyl7d7zii/app.bsky.feed.post/3n5t6hdi46k2o",
-      "author": "Knicks Numbers",
-      "handle": "knicksnumbers.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:w4rbb3ujmqyqpowtyl7d7zii/bafkreidkdfztt6s4fyhts6vzrp3oh2u726m2m7hfnihqp6aqs7n7hlhwtu",
-      "text": "Knicks head West for a 3-game gauntlet: @ UTA, @ PHX & a Saturday toss-up @ DEN (44.7% win prob).\n\n8-Pillar Model projects 1.9 expected wins (2–1 target). Full NBA ranks, injury wire & Mike Brown's L5 starter performance: youtu.be/NB9be4YbiTA",
-      "published_at": "2026-12-29T17:27:25.942Z",
-      "url": "https://bsky.app/profile/did:plc:w4rbb3ujmqyqpowtyl7d7zii/post/3n5t6hdi46k2o",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:w4rbb3ujmqyqpowtyl7d7zii/bafkreicpcevw4spon7fnd247jejnffltuudti4mvyaudz2ub3ra2scksy4",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:w4rbb3ujmqyqpowtyl7d7zii/post/3n5t6hdi46k2o",
-        "render_mode": "native_social_card"
       },
       "image_status": "available",
       "image_source": "source_feed"
