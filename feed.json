@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-30T19:01:33.531Z",
+  "generated_at": "2026-12-30T19:15:29.001Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 27722,
+    "refresh_duration_ms": 7355,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -59,9 +59,8 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": false,
-        "items": 0,
-        "error": "This operation was aborted"
+        "ok": true,
+        "items": 1
       },
       {
         "source_key": "official_knicks_articles",
@@ -97,26 +96,103 @@
       "missing": 8,
       "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-30T19:01:33.531Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "2bb1e49d0671b7370f39",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:wcthfe6ptjk4im6m6k7ouh4k/app.bsky.feed.post/3n5vulfmqwf2h",
+      "author": "Knicks Film School",
+      "handle": "knickfilmskool.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:wcthfe6ptjk4im6m6k7ouh4k/bafkreiaua7de7rkwqcwzge56kmoxfdzuu47lfisptlzntxq3td4u4ek4ki",
+      "text": "KFS BEST BETS | 12/30 @ UTA:\n\n@JCMacriNBA: Knicks -4.5\n@AndrewJClaudio_: Shamet OVER 9.5 PTS\n@morelikemensa: Anunoby OVER 15.5 PTS \n\n+490",
+      "published_at": "2026-12-30T19:08:44.186Z",
+      "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n5vulfmqwf2h",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wcthfe6ptjk4im6m6k7ouh4k/bafkreifoue2w4ml7tpq6a4j4ixlcffeozzy4wxuz6v63skv5ukd2kcl23m",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n5vulfmqwf2h",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "b8f7dec1297d8b355cd0",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_courtside_knicks",
+      "source_feed": "Bluesky · Courtside Knicks",
+      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n5vuf7c7qd2a",
+      "author": "Courtside Knicks",
+      "handle": "courtsideknicks.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
+      "text": "Knicks surface as a potential landing spot for Draymond Green and DeMar DeRozan amid recent league roster shifts. via Yahoo Sports",
+      "published_at": "2026-12-30T19:05:16.035Z",
+      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5vuf7c7qd2a",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreidhhsj2hibt4y7omc363ilql5la5irjtb3unjnrfktnnsxnicabdm",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5vuf7c7qd2a",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "ff5b3f4292a47a076202",
+      "type": "article",
+      "source": "Sports Illustrated",
+      "source_key": "sports_illustrated_knicks",
+      "title": "Knicks Could See Multiple Benefits If Draymond Green Is Bought Out",
+      "summary": "Draymond Green won't be a Warrior or a Knick this season, but him being traded could work to New York's favor",
+      "author": "Matthew Miranda",
+      "published_at": "2026-12-30T19:00:03.000Z",
+      "url": "https://www.si.com/nba/knicks/onsi/knicks-could-see-multiple-benefits-draymond-green-bought-out-01mb1ynas8cy",
+      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_128,w_4724,h_2657/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01mb1ywf4ah2wq2w78fh.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://www.si.com/nba/knicks/onsi/knicks-could-see-multiple-benefits-draymond-green-bought-out-01mb1ynas8cy",
+        "render_mode": "article_preview"
+      },
+      "image_checked_at": "2026-12-30T19:15:28.489Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
     {
       "id": "c76a62f52af39a8a6737",
       "type": "social",
@@ -1826,41 +1902,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "4278475bf24a2cd47136",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:zboiz63swilxlltwv3i6yyro/app.bsky.feed.post/3n5szebkns22m",
-      "author": "Posting and Toasting",
-      "handle": "postingandtoasting.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:zboiz63swilxlltwv3i6yyro/bafkreieyhtesn35kzprlelnytk23ujr5d3qlww2fjxif37yu2t6d4wiv2a",
-      "text": "Five takeaways from the Knicks’ win against the Nets",
-      "published_at": "2026-12-29T15:56:14.560Z",
-      "url": "https://bsky.app/profile/did:plc:zboiz63swilxlltwv3i6yyro/post/3n5szebkns22m",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zboiz63swilxlltwv3i6yyro/bafkreihojtsdk5gvzeonynemizvzvmq6l3afvybarbh4nqb23dxmwc7seu",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:zboiz63swilxlltwv3i6yyro/post/3n5szebkns22m",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "4a21e19ced0fb3a57ce3",
       "type": "social",
       "source": "Bluesky",
@@ -2718,41 +2759,6 @@
       "image_checked_at": "2026-12-30T04:00:56.130Z"
     },
     {
-      "id": "7f9881e9a4d0e8c0e0f0",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_courtside_knicks",
-      "source_feed": "Bluesky · Courtside Knicks",
-      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n5p5qxwuyx2t",
-      "author": "Courtside Knicks",
-      "handle": "courtsideknicks.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
-      "text": "Knicks snap a four-game skid with a 115-106 win over the Nets, earning their 16th straight victory against Brooklyn behind 27 points each from Jalen Brunson and Mikal Bridges. via Newsday",
-      "published_at": "2026-12-28T03:04:16.496Z",
-      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5p5qxwuyx2t",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreievdlqlkdgr7a7plprjdpyyz5kdvlwqjxqvwz22d2ideq2gnz6kvi",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5p5qxwuyx2t",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "e557ecb420e257e98ef4",
       "type": "article",
       "source": "Hoops Rumors",
@@ -2922,9 +2928,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/how-every-ex-knick-from-title-squad-performing-current-team-01mat61thy2k",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-30T19:00:57.506Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-30T19:00:57.506Z"
     },
     {
       "id": "44fcc5563b6e221f67c9",
@@ -3476,29 +3482,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "eb81f33f009c034555ab",
-      "type": "article",
-      "source": "Sports Illustrated",
-      "source_key": "sports_illustrated_knicks",
-      "title": "Josh Hart Might Be Beyond the Point of No Return With Knicks",
-      "summary": "It might be time to swallow a bitter pill when it comes to Josh Hart's future with the Knicks.",
-      "author": "Max Wildstein",
-      "published_at": "2026-12-25T01:00:01.000Z",
-      "url": "https://www.si.com/nba/knicks/onsi/josh-hart-might-beyond-point-no-return-knicks-01mammt69jye",
-      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_1164,y_371,w_3516,h_1977/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01mamn75j22tnb7k3exc.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://www.si.com/nba/knicks/onsi/josh-hart-might-beyond-point-no-return-knicks-01mammt69jye",
-        "render_mode": "article_preview"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-30T18:45:50.598Z"
     },
     {
       "id": "430f2d354d5b5cf9bed4",
