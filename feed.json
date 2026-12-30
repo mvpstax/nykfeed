@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-30T08:16:07.261Z",
+  "generated_at": "2026-12-30T08:30:24.298Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 3193,
+    "refresh_duration_ms": 3051,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,8 +28,9 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -93,25 +94,9 @@
     "images": {
       "available": 110,
       "missing": 10,
-      "article_pages_checked": 0
+      "article_pages_checked": 2
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-30T08:16:07.261Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -1596,27 +1581,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "a40a3e21bb913553fb62",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Year of the KAT",
-      "summary": "Let’s start to wrap up 2026 with an ode to New York’s top guy.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-29T10:02:00.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/year-of-the-kat",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!7bHR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fba572835-b85d-4fa2-967a-679b743ebbe4_1294x1060.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/year-of-the-kat"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "37dd3372cb4789539f54",
       "type": "social",
       "source": "Bluesky",
@@ -2406,27 +2370,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "4f7fd6ea462bc7a2392e",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Chicken Soup",
-      "summary": "The Knicks go their 16th consecutive win over the Nets, but it gave us more to chew on than many of the previous 15.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-28T10:00:36.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/chicken-soup",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!XVNp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2137374991263883265.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/chicken-soup"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "9930b7412d76f5ccc551",
       "type": "social",
       "source": "Bluesky",
@@ -2855,27 +2798,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-29T12:15:26.666Z"
-    },
-    {
-      "id": "c76d9ca8d59840b9ec69",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Now or Never?",
-      "summary": "The Spurs loss was a fitting coda on an uneven first 10 weeks. The next six will determine just how different the team looks for the remainder of their title defense.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-27T10:01:52.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/now-or-never",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!2HTe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa2ebb690-0bba-4662-a0cb-79d5ddf5cabd_1518x1098.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/now-or-never"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "0fec161a3e98d97daf2c",
@@ -3364,27 +3286,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "23ff987bdd8a9753c461",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "BREAKING: KAT Extends",
-      "summary": "A mini-Christmas Eve newsletter to process the big news.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-25T04:33:41.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/breaking-kat-extends",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!p-zA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHaV3wCTWkAAgMqO.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/breaking-kat-extends"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "65889ee08adf1e4b02b0",
       "type": "article",
       "source": "Hoops Rumors",
@@ -3496,6 +3397,93 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-30T05:00:28.722Z"
+    },
+    {
+      "id": "430f2d354d5b5cf9bed4",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Knicks Notes: Slump, Reserves, Towns, Bridges",
+      "summary": "The Knicks suffered one of their worst losses of the season on Wednesday to fall to .500. New York was defeated at home by a score of 127-114 to a Jazz team that entered the game with a 7-23 record. The loss was the Knicks’ third in a row and the 13-point margin in the […]",
+      "author": "Luke Adams",
+      "published_at": "2026-12-24T19:32:37.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-slump-reserves-towns-bridges.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/10/Josh-Hart-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-slump-reserves-towns-bridges.html"
+      },
+      "image_checked_at": "2026-12-30T08:30:24.230Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
+      "id": "0bdd62628cc1375ab445",
+      "type": "article",
+      "source": "Sports Illustrated",
+      "source_key": "sports_illustrated_knicks",
+      "title": "0 Winners and 3 Losers From Knicks Loss vs. Jazz",
+      "summary": "In a season that's given way to free fall, the Knicks hit a new low after losing at home to the lowly Jazz",
+      "author": "Matthew Miranda",
+      "published_at": "2026-12-24T16:45:24.000Z",
+      "url": "https://www.si.com/nba/knicks/onsi/0-winners-3-losers-from-knicks-loss-vs-jazz-01mamb813p2e",
+      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_7651,h_4303/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01mambaf1n0mbmjjjx8d.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://www.si.com/nba/knicks/onsi/0-winners-3-losers-from-knicks-loss-vs-jazz-01mamb813p2e",
+        "render_mode": "article_preview"
+      },
+      "image_checked_at": "2026-12-30T08:30:24.231Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
+      "id": "4c6bd9a353f1112f3ad8",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "Vincent Goodwill: 'The vibes have been bad' for Knicks",
+      "summary": "Vincent Goodwill: 'The vibes have been bad' for Knicks",
+      "author": null,
+      "published_at": "2026-12-24T16:25:41.000Z",
+      "url": "https://www.espn.com/video/clip/_/id/50873371/vibes-bad-knicks",
+      "image_url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/ss_20261224_100710537_3805461/ss_20261224_100710537_3805461.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.espn.com/video/clip/_/id/50873371/vibes-bad-knicks"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "387c88248f73ceb70287",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "Josh Hart calls for Knicks to reflect as New York falls to .500",
+      "summary": "The Knicks are 15-15 and at square one in myriad ways ahead of a rematch with the league-leading Spurs on Christmas Day.",
+      "author": "Vincent Goodwill",
+      "published_at": "2026-12-24T16:24:02.000Z",
+      "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500",
+      "image_url": "https://a.espncdn.com/photo/2026/1224/r1763870_2_600x400_3-2.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     }
   ],
   "clusters": [
