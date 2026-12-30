@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-30T14:01:20.887Z",
+  "generated_at": "2026-12-30T14:15:26.301Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 27964,
+    "refresh_duration_ms": 8535,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 2
+        "items": 1
       },
       {
         "source_key": "cbs_sports_nba",
@@ -59,9 +59,8 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": false,
-        "items": 0,
-        "error": "This operation was aborted"
+        "ok": true,
+        "items": 1
       },
       {
         "source_key": "official_knicks_articles",
@@ -95,28 +94,47 @@
     "images": {
       "available": 110,
       "missing": 10,
-      "article_pages_checked": 0
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-30T14:01:20.887Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "7f6368e9e487527bb099",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_courtside_knicks",
+      "source_feed": "Bluesky · Courtside Knicks",
+      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n5vdppwryj22",
+      "author": "Courtside Knicks",
+      "handle": "courtsideknicks.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
+      "text": "Yves Missi is not the trade answer for the Knicks. He lost his starting job in New Orleans and shoots 44.9% from the field. via Sports Illustrated",
+      "published_at": "2026-12-30T14:06:55.431Z",
+      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5vdppwryj22",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreih4cbehg43y2dtx3ftq2ovwlck6hkkhkfuxxz2k32lmhrcbflwgj4",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5vdppwryj22",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "0ff2445c5ab949de3f0d",
       "type": "social",
@@ -353,27 +371,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n5u3pdrsro2r",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "7a0bb280247859a8d31f",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Knicks see striking shooting slide rooted in slower pace",
-      "summary": "The Knicks were among the better shooting teams in the NBA last season en route to their first NBA title in 53 years, finishing 11th in the league in field...",
-      "author": null,
-      "published_at": "2026-12-30T02:10:08.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-see-striking-shooting-slide-021008791.html",
-      "image_url": "https://media.zenfs.com/en/ny_post_sports_articles_389/bfd86511489815eea25d2d2d9deabefc.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/knicks-see-striking-shooting-slide-021008791.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -2736,41 +2733,6 @@
       "image_checked_at": "2026-12-29T22:15:24.645Z"
     },
     {
-      "id": "06ae8e23dec8ce09e576",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_courtside_knicks",
-      "source_feed": "Bluesky · Courtside Knicks",
-      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n5ojrwcmqb2y",
-      "author": "Courtside Knicks",
-      "handle": "courtsideknicks.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
-      "text": "Landry Shamet is questionable for tonight's game against the Nets with a calf injury. He has missed the last four contests. via Yahoo Sports",
-      "published_at": "2026-12-27T21:06:53.483Z",
-      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5ojrwcmqb2y",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib3bvyswylxh7qtit6quv3invexwfoca5xkcxw6f4ce5krhjwp5vm",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5ojrwcmqb2y",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "a377d72ac51cc3869945",
       "type": "article",
       "source": "Sports Illustrated",
@@ -3499,6 +3461,28 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
+    },
+    {
+      "id": "756dd75618efb547b71a",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Injury Notes: Brooks, Peat, Brunson, Morant, Wolves, More",
+      "summary": "Suns forwards Dillon Brooks (left knee tendon strain) and Koa Peat (left ankle bone edema) remain sidelined on Wednesday and neither player is especially close to returning to action, according to head coach Jordan Ott. As Kellan Olson of ArizonaSports.com tweets, Ott described Brooks and Peat as being on week-to-week (rather than day-to-day) timelines as […]",
+      "author": "Luke Adams",
+      "published_at": "2026-12-24T00:51:23.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-brooks-peat-brunson-morant-wolves-more.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/05/Dillon-Brooks1-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/injury-notes-brooks-peat-brunson-morant-wolves-more.html"
+      },
+      "image_checked_at": "2026-12-30T14:15:26.180Z",
+      "image_source": "og:image",
+      "image_status": "available"
     }
   ],
   "clusters": [
