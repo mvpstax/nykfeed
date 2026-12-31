@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-31T05:45:44.519Z",
+  "generated_at": "2026-12-31T06:00:51.189Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 114,
+    "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 4102,
+    "refresh_duration_ms": 29729,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,14 +28,14 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
-        "ok": false,
-        "items": 0,
-        "error": "fetch failed"
+        "ok": true,
+        "items": 15
       },
       {
         "source_key": "realgm",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,14 +93,70 @@
       }
     ],
     "images": {
-      "available": 98,
-      "missing": 16,
-      "article_pages_checked": 0
+      "available": 105,
+      "missing": 15,
+      "article_pages_checked": 12
     },
     "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "59b52ecb88ead606e500",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "Knicks rally past Jazz for 115-111 victory; Brown ejected in third",
+      "summary": "— Karl-Anthony Towns had 20 points, 14 rebounds, and eight assists to help the New York Knicks rally for a 115-111 victory over the Utah Jazz on Wednesday night.",
+      "author": null,
+      "published_at": "2026-12-31T05:53:32.000Z",
+      "url": "http://www.espn.com/nba/recap?gameId=401910224",
+      "image_url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910224.png?templateId=espn.applewatch.awayhome.1",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "http://www.espn.com/nba/recap?gameId=401910224"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "3ba9c24be740a246e782",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:vrahtax2rt4snds5r4bk53d4/app.bsky.feed.post/3n5wy6iegic2i",
+      "author": "🏆KonaBrunson🏆",
+      "handle": "konabrunson.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:vrahtax2rt4snds5r4bk53d4/bafkreifxmn34rxudffcgwa6nlbv5l6cgy3r32ld3olwyyto44msxcya2yy",
+      "text": "Two games in a row for my Knicks.",
+      "published_at": "2026-12-31T05:45:45.582Z",
+      "url": "https://bsky.app/profile/did:plc:vrahtax2rt4snds5r4bk53d4/post/3n5wy6iegic2i",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vrahtax2rt4snds5r4bk53d4/bafkreief63ss5m6gp4kfpihdf2aycxijnx5vhryzrgr6pv7lxkt4qaazsa",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:vrahtax2rt4snds5r4bk53d4/post/3n5wy6iegic2i",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "0656663e3b1dc2ab0f58",
       "type": "social",
@@ -121,8 +178,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 0,
-        "reposts": 1,
-        "likes": 2
+        "reposts": 2,
+        "likes": 4
       },
       "team": "NYK",
       "presentation": {
@@ -247,27 +304,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "59b52ecb88ead606e500",
-      "type": "article",
-      "source": "ESPN",
-      "source_key": "espn",
-      "title": "Knicks rally past Jazz for 115-111 victory; Brown ejected in third",
-      "summary": "— Karl-Anthony Towns had 20 points, 14 rebounds, and eight assists to help the New York Knicks rally for a 115-111 victory over the Utah Jazz on Wednesday night.",
-      "author": null,
-      "published_at": "2026-12-31T05:14:36.000Z",
-      "url": "http://www.espn.com/nba/recap?gameId=401910224",
-      "image_url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910224.png?templateId=espn.applewatch.awayhome.1",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "http://www.espn.com/nba/recap?gameId=401910224"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "afb509dc1f519ce8ce4c",
       "type": "social",
       "source": "Bluesky",
@@ -359,7 +395,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 4
+        "likes": 5
       },
       "team": "NYK",
       "presentation": {
@@ -376,8 +412,8 @@
       "type": "article",
       "source": "Yahoo Sports",
       "source_key": "yahoo_sports_nba",
-      "title": "Knicks head coach Mike Brown ejected, held back after blown 20-Point lead in win over Jazz",
-      "summary": "New York Knicks head coach Mike Brown drew his first ejection with the franchise on Wednesday after charging toward an official following a collapsed 20-point lead against the Utah Jazz, before ultimately winning 115-111.",
+      "title": "Knicks head coach Mike Brown ejected, held back after blown 20-point lead in win over Jazz",
+      "summary": "Mike Brown had never been ejected with the Knicks before.",
       "author": "Gabriel Jackson",
       "published_at": "2026-12-31T04:58:19.000Z",
       "url": "https://sports.yahoo.com/nba/breaking-news/article/knicks-head-coach-mike-brown-ejected-held-back-after-blown-20-point-lead-in-win-over-jazz-045819365.html",
@@ -483,7 +519,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 2,
-        "likes": 10
+        "likes": 12
       },
       "team": "NYK",
       "presentation": {
@@ -517,7 +553,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 4
+        "likes": 5
       },
       "team": "NYK",
       "presentation": {
@@ -551,7 +587,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 9
+        "likes": 11
       },
       "team": "NYK",
       "presentation": {
@@ -906,40 +942,6 @@
       "image_status": "not_provided"
     },
     {
-      "id": "d632620c322bd149b972",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:omoh4bmyqkhij7chmanfwgtx/app.bsky.feed.post/3n5wudq6sdk25",
-      "author": "Mattie Moss's Glasses",
-      "handle": "yolandasolomon.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:omoh4bmyqkhij7chmanfwgtx/bafkreicohzv5oplxomoqqtby4mty3yrpigvi7iezkwc723hypa4v6uokty",
-      "text": "WHERE HAS THIS JAMES WISEMAN BEEN ALL SEASON\n#KNICKS",
-      "published_at": "2026-12-31T04:37:06.591Z",
-      "url": "https://bsky.app/profile/did:plc:omoh4bmyqkhij7chmanfwgtx/post/3n5wudq6sdk25",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 1,
-        "likes": 5
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:omoh4bmyqkhij7chmanfwgtx/post/3n5wudq6sdk25",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
       "id": "f42ab59db80af8b30493",
       "type": "article",
       "source": "Yahoo Sports",
@@ -1029,6 +1031,28 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
+    },
+    {
+      "id": "6a175bec8bead7703376",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Atlantic Notes: McBride, Clarkson, Raptors, Bona",
+      "summary": "The Knicks have been struggling to maintain their depth amidst injuries to several rotation players, including backup guard Miles McBride, who has missed the past eight games heading into New York’s matchup with the Jazz on Wednesday. McBride has been trying to come back from lingering discomfort due to the sports hernia that caused him […]",
+      "author": "Eli Cohen",
+      "published_at": "2026-12-31T03:04:05.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-mcbride-raptors-trade-plans-clarkson-bona.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/12/Miles-McBride-Knicks-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-mcbride-raptors-trade-plans-clarkson-bona.html"
+      },
+      "image_checked_at": "2026-12-31T06:00:50.812Z",
+      "image_source": "og:image",
+      "image_status": "available"
     },
     {
       "id": "085113ed649658df2e94",
@@ -1624,27 +1648,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "5b73e2bcd41d9e35b1a5",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Wednesday Subscriber Chat",
-      "summary": "Plus the Knicks begin their west coast swing.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-30T13:29:38.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/wednesday-subscriber-chat",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/wednesday-subscriber-chat"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "1682ec8f5e4d219080f7",
       "type": "article",
       "source": "Sports Illustrated",
@@ -1943,6 +1946,50 @@
       "image_source": "source_feed"
     },
     {
+      "id": "af2432b0f1e89597349f",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "More On AD Blockbuster: Green, Reactions, Grades",
+      "summary": "Speaking to reporters after Golden State’s win over Minnesota on Sunday night, veteran forward Draymond Green vowed to “fix” what he described as his “awful” play so far this season, writes Anthony Slater of ESPN. But that won’t happen with the Warriors. Less than 48 hours after Green made those comments, they reached an agreement […]",
+      "author": "Luke Adams",
+      "published_at": "2026-12-29T22:00:07.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/more-on-ad-blockbuster-green-reactions-grades.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/11/Draymond-Green-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/more-on-ad-blockbuster-green-reactions-grades.html"
+      },
+      "image_checked_at": "2026-12-31T06:00:50.813Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
+      "id": "85dd4f04f325e82b67b3",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Knicks Notes: Trade Talks, Bridges, Shamet, Clarkson",
+      "summary": "Following up on reports indicating the Knicks have been willing to discuss just about anyone on their roster besides Jalen Brunson and Karl-Anthony Towns, ESPN’s Brian Windhorst said during a Hoop Collective segment (YouTube link) that he has “definitely heard that the Knicks were on the phone” as of late, adding that president of basketball […]",
+      "author": "Luke Adams",
+      "published_at": "2026-12-29T21:18:34.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-trade-talks-bridges-shamet-clarkson.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/10/Mikal-Bridges-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-trade-talks-bridges-shamet-clarkson.html"
+      },
+      "image_checked_at": "2026-12-31T06:00:50.814Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
       "id": "1427a0ddd069c92c1753",
       "type": "social",
       "source": "Bluesky",
@@ -2162,6 +2209,28 @@
       "image_source": "source_feed"
     },
     {
+      "id": "c768c3e5027810c0f0a9",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "And-Ones: MVP Race, All-Stars, Davis, Deadline Needs",
+      "summary": "Through the first two-plus months of the 2026/27 season, it looks increasingly likely that the battle for the NBA’s Most Valuable Player award will come down to Spurs big man Victor Wembanyama vs. Lakers guard Luka Doncic, writes Vincent Goodwill of ESPN. One Western Conference general manager described it as a “two-man race,” and most […]",
+      "author": "Luke Adams",
+      "published_at": "2026-12-29T17:19:18.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/and-ones-mvp-race-all-stars-davis-deadline-needs.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/11/Victor-Wembanyama-1-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/and-ones-mvp-race-all-stars-davis-deadline-needs.html"
+      },
+      "image_checked_at": "2026-12-31T06:00:50.957Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
       "id": "c3f55b9c616d35fbb92b",
       "type": "social",
       "source": "Bluesky",
@@ -2341,27 +2410,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.espn.com/nba/story/_/id/50859868/knicks-biggest-questions-roster-trades"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "a40a3e21bb913553fb62",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Year of the KAT",
-      "summary": "Let’s start to wrap up 2026 with an ode to New York’s top guy.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-29T10:02:00.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/year-of-the-kat",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!7bHR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fba572835-b85d-4fa2-967a-679b743ebbe4_1294x1060.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/year-of-the-kat"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -2621,6 +2669,27 @@
       "image_source": "source_feed"
     },
     {
+      "id": "5d6557e0975c0fe9e1fc",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Nuggets Waive DeMar DeRozan",
+      "summary": "3:59 pm: DeRozan has been released, the Nuggets confirmed in a press release. 1:29 pm: The Nuggets plan to waive DeMar DeRozan, team and league sources tell Sam Amick of The Athletic. Amick refers to the move as a mutual decision. Multiple reporters, including Shams Charania of ESPN (Twitter link) and Bennett Durando of The […]",
+      "author": "Rory Maher",
+      "published_at": "2026-12-28T21:59:49.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/nuggets-to-waive-demar-derozan.html",
+      "image_url": "https://www.hoopsrumors.com/files/2026/12/DeMar-DeRozan-vert-200x300.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/nuggets-to-waive-demar-derozan.html"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
       "id": "18a1844814441f763b10",
       "type": "article",
       "source": "Sports Illustrated",
@@ -2709,27 +2778,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "4f7fd6ea462bc7a2392e",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Chicken Soup",
-      "summary": "The Knicks go their 16th consecutive win over the Nets, but it gave us more to chew on than many of the previous 15.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-28T10:00:36.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/chicken-soup",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!XVNp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2137374991263883265.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/chicken-soup"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "43d570c113096de9c294",
       "type": "article",
       "source": "Sports Illustrated",
@@ -2751,6 +2799,28 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-31T04:15:27.001Z"
+    },
+    {
+      "id": "e557ecb420e257e98ef4",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Atlantic Notes: Hart, James, Embiid, Mazzulla, Wolf",
+      "summary": "After Karl-Anthony Towns signed a four-year extension to remain with the Knicks, all eyes are on to Josh Hart, whose contract status for next season remains uncertain. Hart knows that the questions he’s facing go beyond whether he’ll receive an extension and for how much, according to ESPN’s Vincent Goodwill. “I could get extended tomorrow, […]",
+      "author": "Eli Cohen",
+      "published_at": "2026-12-28T02:00:55.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-hart-james-embiid-mazzulla-wolf.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/10/Josh-Hart-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-hart-james-embiid-mazzulla-wolf.html"
+      },
+      "image_checked_at": "2026-12-31T06:00:50.960Z",
+      "image_source": "og:image",
+      "image_status": "available"
     },
     {
       "id": "b2d8f5c66e881f486d25",
@@ -2814,6 +2884,28 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
+    },
+    {
+      "id": "38e468e471a73713649a",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Atlantic Notes: Murphy, Brown, Shamet, Knicks, LeBron",
+      "summary": "Trey Murphy III had his best game as a member of the Nets on Saturday against New Orleans, the team that traded him to Brooklyn a couple weeks ago, writes Brian Lewis of The New York Post. The 26-year-old forward finished with 27 points (on 8-of-12 shooting), five rebounds, three assists, two blocks and one […]",
+      "author": "Rory Maher",
+      "published_at": "2026-12-27T21:59:25.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-murphy-brown-shamet-knicks-lebron.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/12/Trey-Murphy-III-3-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-murphy-brown-shamet-knicks-lebron.html"
+      },
+      "image_checked_at": "2026-12-31T06:00:50.985Z",
+      "image_source": "og:image",
+      "image_status": "available"
     },
     {
       "id": "a377d72ac51cc3869945",
@@ -2885,27 +2977,6 @@
       "image_checked_at": "2026-12-30T12:15:47.344Z"
     },
     {
-      "id": "c76d9ca8d59840b9ec69",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Now or Never?",
-      "summary": "The Spurs loss was a fitting coda on an uneven first 10 weeks. The next six will determine just how different the team looks for the remainder of their title defense.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-27T10:01:52.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/now-or-never",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!2HTe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa2ebb690-0bba-4662-a0cb-79d5ddf5cabd_1518x1098.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/now-or-never"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "0fec161a3e98d97daf2c",
       "type": "article",
       "source": "Sports Illustrated",
@@ -2927,6 +2998,28 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-31T01:30:32.400Z"
+    },
+    {
+      "id": "536522e1c639eb3cb21b",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Eastern Notes: Towns, Shamet, Vukcevic, Nelson",
+      "summary": "The Knicks put out a press release on Saturday confirming they signed Karl-Anthony Towns to a lucrative long-term extension. “Since arriving in New York, Karl has exceeded our expectations in every way – both on and off the court. He has showcased his extraordinary talent on the biggest stage, embraced every challenge, and consistently made […]",
+      "author": "Rory Maher",
+      "published_at": "2026-12-26T22:07:19.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/eastern-notes-towns-shamet-vukcevic-nelson.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/12/Karl-Anthony-Towns-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/eastern-notes-towns-shamet-vukcevic-nelson.html"
+      },
+      "image_checked_at": "2026-12-31T06:00:51.037Z",
+      "image_source": "og:image",
+      "image_status": "available"
     },
     {
       "id": "29084ba9392427f2a212",
@@ -2997,6 +3090,50 @@
       "image_checked_at": "2026-12-30T15:16:00.336Z"
     },
     {
+      "id": "c68ee9b1d4b062a52a6b",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Atlantic Notes: Celtics, Brown, Anunoby, Bridges, Saraf",
+      "summary": "The Celtics extended their winning streak to 11 games with a 131-85 romp past the Heat on Christmas Day. Guard Derrick White said everyone on the roster has contributed to the surge, according to Adam Himmelsbach of the Boston Globe. “It’s been different guys, different units, different groups that have kind of stepped up and […]",
+      "author": "Dana Gauruder",
+      "published_at": "2026-12-26T14:40:22.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-celtics-win-streak-brown-anunoby-bridges-saraf.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/12/Jayson-Tatum2-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-celtics-win-streak-brown-anunoby-bridges-saraf.html"
+      },
+      "image_checked_at": "2026-12-31T06:00:51.042Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
+      "id": "04b4ee3c468dcfa1e30b",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Karl-Anthony Towns, Knicks Finalize Four-Year Extension",
+      "summary": "December 25: Towns’ extension is official, according to the NBA.com transaction log. December 24: Star center Karl-Anthony Towns has agreed to a four-year, $220MM extension with the Knicks, agent Jessica Holtz tells ESPN’s Shams Charania (Twitter link). The final season (2030/31) of Towns’ extension will be a player option, a league source tells Ian Begley […]",
+      "author": "Rory Maher",
+      "published_at": "2026-12-26T03:00:51.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/karl-anthony-towns-knicks-agree-to-four-year-extension.html",
+      "image_url": "https://www.hoopsrumors.com/files/2026/12/Karl-Anthony-Towns-vert-200x300.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/karl-anthony-towns-knicks-agree-to-four-year-extension.html"
+      },
+      "image_status": "available",
+      "image_source": "source_feed",
+      "cluster_id": "cluster_697f7b0f27a1"
+    },
+    {
       "id": "104533a95c9a94be75b3",
       "type": "article",
       "source": "Sports Illustrated",
@@ -3019,6 +3156,28 @@
       "image_source": "og:image",
       "image_checked_at": "2026-12-31T03:00:29.711Z",
       "cluster_id": "cluster_697f7b0f27a1"
+    },
+    {
+      "id": "2ef6ceb24104d38f86aa",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Knicks Notes: Bench Needs, Starting Lineup, Shamet, Towns",
+      "summary": "Although both descriptions are true, the Knicks have been looking much more like a losing team recently than the defending champions, writes Stefan Bondy of The New York Post. The Knicks fell a game below .500 at 15-16 with Friday’s loss to San Antonio, leading Bondy to declare that the championship honeymoon is over and […]",
+      "author": "Arthur Hill",
+      "published_at": "2026-12-26T01:01:20.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-bench-needs-starting-lineup-shamet-towns.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2025/11/Landry-Shamet-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-bench-needs-starting-lineup-shamet-towns.html"
+      },
+      "image_checked_at": "2026-12-31T06:00:51.063Z",
+      "image_source": "og:image",
+      "image_status": "available"
     },
     {
       "id": "5c8fa2ec7490161f4e3e",
@@ -3084,6 +3243,28 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
+    },
+    {
+      "id": "03bccd2fd4eceaddf600",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "And-Ones: Hezonja, Diallo, Awards, Lakers’ TV Deal, More",
+      "summary": "After coming to the NBA during the offseason, former EuroLeague stars Mario Hezonja and Alpha Diallo aren’t currently playing significant roles for the Cavaliers and Nuggets, respectively. Hezonja has logged just three total minutes in Cleveland’s past seven games, with six DNP-CDs during that stretch, while Diallo has played 75 minutes all season in 11 appearances […]",
+      "author": "Luke Adams",
+      "published_at": "2026-12-25T19:13:03.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/and-ones-hezonja-diallo-awards-lakers-tv-deal-more.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/10/Mario-Hezonja-Cavaliers-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/and-ones-hezonja-diallo-awards-lakers-tv-deal-more.html"
+      },
+      "image_checked_at": "2026-12-31T06:00:51.089Z",
+      "image_source": "og:image",
+      "image_status": "available"
     },
     {
       "id": "e657fd3b5a0d912cdc7a",
@@ -3173,6 +3354,28 @@
       "image_source": "source_feed"
     },
     {
+      "id": "a070a69af524a9bbc2b5",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Knicks Notes: Towns, Trade Talk, Brown, Clarkson",
+      "summary": "The surprising four-year extension for Karl-Anthony Towns gives the struggling Knicks a lift and they’ll need it today against a Spurs team bent on revenge over New York’s NBA Finals dominance in June, Howard Kussoy of the New York Post writes. The Spurs are visiting Madison Square Garden for the first time since their 29-point collapse […]",
+      "author": "Dana Gauruder",
+      "published_at": "2026-12-25T15:32:00.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-towns-trade-talk-brown-clarkson.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/11/Karl-Anthony-Towns-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-towns-trade-talk-brown-clarkson.html"
+      },
+      "image_checked_at": "2026-12-31T06:00:51.115Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
       "id": "4ea423c0cb5df9b89b44",
       "type": "article",
       "source": "ESPN",
@@ -3217,25 +3420,26 @@
       "image_checked_at": "2026-12-31T02:45:24.710Z"
     },
     {
-      "id": "23ff987bdd8a9753c461",
+      "id": "65889ee08adf1e4b02b0",
       "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "BREAKING: KAT Extends",
-      "summary": "A mini-Christmas Eve newsletter to process the big news.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-25T04:33:41.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/breaking-kat-extends",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!p-zA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHaV3wCTWkAAgMqO.jpg",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Injury Notes: Doncic, Curry, Nuggets, Knicks, Caruso, Kuminga",
+      "summary": "Lakers star Luka Doncic has been ruled out of Friday’s Christmas Day game against Philadelphia, per Dave McMenamin of ESPN. The Slovenian guard is dealing with a right quad contusion, an injury he sustained in the third quarter of Wednesday’s loss to Denver. Sources tell McMenamin that Doncic received treatment and iced his right leg […]",
+      "author": "Rory Maher",
+      "published_at": "2026-12-25T04:11:44.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-curry-nuggets-knicks-caruso-kuminga.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/10/Luka-Doncic-900x600.jpg",
       "team": "NYK",
       "presentation": {
         "open_mode": "drawer",
         "embed_attempt": true,
         "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/breaking-kat-extends"
+        "url": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-curry-nuggets-knicks-caruso-kuminga.html"
       },
-      "image_status": "available",
-      "image_source": "source_feed"
+      "image_checked_at": "2026-12-31T06:00:51.142Z",
+      "image_source": "og:image",
+      "image_status": "available"
     },
     {
       "id": "346ab9f3ad26c4aa9fd9",
@@ -3257,69 +3461,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "4c6bd9a353f1112f3ad8",
-      "type": "article",
-      "source": "ESPN",
-      "source_key": "espn",
-      "title": "Vincent Goodwill: 'The vibes have been bad' for Knicks",
-      "summary": "Vincent Goodwill: 'The vibes have been bad' for Knicks",
-      "author": null,
-      "published_at": "2026-12-24T16:25:41.000Z",
-      "url": "https://www.espn.com/video/clip/_/id/50873371/vibes-bad-knicks",
-      "image_url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/ss_20261224_100710537_3805461/ss_20261224_100710537_3805461.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.espn.com/video/clip/_/id/50873371/vibes-bad-knicks"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "387c88248f73ceb70287",
-      "type": "article",
-      "source": "ESPN",
-      "source_key": "espn",
-      "title": "Josh Hart calls for Knicks to reflect as New York falls to .500",
-      "summary": "The Knicks are 15-15 and at square one in myriad ways ahead of a rematch with the league-leading Spurs on Christmas Day.",
-      "author": "Vincent Goodwill",
-      "published_at": "2026-12-24T16:24:02.000Z",
-      "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500",
-      "image_url": "https://a.espncdn.com/photo/2026/1224/r1763870_2_600x400_3-2.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "00ff979d8810e165baaf",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Holiday Blues",
-      "summary": "The Knicks reached a new rock bottom. How long until they reach a new one is anyone’s guess.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-24T10:01:55.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/holiday-blues",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!-lnn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2135919390201688064.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/holiday-blues"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     }
   ],
   "clusters": [
@@ -3328,10 +3469,11 @@
       "lead_item_id": "50c342a779f7b5e4808b",
       "item_ids": [
         "50c342a779f7b5e4808b",
+        "04b4ee3c468dcfa1e30b",
         "104533a95c9a94be75b3",
         "e657fd3b5a0d912cdc7a"
       ],
-      "source_count": 3,
+      "source_count": 4,
       "updated_at": "2026-12-26T18:26:48.000Z",
       "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
       "event_type": "extension",
