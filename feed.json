@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-31T06:01:19.904Z",
+  "generated_at": "2026-12-31T06:15:23.952Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 29729,
+    "refresh_duration_ms": 4394,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -59,9 +59,8 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": false,
-        "items": 0,
-        "error": "This operation was aborted"
+        "ok": true,
+        "items": 1
       },
       {
         "source_key": "official_knicks_articles",
@@ -95,29 +94,33 @@
     "images": {
       "available": 105,
       "missing": 15,
-      "article_pages_checked": 12
+      "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-31T06:01:19.904Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": false,
-        "error": "HTTP 503"
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "08e349c0c65ed752e5ff",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "Knicks coach Mike Brown ejected, felt 'disrespected' after ref turned his back",
+      "summary": "Knicks coach Mike Brown was ejected with 6:55 left in the third quarter of New York's 115-111 victory over the Jazz on Wednesday night after arguing a non-call.",
+      "author": null,
+      "published_at": "2026-12-31T06:14:16.000Z",
+      "url": "https://www.espn.com/nba/story/_/id/50927438/knicks-coach-mike-brown-felt-disrespected-ejection-victory-jazz",
+      "image_url": "https://a.espncdn.com/photo/2026/1231/r1765974_600x400_3-2.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.espn.com/nba/story/_/id/50927438/knicks-coach-mike-brown-felt-disrespected-ejection-victory-jazz"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "59b52ecb88ead606e500",
       "type": "article",
@@ -161,7 +164,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 1
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -843,7 +846,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 0,
-        "likes": 6
+        "likes": 7
       },
       "team": "NYK",
       "presentation": {
@@ -1067,9 +1070,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-mcbride-raptors-trade-plans-clarkson-bona.html"
       },
-      "image_checked_at": "2026-12-31T06:00:50.812Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-31T06:00:50.812Z"
     },
     {
       "id": "085113ed649658df2e94",
@@ -1980,9 +1983,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/more-on-ad-blockbuster-green-reactions-grades.html"
       },
-      "image_checked_at": "2026-12-31T06:00:50.813Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-31T06:00:50.813Z"
     },
     {
       "id": "85dd4f04f325e82b67b3",
@@ -2002,9 +2005,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-trade-talks-bridges-shamet-clarkson.html"
       },
-      "image_checked_at": "2026-12-31T06:00:50.814Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-31T06:00:50.814Z"
     },
     {
       "id": "1427a0ddd069c92c1753",
@@ -2243,9 +2246,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/and-ones-mvp-race-all-stars-davis-deadline-needs.html"
       },
-      "image_checked_at": "2026-12-31T06:00:50.957Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-31T06:00:50.957Z"
     },
     {
       "id": "c3f55b9c616d35fbb92b",
@@ -2835,9 +2838,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-hart-james-embiid-mazzulla-wolf.html"
       },
-      "image_checked_at": "2026-12-31T06:00:50.960Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-31T06:00:50.960Z"
     },
     {
       "id": "b2d8f5c66e881f486d25",
@@ -2920,9 +2923,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-murphy-brown-shamet-knicks-lebron.html"
       },
-      "image_checked_at": "2026-12-31T06:00:50.985Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-31T06:00:50.985Z"
     },
     {
       "id": "a377d72ac51cc3869945",
@@ -3034,9 +3037,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/eastern-notes-towns-shamet-vukcevic-nelson.html"
       },
-      "image_checked_at": "2026-12-31T06:00:51.037Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-31T06:00:51.037Z"
     },
     {
       "id": "29084ba9392427f2a212",
@@ -3124,9 +3127,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-celtics-win-streak-brown-anunoby-bridges-saraf.html"
       },
-      "image_checked_at": "2026-12-31T06:00:51.042Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-31T06:00:51.042Z"
     },
     {
       "id": "04b4ee3c468dcfa1e30b",
@@ -3192,9 +3195,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-bench-needs-starting-lineup-shamet-towns.html"
       },
-      "image_checked_at": "2026-12-31T06:00:51.063Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-31T06:00:51.063Z"
     },
     {
       "id": "5c8fa2ec7490161f4e3e",
@@ -3279,9 +3282,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/and-ones-hezonja-diallo-awards-lakers-tv-deal-more.html"
       },
-      "image_checked_at": "2026-12-31T06:00:51.089Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-31T06:00:51.089Z"
     },
     {
       "id": "e657fd3b5a0d912cdc7a",
@@ -3388,9 +3391,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-towns-trade-talk-brown-clarkson.html"
       },
-      "image_checked_at": "2026-12-31T06:00:51.115Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-31T06:00:51.115Z"
     },
     {
       "id": "4ea423c0cb5df9b89b44",
@@ -3454,30 +3457,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-curry-nuggets-knicks-caruso-kuminga.html"
       },
-      "image_checked_at": "2026-12-31T06:00:51.142Z",
-      "image_source": "og:image",
-      "image_status": "available"
-    },
-    {
-      "id": "346ab9f3ad26c4aa9fd9",
-      "type": "article",
-      "source": "ESPN",
-      "source_key": "espn",
-      "title": "NBA on Christmas Day: Key storylines, bold predictions, fantasy stats and more",
-      "summary": "Here's everything you need to know about the five key NBA matchups on Christmas Day, starting with Spurs-Knicks and ending with Nuggets-Warriors.",
-      "author": "NBA Insiders",
-      "published_at": "2026-12-25T01:56:24.000Z",
-      "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
-      "image_url": "https://a.espncdn.com/photo/2026/1223/nba_christmas_day_preview_new_16x9_576x324.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats"
-      },
       "image_status": "available",
-      "image_source": "source_feed"
+      "image_source": "og:image",
+      "image_checked_at": "2026-12-31T06:00:51.142Z"
     }
   ],
   "clusters": [
