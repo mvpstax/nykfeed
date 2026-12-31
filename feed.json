@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-31T02:31:31.589Z",
+  "generated_at": "2026-12-31T02:45:25.286Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 27217,
+    "refresh_duration_ms": 6098,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,8 +28,9 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -58,9 +59,8 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": false,
-        "items": 0,
-        "error": "This operation was aborted"
+        "ok": true,
+        "items": 1
       },
       {
         "source_key": "official_knicks_articles",
@@ -71,7 +71,7 @@
       {
         "source_key": "bluesky_knicks_feed",
         "ok": true,
-        "items": 30
+        "items": 27
       },
       {
         "source_key": "bluesky_courtside_knicks",
@@ -92,30 +92,82 @@
       }
     ],
     "images": {
-      "available": 106,
-      "missing": 14,
-      "article_pages_checked": 1
+      "available": 104,
+      "missing": 16,
+      "article_pages_checked": 3
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-31T02:31:31.589Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "9cf1b75948735510815b",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:6y3zulpfknfey5qemwhc4frl/app.bsky.feed.post/3n5wnz5ppkk2s",
+      "author": "James L. Edwards III",
+      "handle": "jledwardsiii.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:6y3zulpfknfey5qemwhc4frl/bafkreifhtnxhta5dy2tekna4lqrvlxjwyim4e2fvat5bxdfhr7o5qqjmze",
+      "text": "END OF 1Q: Knicks 44, Jazz 29.\n\nThat was postseason-level jump shooting from New York. Every jumper damn near went in. Opened the game with 11 straight makes.\n\nOG Anunoby with 10 points, Josh Hart with 9.",
+      "published_at": "2026-12-31T02:43:49.226Z",
+      "url": "https://bsky.app/profile/did:plc:6y3zulpfknfey5qemwhc4frl/post/3n5wnz5ppkk2s",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:6y3zulpfknfey5qemwhc4frl/post/3n5wnz5ppkk2s",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
+    {
+      "id": "65163279f8ead41c6ce5",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:vq76kvbhxplwtmmbi5om6p3v/app.bsky.feed.post/3n5wncol76225",
+      "author": "Matt 🎙️🏀💙🧡",
+      "handle": "mattraytalk.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:vq76kvbhxplwtmmbi5om6p3v/bafkreifmzp37nn7mzdipc7c3aj2uqto7pzvgdqa4fpt47hzagx2rikdmom",
+      "text": "The Knicks shooting 84% 🔥",
+      "published_at": "2026-12-31T02:31:15.150Z",
+      "url": "https://bsky.app/profile/did:plc:vq76kvbhxplwtmmbi5om6p3v/post/3n5wncol76225",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:vq76kvbhxplwtmmbi5om6p3v/post/3n5wncol76225",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
     {
       "id": "15f37143d5239422c672",
       "type": "social",
@@ -172,7 +224,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -346,8 +398,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 0,
-        "reposts": 0,
-        "likes": 5
+        "reposts": 1,
+        "likes": 6
       },
       "team": "NYK",
       "presentation": {
@@ -380,8 +432,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 0,
-        "reposts": 0,
-        "likes": 1
+        "reposts": 1,
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -449,7 +501,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 7
+        "likes": 8
       },
       "team": "NYK",
       "presentation": {
@@ -1159,7 +1211,7 @@
       "engagement": {
         "replies": 3,
         "reposts": 0,
-        "likes": 12
+        "likes": 14
       },
       "team": "NYK",
       "presentation": {
@@ -1448,44 +1500,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "19214977839c6b4093b6",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:wcthfe6ptjk4im6m6k7ouh4k/app.bsky.feed.post/3n5vqtqgdst2p",
-      "author": "Knicks Film School",
-      "handle": "knickfilmskool.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:wcthfe6ptjk4im6m6k7ouh4k/bafkreiaua7de7rkwqcwzge56kmoxfdzuu47lfisptlzntxq3td4u4ek4ki",
-      "text": "\"Let's begin to start the process of not f**king around anymore, and I think for this team that process had to begin off-the-court before it could begin on the court.\"\n\n@JCMacriNBA on how the KAT extension could lead to the Knicks finally getting their act together.",
-      "published_at": "2026-12-30T18:01:48.977Z",
-      "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n5vqtqgdst2p",
-      "image_url": "https://video.bsky.app/watch/did%3Aplc%3Awcthfe6ptjk4im6m6k7ouh4k/bafkreia2jlihojerktw7pnjkbwudguq6i6whlrk27nro6kzo7i7wct4age/thumbnail.jpg",
-      "video_url": "https://video.bsky.app/watch/did%3Aplc%3Awcthfe6ptjk4im6m6k7ouh4k/bafkreia2jlihojerktw7pnjkbwudguq6i6whlrk27nro6kzo7i7wct4age/playlist.m3u8",
-      "video_type": "application/vnd.apple.mpegurl",
-      "video_poster_url": "https://video.bsky.app/watch/did%3Aplc%3Awcthfe6ptjk4im6m6k7ouh4k/bafkreia2jlihojerktw7pnjkbwudguq6i6whlrk27nro6kzo7i7wct4age/thumbnail.jpg",
-      "video_alt": null,
-      "video_aspect_ratio": {
-        "height": 1920,
-        "width": 1080
-      },
-      "engagement": {
-        "replies": 0,
-        "reposts": 1,
-        "likes": 5
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n5vqtqgdst2p",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "2021084ba86aceeaea5c",
       "type": "social",
       "source": "Bluesky",
@@ -1515,114 +1529,6 @@
         "embed_attempt": false,
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5vnqnsl7k2y",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "bff769f9635474e729f3",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:w4rbb3ujmqyqpowtyl7d7zii/app.bsky.feed.post/3n5vine56gk2p",
-      "author": "Knicks Numbers",
-      "handle": "knicksnumbers.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:w4rbb3ujmqyqpowtyl7d7zii/bafkreidkdfztt6s4fyhts6vzrp3oh2u726m2m7hfnihqp6aqs7n7hlhwtu",
-      "text": "Utah dropped 127 at MSG last week yet NYK opens at 77.1% to win tonight in Salt Lake City (116–107).\nWith Jusuf Nurkic OUT, here’s how Coach Mike Brown flips the 4 Factors & 3 Keys to Victory vs. the Jazz:\n🎥 Full Pregame Breakdown: youtu.be/G5f6HbtCNxQ\n#Knicks #knicksnumbers",
-      "published_at": "2026-12-30T15:35:04.857Z",
-      "url": "https://bsky.app/profile/did:plc:w4rbb3ujmqyqpowtyl7d7zii/post/3n5vine56gk2p",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:w4rbb3ujmqyqpowtyl7d7zii/bafkreife2sg5ool244lyi3v4mxweilkxgiisesdfhbewt7dfztjbnvslhu",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:w4rbb3ujmqyqpowtyl7d7zii/post/3n5vine56gk2p",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "79e236f7ecf1a41b329b",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:5snsqcpdjobpqhme4re2jse3/app.bsky.feed.post/3n5vihxdsy22v",
-      "author": "Strictly 4 My Navigators",
-      "handle": "lizzslockeroom.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5snsqcpdjobpqhme4re2jse3/bafkreih72kgdxkajr4o6etlqm4d25vnlwzlqnnlpz5pvop3ucbya7gx3hi",
-      "text": "My favorite sports moment of 2026.....This tip lives rent-free in my head... #KnicksSky",
-      "published_at": "2026-12-30T15:32:03.673Z",
-      "url": "https://bsky.app/profile/did:plc:5snsqcpdjobpqhme4re2jse3/post/3n5vihxdsy22v",
-      "image_url": "https://video.bsky.app/watch/did%3Aplc%3A5snsqcpdjobpqhme4re2jse3/bafkreiafkotwvicsd4jnx3rlhaw6shdzwcpaq3qxc7cjloggz6436sqyoy/thumbnail.jpg",
-      "video_url": "https://video.bsky.app/watch/did%3Aplc%3A5snsqcpdjobpqhme4re2jse3/bafkreiafkotwvicsd4jnx3rlhaw6shdzwcpaq3qxc7cjloggz6436sqyoy/playlist.m3u8",
-      "video_type": "application/vnd.apple.mpegurl",
-      "video_poster_url": "https://video.bsky.app/watch/did%3Aplc%3A5snsqcpdjobpqhme4re2jse3/bafkreiafkotwvicsd4jnx3rlhaw6shdzwcpaq3qxc7cjloggz6436sqyoy/thumbnail.jpg",
-      "video_alt": null,
-      "video_aspect_ratio": {
-        "height": 1080,
-        "width": 864
-      },
-      "engagement": {
-        "replies": 2,
-        "reposts": 7,
-        "likes": 24
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:5snsqcpdjobpqhme4re2jse3/post/3n5vihxdsy22v",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "7034979473b989ff9488",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:5snsqcpdjobpqhme4re2jse3/app.bsky.feed.post/3n5vidzlmks2v",
-      "author": "Strictly 4 My Navigators",
-      "handle": "lizzslockeroom.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5snsqcpdjobpqhme4re2jse3/bafkreih72kgdxkajr4o6etlqm4d25vnlwzlqnnlpz5pvop3ucbya7gx3hi",
-      "text": "What a year.... #KnicksSky",
-      "published_at": "2026-12-30T15:29:51.807Z",
-      "url": "https://bsky.app/profile/did:plc:5snsqcpdjobpqhme4re2jse3/post/3n5vidzlmks2v",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5snsqcpdjobpqhme4re2jse3/bafkreicsjfhrxtoxan77lqycbgd2kxyc3l7fknudbclatdujdgh3goftr4",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 1,
-        "likes": 10
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:5snsqcpdjobpqhme4re2jse3/post/3n5vidzlmks2v",
         "render_mode": "native_social_card"
       },
       "image_status": "available",
@@ -1664,41 +1570,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "0c8839e31a3f00d1c64c",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:wcthfe6ptjk4im6m6k7ouh4k/app.bsky.feed.post/3n5vgpdbga52p",
-      "author": "Knicks Film School",
-      "handle": "knickfilmskool.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:wcthfe6ptjk4im6m6k7ouh4k/bafkreiaua7de7rkwqcwzge56kmoxfdzuu47lfisptlzntxq3td4u4ek4ki",
-      "text": "🔥🚨🏀PREGAME POD🏀🚨🔥\n\nKnicks at Jazz Preview w/ Chad Lowe  (@jpottingaround)\n\nH/T: @FanaticsSports\n🎙️: @AndrewJClaudio_",
-      "published_at": "2026-12-30T15:00:23.552Z",
-      "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n5vgpdbga52p",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wcthfe6ptjk4im6m6k7ouh4k/bafkreiclicaipdrh43jpmprgf5vy6dxhvenfxxuuhnsfyloyimdqr5xs5q",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n5vgpdbga52p",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "7f6368e9e487527bb099",
       "type": "social",
       "source": "Bluesky",
@@ -1729,27 +1600,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5vdppwryj22",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "5b73e2bcd41d9e35b1a5",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Wednesday Subscriber Chat",
-      "summary": "Plus the Knicks begin their west coast swing.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-30T13:29:38.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/wednesday-subscriber-chat",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/wednesday-subscriber-chat"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -2522,27 +2372,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "a40a3e21bb913553fb62",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Year of the KAT",
-      "summary": "Let’s start to wrap up 2026 with an ode to New York’s top guy.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-29T10:02:00.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/year-of-the-kat",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!7bHR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fba572835-b85d-4fa2-967a-679b743ebbe4_1294x1060.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/year-of-the-kat"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "423b4fcfd6ef22bb1d10",
       "type": "article",
       "source": "ESPN",
@@ -2976,27 +2805,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "4f7fd6ea462bc7a2392e",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Chicken Soup",
-      "summary": "The Knicks go their 16th consecutive win over the Nets, but it gave us more to chew on than many of the previous 15.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-28T10:00:36.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/chicken-soup",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!XVNp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2137374991263883265.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/chicken-soup"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "43d570c113096de9c294",
       "type": "article",
       "source": "Sports Illustrated",
@@ -3037,9 +2845,9 @@
         "fallback": "external_browser",
         "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-hart-james-embiid-mazzulla-wolf.html"
       },
-      "image_checked_at": "2026-12-31T02:31:04.151Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2026-12-31T02:31:04.151Z"
     },
     {
       "id": "b2d8f5c66e881f486d25",
@@ -3215,27 +3023,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-30T12:15:47.344Z"
-    },
-    {
-      "id": "c76d9ca8d59840b9ec69",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Now or Never?",
-      "summary": "The Spurs loss was a fitting coda on an uneven first 10 weeks. The next six will determine just how different the team looks for the remainder of their title defense.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-27T10:01:52.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/now-or-never",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!2HTe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa2ebb690-0bba-4662-a0cb-79d5ddf5cabd_1518x1098.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/now-or-never"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "0fec161a3e98d97daf2c",
@@ -3592,6 +3379,157 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-30T16:30:40.345Z"
+    },
+    {
+      "id": "41a74e64a9e2123a028d",
+      "type": "article",
+      "source": "CBS Sports",
+      "source_key": "cbs_sports_nba",
+      "title": "Knicks vs. Spurs odds, picks, NBA Christmas Day: Use Polymarket promo code CBSSPORTS for up to $70 bonus",
+      "summary": "New York and San Antonio face off in the NBA on Christmas Day, and you can make picks for the game at Polymarket",
+      "author": "Matt Fitzgerald",
+      "published_at": "2026-12-25T15:46:30.000Z",
+      "url": "https://www.cbssports.com/prediction/news/knicks-vs-spurs-odds-picks-nba-christmas-day-use-polymarket-promo-code-cbssports-up-to-70-bonus/",
+      "image_url": "https://sportshub.cbsistatic.com/i/2026/12/25/48c71c25-7535-4a01-b730-5a6e37207d92/jalen-brunson-knicks.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.cbssports.com/prediction/news/knicks-vs-spurs-odds-picks-nba-christmas-day-use-polymarket-promo-code-cbssports-up-to-70-bonus/"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "a070a69af524a9bbc2b5",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Knicks Notes: Towns, Trade Talk, Brown, Clarkson",
+      "summary": "The surprising four-year extension for Karl-Anthony Towns gives the struggling Knicks a lift and they’ll need it today against a Spurs team bent on revenge over New York’s NBA Finals dominance in June, Howard Kussoy of the New York Post writes. The Spurs are visiting Madison Square Garden for the first time since their 29-point collapse […]",
+      "author": "Dana Gauruder",
+      "published_at": "2026-12-25T15:32:00.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-towns-trade-talk-brown-clarkson.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/11/Karl-Anthony-Towns-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-towns-trade-talk-brown-clarkson.html"
+      },
+      "image_checked_at": "2026-12-31T02:45:24.710Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
+      "id": "4ea423c0cb5df9b89b44",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "Why did KAT's Knicks extension come together now?",
+      "summary": "Why did KAT's Knicks extension come together now?",
+      "author": null,
+      "published_at": "2026-12-25T13:56:03.000Z",
+      "url": "https://www.espn.com/video/clip/_/id/50878224/why-did-kat-knicks-extension-come-together-now",
+      "image_url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/ss_20261225_083515974_3805832525/ss_20261225_083515974_3805832525.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.espn.com/video/clip/_/id/50878224/why-did-kat-knicks-extension-come-together-now"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "a3da5c5abbbbcfb7f3e1",
+      "type": "article",
+      "source": "CBS Sports",
+      "source_key": "cbs_sports_nba",
+      "title": "NBA's Christmas Day slate: Expert picks for Knicks vs. Spurs, Lakers vs. 76ers and more",
+      "summary": "We have an NBA Finals rematch, the return of LeBron James and more on the calendar",
+      "author": "Brad Botkin",
+      "published_at": "2026-12-25T13:48:28.000Z",
+      "url": "https://www.cbssports.com/nba/news/nba-christmas-day-2026-expert-picks-predictions/",
+      "image_url": "https://sportshub.cbsistatic.com/i/2026/12/23/23aa3126-735c-411a-be7d-1645b7ae4dc4/knicks-spurs-getty.png",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.cbssports.com/nba/news/nba-christmas-day-2026-expert-picks-predictions/"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "eb832b70f9df96332399",
+      "type": "article",
+      "source": "Sports Illustrated",
+      "source_key": "sports_illustrated_knicks",
+      "title": "4 Worst Gifts the Knicks Have Unwrapped This Season So Far",
+      "summary": "The Knicks' trying 2026-27 season has brought them a few unwanted items so far.",
+      "author": "Isaiah De Los Santos",
+      "published_at": "2026-12-25T12:00:01.000Z",
+      "url": "https://www.si.com/nba/knicks/onsi/4-worst-gifts-knicks-have-unwrapped-this-season-so-far-01ma638g0mgr",
+      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_26,w_5214,h_2932/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01ma6843gm54rrznjza6.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://www.si.com/nba/knicks/onsi/4-worst-gifts-knicks-have-unwrapped-this-season-so-far-01ma638g0mgr",
+        "render_mode": "article_preview"
+      },
+      "image_checked_at": "2026-12-31T02:45:24.710Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
+      "id": "65889ee08adf1e4b02b0",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Injury Notes: Doncic, Curry, Nuggets, Knicks, Caruso, Kuminga",
+      "summary": "Lakers star Luka Doncic has been ruled out of Friday’s Christmas Day game against Philadelphia, per Dave McMenamin of ESPN. The Slovenian guard is dealing with a right quad contusion, an injury he sustained in the third quarter of Wednesday’s loss to Denver. Sources tell McMenamin that Doncic received treatment and iced his right leg […]",
+      "author": "Rory Maher",
+      "published_at": "2026-12-25T04:11:44.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-curry-nuggets-knicks-caruso-kuminga.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/10/Luka-Doncic-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-curry-nuggets-knicks-caruso-kuminga.html"
+      },
+      "image_checked_at": "2026-12-31T02:45:24.711Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
+      "id": "346ab9f3ad26c4aa9fd9",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "NBA on Christmas Day: Key storylines, bold predictions, fantasy stats and more",
+      "summary": "Here's everything you need to know about the five key NBA matchups on Christmas Day, starting with Spurs-Knicks and ending with Nuggets-Warriors.",
+      "author": "NBA Insiders",
+      "published_at": "2026-12-25T01:56:24.000Z",
+      "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
+      "image_url": "https://a.espncdn.com/photo/2026/1223/nba_christmas_day_preview_new_16x9_576x324.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     }
   ],
   "clusters": [
