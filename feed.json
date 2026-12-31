@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-31T20:31:05.897Z",
+  "generated_at": "2026-12-31T20:45:45.336Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 4730,
+    "refresh_duration_ms": 28155,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -71,7 +72,7 @@
       {
         "source_key": "bluesky_knicks_feed",
         "ok": true,
-        "items": 25
+        "items": 27
       },
       {
         "source_key": "bluesky_courtside_knicks",
@@ -92,30 +93,120 @@
       }
     ],
     "images": {
-      "available": 113,
-      "missing": 7,
-      "article_pages_checked": 1
+      "available": 111,
+      "missing": 9,
+      "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-31T20:31:05.897Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "37645edf949180ddbf6a",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:gl7b4xy3wt2mq2gfsyzco3jn/app.bsky.feed.post/3n5ykfhstrc2l",
+      "author": "🇵🇸🏳️‍⚧️🏳️‍🌈 #FuckAI #FuckICE | Max Kämmerer",
+      "handle": "kaumlaut.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:gl7b4xy3wt2mq2gfsyzco3jn/bafkreify3hnxwswphg7eb3mupd4nn3slixviexq3fbxejmotvypkq4icom",
+      "text": "Brooks, Williams and OG all out when the Knicks are interested in a backup center and Brooks huh? (According to Haynes)\n\nIf that's the idea I'm out. Like Brooks but not for OG and Williams is too injury prone. Maybe not the full picture. Might just be both teams on a back to back though. #knicksSky",
+      "published_at": "2026-12-31T20:44:26.971Z",
+      "url": "https://bsky.app/profile/did:plc:gl7b4xy3wt2mq2gfsyzco3jn/post/3n5ykfhstrc2l",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:gl7b4xy3wt2mq2gfsyzco3jn/post/3n5ykfhstrc2l",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
+    {
+      "id": "d05f8bd53b6ae12ff050",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:wcthfe6ptjk4im6m6k7ouh4k/app.bsky.feed.post/3n5yjo5zqjo2w",
+      "author": "Knicks Film School",
+      "handle": "knickfilmskool.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:wcthfe6ptjk4im6m6k7ouh4k/bafkreiaua7de7rkwqcwzge56kmoxfdzuu47lfisptlzntxq3td4u4ek4ki",
+      "text": "🏆 BEST KNICKS MOMENTS OF 2026 🏆\n\nMay 19th | Knicks 115, Cavaliers 104 (OT)\nEastern Conference Finals, Game 1\n\nLed by Jalen Brunson's 38 points, the Knicks erase a 22-point fourth-quarter deficit in an unforgettable comeback at MSG to take a 1-0 series lead.",
+      "published_at": "2026-12-31T20:31:24.937Z",
+      "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n5yjo5zqjo2w",
+      "image_url": "https://video.bsky.app/watch/did%3Aplc%3Awcthfe6ptjk4im6m6k7ouh4k/bafkreia4jhaqktilw2nvr3e6lahni4jakflswr3emhblrdsksiozyb5y6i/thumbnail.jpg",
+      "video_url": "https://video.bsky.app/watch/did%3Aplc%3Awcthfe6ptjk4im6m6k7ouh4k/bafkreia4jhaqktilw2nvr3e6lahni4jakflswr3emhblrdsksiozyb5y6i/playlist.m3u8",
+      "video_type": "application/vnd.apple.mpegurl",
+      "video_poster_url": "https://video.bsky.app/watch/did%3Aplc%3Awcthfe6ptjk4im6m6k7ouh4k/bafkreia4jhaqktilw2nvr3e6lahni4jakflswr3emhblrdsksiozyb5y6i/thumbnail.jpg",
+      "video_alt": null,
+      "video_aspect_ratio": {
+        "height": 1920,
+        "width": 1080
+      },
+      "engagement": {
+        "replies": 1,
+        "reposts": 0,
+        "likes": 1
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:wcthfe6ptjk4im6m6k7ouh4k/post/3n5yjo5zqjo2w",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "53d1c1d28b728e3e909e",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:pu475gkwzjapusiz2rrpie3a/app.bsky.feed.post/3n5yjmirous2j",
+      "author": "Joe Flynn",
+      "handle": "chinajoeflynn.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:pu475gkwzjapusiz2rrpie3a/bafkreifqsm2wnjk7rzy6eycl356dsxn24xqjegnjepnf57trt5zrmfpawy",
+      "text": "Lmao not much reason for Knicks fans to tune in to this one.",
+      "published_at": "2026-12-31T20:30:29.127Z",
+      "url": "https://bsky.app/profile/did:plc:pu475gkwzjapusiz2rrpie3a/post/3n5yjmirous2j",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 1
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:pu475gkwzjapusiz2rrpie3a/post/3n5yjmirous2j",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
     {
       "id": "acf72249c6b365dcdbb1",
       "type": "social",
@@ -138,7 +229,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 0,
-        "likes": 2
+        "likes": 4
       },
       "team": "NYK",
       "presentation": {
@@ -243,7 +334,7 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 1,
+        "replies": 2,
         "reposts": 1,
         "likes": 2
       },
@@ -375,7 +466,7 @@
         "width": 1080
       },
       "engagement": {
-        "replies": 2,
+        "replies": 3,
         "reposts": 4,
         "likes": 6
       },
@@ -840,7 +931,7 @@
       "video_alt": null,
       "video_aspect_ratio": null,
       "engagement": {
-        "replies": 2,
+        "replies": 3,
         "reposts": 0,
         "likes": 7
       },
@@ -1348,41 +1439,6 @@
         "embed_attempt": false,
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc/post/3n5xpfexq2c26",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "6150fdee844d27479c0a",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:koh3mxmkaou5mkvy6wgj6lk7/app.bsky.feed.post/3n5xj7jrpbk2o",
-      "author": "New York Basketball",
-      "handle": "nbanewyork.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:koh3mxmkaou5mkvy6wgj6lk7/bafkreicv2pqr7ahn4fmd4gmbwryll23vwd3snzzunak3ued5n7hr4u6toq",
-      "text": "Knicks needed key contributions from all their starters and several reserves to beat a below average team. Not to mention their coach getting thrown out amid what even known-ref-defender Mike Breen admitted was an out of control officiating situation. But the W was secured.",
-      "published_at": "2026-12-31T10:50:34.229Z",
-      "url": "https://bsky.app/profile/did:plc:koh3mxmkaou5mkvy6wgj6lk7/post/3n5xj7jrpbk2o",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:koh3mxmkaou5mkvy6wgj6lk7/bafkreih5b2ju7zyzsxf35lyrapk3ji7fbt2r3htpfcsnkziydrnlszxdvi",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 2,
-        "reposts": 3,
-        "likes": 16
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:koh3mxmkaou5mkvy6wgj6lk7/post/3n5xj7jrpbk2o",
         "render_mode": "native_social_card"
       },
       "image_status": "available",
@@ -3499,49 +3555,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.espn.com/video/clip/_/id/50878224/why-did-kat-knicks-extension-come-together-now"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "65889ee08adf1e4b02b0",
-      "type": "article",
-      "source": "Hoops Rumors",
-      "source_key": "hoops_rumors",
-      "title": "Injury Notes: Doncic, Curry, Nuggets, Knicks, Caruso, Kuminga",
-      "summary": "Lakers star Luka Doncic has been ruled out of Friday’s Christmas Day game against Philadelphia, per Dave McMenamin of ESPN. The Slovenian guard is dealing with a right quad contusion, an injury he sustained in the third quarter of Wednesday’s loss to Denver. Sources tell McMenamin that Doncic received treatment and iced his right leg […]",
-      "author": "Rory Maher",
-      "published_at": "2026-12-25T04:11:44.000Z",
-      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-curry-nuggets-knicks-caruso-kuminga.html",
-      "image_url": "https://cdn.hoopsrumors.com/files/2026/10/Luka-Doncic-900x600.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-curry-nuggets-knicks-caruso-kuminga.html"
-      },
-      "image_checked_at": "2026-12-31T20:30:25.524Z",
-      "image_source": "og:image",
-      "image_status": "available"
-    },
-    {
-      "id": "346ab9f3ad26c4aa9fd9",
-      "type": "article",
-      "source": "ESPN",
-      "source_key": "espn",
-      "title": "NBA on Christmas Day: Key storylines, bold predictions, fantasy stats and more",
-      "summary": "Here's everything you need to know about the five key NBA matchups on Christmas Day, starting with Spurs-Knicks and ending with Nuggets-Warriors.",
-      "author": "NBA Insiders",
-      "published_at": "2026-12-25T01:56:24.000Z",
-      "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
-      "image_url": "https://a.espncdn.com/photo/2026/1223/nba_christmas_day_preview_new_16x9_576x324.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats"
       },
       "image_status": "available",
       "image_source": "source_feed"
