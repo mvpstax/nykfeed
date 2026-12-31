@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-31T00:15:55.541Z",
+  "generated_at": "2026-12-31T00:30:51.577Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 4979,
+    "refresh_duration_ms": 28008,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 2
+        "items": 1
       },
       {
         "source_key": "cbs_sports_nba",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -94,25 +95,9 @@
     "images": {
       "available": 113,
       "missing": 7,
-      "article_pages_checked": 0
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-31T00:15:55.541Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -172,8 +157,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 0,
-        "reposts": 0,
-        "likes": 0
+        "reposts": 1,
+        "likes": 2
       },
       "team": "NYK",
       "presentation": {
@@ -252,6 +237,27 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5wexjw4kl2i",
         "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "cf04ddca89aa5b2a3a4f",
+      "type": "article",
+      "source": "RealGM",
+      "source_key": "realgm",
+      "title": "Spurs-Knicks Draws 7M Viewers, Most Ever For Noon NBA Christmas Game",
+      "summary": "The San Antonio Spurs and New York Knicks averaged 7 million viewers on Friday, the largest audience ever for a noon ET NBA game on Christmas Day. The rematch of last season's NBA Finals peaked at 8.5 million. The previous record was 6.4 million, set last year when the Knicks hosted the Cleveland Cavaliers. The NBA's five Christmas games averaged 5.2 million viewers across ABC, ESPN and the network's other platforms, according to Nielsen. The Philadelphia 76ers and Los Angeles Lakers had the second-largest audience at 6.1 million. That equaled last year's game between the Dallas Mavericks and Golden State Warriors for the best 5 p.m. ET window on Christmas since 2019. The Miami Heat and Boston Celtics followed with 5.8 million viewers. The two night games had the smallest audiences. An animated alternate broadcast of Spurs-Knicks, called Dunk the Halls, averaged 211,000 viewers across ESPN2, Disney Channel and Disney+. 2026 NBA Christmas Day Viewership 1. Spurs vs. Knicks: 7.0 million 2. 76ers vs. Lakers: 6.1 million 3. Heat vs. Celtics: 5.8 million 4. Thunder vs. Timberwolves: 3.6 million 5. Nuggets vs. Warriors: 3.2 million",
+      "author": null,
+      "published_at": "2026-12-30T23:50:44.000Z",
+      "url": "https://basketball.realgm.com/wiretap/289162/Spurs-Knicks-Draws-7M-Viewers-Most-Ever-For-Noon-NBA-Christmas-Game",
+      "image_url": "https://basketball.realgm.com/images/nba/4.2/wiretap/photos/2006/Castle_Stephon_sas_241202.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://basketball.realgm.com/wiretap/289162/Spurs-Knicks-Draws-7M-Viewers-Most-Ever-For-Noon-NBA-Christmas-Game"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -906,27 +912,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "5996d574b54303e43fa1",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Knicks Bulletin: ‘If I knew, I would address it. I don’t know’",
-      "summary": "I could write yet another meaningless intro to this post. Instead, I’ll leave you with Hart’s latest antics in full. Here’s what we got off the Knickerbockers’ Tuesday practice. Mike Brown On the reasons behind the Knicks’ declining shooting percentages: “You gotta give our opponents some credit, but I think at the end of the […]",
-      "author": null,
-      "published_at": "2026-12-30T16:05:00.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-knew-address-don-160500776.html",
-      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/fed66752e24c7b7d6cd0134645ac6a73.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/knicks-bulletin-knew-address-don-160500776.html"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "bff769f9635474e729f3",
       "type": "social",
       "source": "Bluesky",
@@ -1021,7 +1006,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 1,
-        "likes": 9
+        "likes": 10
       },
       "team": "NYK",
       "presentation": {
@@ -2805,27 +2790,6 @@
       "image_checked_at": "2026-12-30T15:45:21.712Z"
     },
     {
-      "id": "e16b9d1674522c47f9a4",
-      "type": "article",
-      "source": "RealGM",
-      "source_key": "realgm",
-      "title": "NBA PER Rankings, Week 10: Cooper Flagg Rises To 27.1",
-      "summary": "Cooper Flagg posted the biggest gain in PER among the leaders for the second straight week, improving from 26.1 to 27.1. Flagg remains No. 5 but now trails Luka Doncic by just 0.3 for No. 4. Flagg is finishing the best individual month of his career . Nikola Jokic rebounded from 24.0 to 24.6, climbing from No. 12 to No. 9. Jamal Murray matched his Denver Nuggets teammate's 0.6 gain, improving from 22.7 to 23.3 and moving up from No. 14 to No. 12. Stephen Curry had the steepest drop among the top 20, falling from 31.8 to 30.9, but remains No. 2. Victor Wembanyama is still No. 1 at 35.6 despite dipping from 36.1. NBA PER Rankings, Week 10 1. Victor Wembanyama: 35.6 2. Stephen Curry: 30.9 3. Giannis Antetokounmpo: 28.9 4. Luka Doncic: 27.4 5. Cooper Flagg: 27.1 6. Alperen Sengun: 25.9 7. Shai Gilgeous-Alexander: 25.5 8. Anthony Davis: 24.9 9. Nikola Jokic: 24.6 10. Karl-Anthony Towns: 24.4 11. Scottie Barnes: 24.1 12. Jamal Murray: 23.3 13. Jayson Tatum: 22.7 14. Zion Williamson: 21.9 15. Cade Cunningham: 21.6 16. Tre Jones: 21.3 17. Tyrese Maxey: 21.0 18. Bam Adebayo: 20.9 19. Donovan Mitchell: 20.8 20. Justin Champagnie: 20.7",
-      "author": null,
-      "published_at": "2026-12-28T15:14:55.000Z",
-      "url": "https://basketball.realgm.com/wiretap/289130/NBA-PER-Rankings-Week-10-Cooper-Flagg-Rises-To-271",
-      "image_url": "https://basketball.realgm.com/images/nba/4.2/wiretap/photos/2006/Flagg_Cooper_dal_251103.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://basketball.realgm.com/wiretap/289130/NBA-PER-Rankings-Week-10-Cooper-Flagg-Rises-To-271"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "5a74f8b7d21b0fc98fcd",
       "type": "article",
       "source": "CBS Sports",
@@ -3572,6 +3536,28 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
+    },
+    {
+      "id": "430f2d354d5b5cf9bed4",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Knicks Notes: Slump, Reserves, Towns, Bridges",
+      "summary": "The Knicks suffered one of their worst losses of the season on Wednesday to fall to .500. New York was defeated at home by a score of 127-114 to a Jazz team that entered the game with a 7-23 record. The loss was the Knicks’ third in a row and the 13-point margin in the […]",
+      "author": "Luke Adams",
+      "published_at": "2026-12-24T19:32:37.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-slump-reserves-towns-bridges.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/10/Josh-Hart-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-slump-reserves-towns-bridges.html"
+      },
+      "image_checked_at": "2026-12-31T00:30:51.354Z",
+      "image_source": "og:image",
+      "image_status": "available"
     }
   ],
   "clusters": [
