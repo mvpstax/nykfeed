@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-31T17:00:50.120Z",
+  "generated_at": "2026-12-31T17:15:24.464Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 3821,
+    "refresh_duration_ms": 3071,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 9
+        "items": 10
       },
       {
         "source_key": "cbs_sports_nba",
@@ -94,28 +94,72 @@
     "images": {
       "available": 115,
       "missing": 5,
-      "article_pages_checked": 0
+      "article_pages_checked": 1
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-31T17:00:50.120Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "ea92027b5d1d61b681a8",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_courtside_knicks",
+      "source_feed": "Bluesky · Courtside Knicks",
+      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n5y6fo4g3c26",
+      "author": "Courtside Knicks",
+      "handle": "courtsideknicks.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
+      "text": "DPOG on his referee altercation & ejection (via r/NYKnicks)",
+      "published_at": "2026-12-31T17:09:48.473Z",
+      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5y6fo4g3c26",
+      "image_url": "https://video.bsky.app/watch/did%3Aplc%3A5dhabks5abpuso4lvjddyzmt/bafkreid7cjrpxtyhvn5kaqzbuhjlhgdrrfpkr3vbt5y4h6pxqr4x4nxlr4/thumbnail.jpg",
+      "video_url": "https://video.bsky.app/watch/did%3Aplc%3A5dhabks5abpuso4lvjddyzmt/bafkreid7cjrpxtyhvn5kaqzbuhjlhgdrrfpkr3vbt5y4h6pxqr4x4nxlr4/playlist.m3u8",
+      "video_type": "application/vnd.apple.mpegurl",
+      "video_poster_url": "https://video.bsky.app/watch/did%3Aplc%3A5dhabks5abpuso4lvjddyzmt/bafkreid7cjrpxtyhvn5kaqzbuhjlhgdrrfpkr3vbt5y4h6pxqr4x4nxlr4/thumbnail.jpg",
+      "video_alt": null,
+      "video_aspect_ratio": {
+        "height": 720,
+        "width": 720
+      },
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5y6fo4g3c26",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "1423cbb5bda0533fad6d",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Could Knicks coach Mike Brown be suspended after heated referee clash?",
+      "summary": "The Knicks coach appeared to make contact with an official during his ejection. Previous NBA fines offer clues about possible punishment.",
+      "author": null,
+      "published_at": "2026-12-31T17:02:28.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/could-knicks-coach-mike-brown-170228950.html",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/93280c23e284c709b29986a6103c492d65b05ac82eda0347b7137407e52a9455/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F726af9b34fcf8680a0afca188af8371c.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/could-knicks-coach-mike-brown-170228950.html"
+      },
+      "image_checked_at": "2026-12-31T17:15:24.332Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
     {
       "id": "eddf77e2b3640322c9ce",
       "type": "social",
@@ -141,7 +185,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 4,
-        "likes": 7
+        "likes": 10
       },
       "team": "NYK",
       "presentation": {
@@ -199,7 +243,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 2,
-        "likes": 3
+        "likes": 5
       },
       "team": "NYK",
       "presentation": {
@@ -310,7 +354,7 @@
       "engagement": {
         "replies": 3,
         "reposts": 2,
-        "likes": 8
+        "likes": 10
       },
       "team": "NYK",
       "presentation": {
@@ -380,7 +424,7 @@
       "engagement": {
         "replies": 2,
         "reposts": 3,
-        "likes": 8
+        "likes": 9
       },
       "team": "NYK",
       "presentation": {
@@ -519,7 +563,7 @@
       "engagement": {
         "replies": 2,
         "reposts": 1,
-        "likes": 14
+        "likes": 15
       },
       "team": "NYK",
       "presentation": {
@@ -805,7 +849,7 @@
       "engagement": {
         "replies": 2,
         "reposts": 3,
-        "likes": 15
+        "likes": 16
       },
       "team": "NYK",
       "presentation": {
@@ -840,7 +884,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 1,
-        "likes": 2
+        "likes": 3
       },
       "team": "NYK",
       "presentation": {
@@ -1155,7 +1199,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 4,
-        "likes": 27
+        "likes": 28
       },
       "team": "NYK",
       "presentation": {
@@ -2754,41 +2798,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "b7ce273823288cf9b3a5",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_courtside_knicks",
-      "source_feed": "Bluesky · Courtside Knicks",
-      "uri": "at://did:plc:5dhabks5abpuso4lvjddyzmt/app.bsky.feed.post/3n5rkuzdn5y2r",
-      "author": "Courtside Knicks",
-      "handle": "courtsideknicks.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreib2pn7bsmvfmdaq72viekcy7gleprvj5nbvpjkv32mgrsek5hyzjm",
-      "text": "Mikal Bridges.\n\nvia NBA",
-      "published_at": "2026-12-29T02:04:30.301Z",
-      "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5rkuzdn5y2r",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5dhabks5abpuso4lvjddyzmt/bafkreic5zovclxc57c64vlhephtx67iilvi4afvv4nsdr7wx4gzdpx2nz4",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 0
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5rkuzdn5y2r",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "a4538169926dd95961c7",
       "type": "article",
       "source": "Sports Illustrated",
@@ -3469,27 +3478,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-31T15:00:50.501Z"
-    },
-    {
-      "id": "346ab9f3ad26c4aa9fd9",
-      "type": "article",
-      "source": "ESPN",
-      "source_key": "espn",
-      "title": "NBA on Christmas Day: Key storylines, bold predictions, fantasy stats and more",
-      "summary": "Here's everything you need to know about the five key NBA matchups on Christmas Day, starting with Spurs-Knicks and ending with Nuggets-Warriors.",
-      "author": "NBA Insiders",
-      "published_at": "2026-12-25T01:56:24.000Z",
-      "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
-      "image_url": "https://a.espncdn.com/photo/2026/1223/nba_christmas_day_preview_new_16x9_576x324.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     }
   ],
   "clusters": [
