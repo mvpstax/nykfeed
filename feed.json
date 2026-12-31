@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-31T09:30:43.676Z",
+  "generated_at": "2026-12-31T10:00:28.662Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 3118,
+    "refresh_duration_ms": 3132,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 7
+        "items": 8
       },
       {
         "source_key": "cbs_sports_nba",
@@ -92,30 +92,48 @@
       }
     ],
     "images": {
-      "available": 107,
-      "missing": 13,
+      "available": 106,
+      "missing": 14,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-31T09:30:43.676Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "29b001c135ee8fa6c22e",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:vq76kvbhxplwtmmbi5om6p3v/app.bsky.feed.post/3n5xf5yihv225",
+      "author": "Matt 🎙️🏀💙🧡",
+      "handle": "mattraytalk.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:vq76kvbhxplwtmmbi5om6p3v/bafkreifmzp37nn7mzdipc7c3aj2uqto7pzvgdqa4fpt47hzagx2rikdmom",
+      "text": "Say what you will but if the #Knicks didn’t win the first quarter of last night’s game we wouldn’t have won. Better to maintain the flow than to keep playing from behind.",
+      "published_at": "2026-12-31T09:38:07.580Z",
+      "url": "https://bsky.app/profile/did:plc:vq76kvbhxplwtmmbi5om6p3v/post/3n5xf5yihv225",
+      "image_url": null,
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:vq76kvbhxplwtmmbi5om6p3v/post/3n5xf5yihv225",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "not_provided"
+    },
     {
       "id": "7d65afb5836ff027644e",
       "type": "social",
@@ -217,6 +235,27 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:4kxaujevio7kizmcshgxvseq/post/3n5x7vmwxas26",
         "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "cfdd2dbaf0d1d4842ab6",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Utah Jazz vs New York Knicks: Recap and Final Score",
+      "summary": "Tough loss for the Utah Jazz in this one",
+      "author": null,
+      "published_at": "2026-12-31T07:47:57.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/utah-jazz-vs-york-knicks-074757420.html",
+      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/4b7d70415fb4f98953f840909364843c.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/utah-jazz-vs-york-knicks-074757420.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -544,7 +583,7 @@
       "engagement": {
         "replies": 0,
         "reposts": 0,
-        "likes": 0
+        "likes": 1
       },
       "team": "NYK",
       "presentation": {
@@ -1043,41 +1082,6 @@
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
-    },
-    {
-      "id": "2f5f4d5b803fcfb31d2d",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:omoh4bmyqkhij7chmanfwgtx/app.bsky.feed.post/3n5wuofc2gc25",
-      "author": "Mattie Moss's Glasses",
-      "handle": "yolandasolomon.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:omoh4bmyqkhij7chmanfwgtx/bafkreicohzv5oplxomoqqtby4mty3yrpigvi7iezkwc723hypa4v6uokty",
-      "text": "Me every time Dadiet gets the ball\n#Knicks",
-      "published_at": "2026-12-31T04:43:04.260Z",
-      "url": "https://bsky.app/profile/did:plc:omoh4bmyqkhij7chmanfwgtx/post/3n5wuofc2gc25",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:omoh4bmyqkhij7chmanfwgtx/bafkreielo2avghtqvqnypogixjsffunjdfmvznk6ttvvxixnqwandh7n24",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 7
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:omoh4bmyqkhij7chmanfwgtx/post/3n5wuofc2gc25",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "f42ab59db80af8b30493",
@@ -3469,27 +3473,6 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-31T06:00:51.115Z"
-    },
-    {
-      "id": "4ea423c0cb5df9b89b44",
-      "type": "article",
-      "source": "ESPN",
-      "source_key": "espn",
-      "title": "Why did KAT's Knicks extension come together now?",
-      "summary": "Why did KAT's Knicks extension come together now?",
-      "author": null,
-      "published_at": "2026-12-25T13:56:03.000Z",
-      "url": "https://www.espn.com/video/clip/_/id/50878224/why-did-kat-knicks-extension-come-together-now",
-      "image_url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/ss_20261225_083515974_3805832525/ss_20261225_083515974_3805832525.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.espn.com/video/clip/_/id/50878224/why-did-kat-knicks-extension-come-together-now"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     }
   ],
   "clusters": [
