@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-31T12:45:55.979Z",
+  "generated_at": "2026-12-31T13:00:26.249Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 4255,
+    "refresh_duration_ms": 2832,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -28,8 +28,9 @@
       },
       {
         "source_key": "knicks_film_school",
-        "ok": true,
-        "items": 20
+        "ok": false,
+        "items": 0,
+        "error": "HTTP 403"
       },
       {
         "source_key": "hoops_rumors",
@@ -49,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 8
+        "items": 9
       },
       {
         "source_key": "cbs_sports_nba",
@@ -93,28 +94,34 @@
     "images": {
       "available": 111,
       "missing": 9,
-      "article_pages_checked": 1
+      "article_pages_checked": 4
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2026-12-31T12:45:55.979Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "7f143bab3d768e795dd3",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Knicks' coach Mike Brown ejected after tensions flare over non-call",
+      "summary": "New York Knicks head coach Mike Brown was ejected in the third quarter against the Utah Jazz following a heated altercation with the referees.",
+      "author": null,
+      "published_at": "2026-12-31T12:51:01.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-coach-mike-brown-ejected-125101923.html",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/93280c23e284c709b29986a6103c492d65b05ac82eda0347b7137407e52a9455/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F726af9b34fcf8680a0afca188af8371c.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/knicks-coach-mike-brown-ejected-125101923.html"
+      },
+      "image_checked_at": "2026-12-31T13:00:26.003Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
     {
       "id": "ffcd22847ea7ce1f07ad",
       "type": "social",
@@ -171,8 +178,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 1,
-        "reposts": 0,
-        "likes": 6
+        "reposts": 1,
+        "likes": 9
       },
       "team": "NYK",
       "presentation": {
@@ -181,27 +188,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:koh3mxmkaou5mkvy6wgj6lk7/post/3n5xj7jrpbk2o",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "38987b5e61bdf526683e",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "The Wiseman Cometh",
-      "summary": "On a wild night in Utah, New York getting a difference-making stretch from their backup center might have topped the madness.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-31T10:01:54.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/the-wiseman-cometh",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!09r7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHa2HlPuWQAE5EYV.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/the-wiseman-cometh"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -971,8 +957,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 0,
-        "reposts": 0,
-        "likes": 15
+        "reposts": 1,
+        "likes": 16
       },
       "team": "NYK",
       "presentation": {
@@ -1664,27 +1650,6 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:5dhabks5abpuso4lvjddyzmt/post/3n5vdppwryj22",
         "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "5b73e2bcd41d9e35b1a5",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Wednesday Subscriber Chat",
-      "summary": "Plus the Knicks begin their west coast swing.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-30T13:29:38.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/wednesday-subscriber-chat",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!CFs3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa77db862-c1e7-46be-8726-72bd0af13aeb_256x256.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/wednesday-subscriber-chat"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -2457,27 +2422,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "a40a3e21bb913553fb62",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Year of the KAT",
-      "summary": "Let’s start to wrap up 2026 with an ode to New York’s top guy.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-29T10:02:00.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/year-of-the-kat",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!7bHR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fba572835-b85d-4fa2-967a-679b743ebbe4_1294x1060.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/year-of-the-kat"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "6cc75f0ee8093ebb37e7",
       "type": "social",
       "source": "Bluesky",
@@ -2820,27 +2764,6 @@
       "image_source": "source_feed"
     },
     {
-      "id": "4f7fd6ea462bc7a2392e",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Chicken Soup",
-      "summary": "The Knicks go their 16th consecutive win over the Nets, but it gave us more to chew on than many of the previous 15.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-28T10:00:36.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/chicken-soup",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!XVNp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F__ss-rehost__tw-video-preview-13_2137374991263883265.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/chicken-soup"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
       "id": "43d570c113096de9c294",
       "type": "article",
       "source": "Sports Illustrated",
@@ -3035,30 +2958,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-now-have-several-real-reasons-trade-og-anunoby-01masgt0c0vc",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2026-12-31T12:45:31.039Z",
-      "image_source": "og:image",
-      "image_status": "available"
-    },
-    {
-      "id": "c76d9ca8d59840b9ec69",
-      "type": "article",
-      "source": "Knicks Film School",
-      "source_key": "knicks_film_school",
-      "title": "Now or Never?",
-      "summary": "The Spurs loss was a fitting coda on an uneven first 10 weeks. The next six will determine just how different the team looks for the remainder of their title defense.",
-      "author": "Jonathan Macri",
-      "published_at": "2026-12-27T10:01:52.000Z",
-      "url": "https://knicksfilmschool.substack.com/p/now-or-never",
-      "image_url": "https://substackcdn.com/image/fetch/$s_!2HTe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa2ebb690-0bba-4662-a0cb-79d5ddf5cabd_1518x1098.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://knicksfilmschool.substack.com/p/now-or-never"
-      },
       "image_status": "available",
-      "image_source": "source_feed"
+      "image_source": "og:image",
+      "image_checked_at": "2026-12-31T12:45:31.039Z"
     },
     {
       "id": "0fec161a3e98d97daf2c",
@@ -3436,6 +3338,94 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
+    },
+    {
+      "id": "a070a69af524a9bbc2b5",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Knicks Notes: Towns, Trade Talk, Brown, Clarkson",
+      "summary": "The surprising four-year extension for Karl-Anthony Towns gives the struggling Knicks a lift and they’ll need it today against a Spurs team bent on revenge over New York’s NBA Finals dominance in June, Howard Kussoy of the New York Post writes. The Spurs are visiting Madison Square Garden for the first time since their 29-point collapse […]",
+      "author": "Dana Gauruder",
+      "published_at": "2026-12-25T15:32:00.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-towns-trade-talk-brown-clarkson.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/11/Karl-Anthony-Towns-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-towns-trade-talk-brown-clarkson.html"
+      },
+      "image_checked_at": "2026-12-31T13:00:26.003Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
+      "id": "4ea423c0cb5df9b89b44",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "Why did KAT's Knicks extension come together now?",
+      "summary": "Why did KAT's Knicks extension come together now?",
+      "author": null,
+      "published_at": "2026-12-25T13:56:03.000Z",
+      "url": "https://www.espn.com/video/clip/_/id/50878224/why-did-kat-knicks-extension-come-together-now",
+      "image_url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/ss_20261225_083515974_3805832525/ss_20261225_083515974_3805832525.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.espn.com/video/clip/_/id/50878224/why-did-kat-knicks-extension-come-together-now"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "eb832b70f9df96332399",
+      "type": "article",
+      "source": "Sports Illustrated",
+      "source_key": "sports_illustrated_knicks",
+      "title": "4 Worst Gifts the Knicks Have Unwrapped This Season So Far",
+      "summary": "The Knicks' trying 2026-27 season has brought them a few unwanted items so far.",
+      "author": "Isaiah De Los Santos",
+      "published_at": "2026-12-25T12:00:01.000Z",
+      "url": "https://www.si.com/nba/knicks/onsi/4-worst-gifts-knicks-have-unwrapped-this-season-so-far-01ma638g0mgr",
+      "image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_26,w_5214,h_2932/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01ma6843gm54rrznjza6.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://www.si.com/nba/knicks/onsi/4-worst-gifts-knicks-have-unwrapped-this-season-so-far-01ma638g0mgr",
+        "render_mode": "article_preview"
+      },
+      "image_checked_at": "2026-12-31T13:00:26.004Z",
+      "image_source": "og:image",
+      "image_status": "available"
+    },
+    {
+      "id": "65889ee08adf1e4b02b0",
+      "type": "article",
+      "source": "Hoops Rumors",
+      "source_key": "hoops_rumors",
+      "title": "Injury Notes: Doncic, Curry, Nuggets, Knicks, Caruso, Kuminga",
+      "summary": "Lakers star Luka Doncic has been ruled out of Friday’s Christmas Day game against Philadelphia, per Dave McMenamin of ESPN. The Slovenian guard is dealing with a right quad contusion, an injury he sustained in the third quarter of Wednesday’s loss to Denver. Sources tell McMenamin that Doncic received treatment and iced his right leg […]",
+      "author": "Rory Maher",
+      "published_at": "2026-12-25T04:11:44.000Z",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-curry-nuggets-knicks-caruso-kuminga.html",
+      "image_url": "https://cdn.hoopsrumors.com/files/2026/10/Luka-Doncic-900x600.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-curry-nuggets-knicks-caruso-kuminga.html"
+      },
+      "image_checked_at": "2026-12-31T13:00:26.044Z",
+      "image_source": "og:image",
+      "image_status": "available"
     }
   ],
   "clusters": [
