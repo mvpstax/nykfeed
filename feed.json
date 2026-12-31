@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-31T07:00:51.842Z",
+  "generated_at": "2026-12-31T07:15:23.447Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 120,
     "game_count": 0,
-    "refresh_duration_ms": 28174,
+    "refresh_duration_ms": 4355,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -59,9 +59,8 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": false,
-        "items": 0,
-        "error": "This operation was aborted"
+        "ok": true,
+        "items": 1
       },
       {
         "source_key": "official_knicks_articles",
@@ -72,7 +71,7 @@
       {
         "source_key": "bluesky_knicks_feed",
         "ok": true,
-        "items": 22
+        "items": 21
       },
       {
         "source_key": "bluesky_courtside_knicks",
@@ -93,14 +92,35 @@
       }
     ],
     "images": {
-      "available": 105,
-      "missing": 15,
+      "available": 106,
+      "missing": 14,
       "article_pages_checked": 0
     },
     "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "b4a6e6e7e437c3ffc199",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "Phoenix plays New York in non-conference play",
+      "summary": "New York Knicks (17-16, seventh in the Eastern Conference) vs. Phoenix Suns (17-16, 10th in the Western Conference)",
+      "author": null,
+      "published_at": "2026-12-31T07:03:42.000Z",
+      "url": "http://www.espn.com/nba/preview?gameId=401910234",
+      "image_url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910234.png?templateId=espn.applewatch.awayhome.1",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "http://www.espn.com/nba/preview?gameId=401910234"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "08e349c0c65ed752e5ff",
       "type": "article",
@@ -355,6 +375,27 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:zboiz63swilxlltwv3i6yyro/post/3n5wvp65dss2k",
         "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "8417bf9337c57d19f144",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Knicks 115, Jazz 111: Scenes from a chippy start to the trip",
+      "summary": "OG’s season-high 25 points and another KAT double-double outduel Svi, Lauri, and the Jazz.",
+      "author": null,
+      "published_at": "2026-12-31T05:00:30.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-115-jazz-111-scenes-050030292.html",
+      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/f2375ebfbfb423bd1c7a2f91168d9d0d.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/knicks-115-jazz-111-scenes-050030292.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -929,40 +970,6 @@
       "image_status": "not_provided"
     },
     {
-      "id": "91a63d10f0523ebb3ffe",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:zatuc3eivscvrv3aey3mfvzj/app.bsky.feed.post/3n5wueflqck24",
-      "author": "Spicy Nurse🌶🌶🇦🇬🇬🇧",
-      "handle": "spicynurse38.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:zatuc3eivscvrv3aey3mfvzj/bafkreicfysyfvuehvuppw3jnznfq4fnt3veeydk7ljgcixvnbocblkrnkm",
-      "text": "Josh Hart!",
-      "published_at": "2026-12-31T04:37:29.034Z",
-      "url": "https://bsky.app/profile/did:plc:zatuc3eivscvrv3aey3mfvzj/post/3n5wueflqck24",
-      "image_url": null,
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 0,
-        "reposts": 0,
-        "likes": 2
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:zatuc3eivscvrv3aey3mfvzj/post/3n5wueflqck24",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "not_provided"
-    },
-    {
       "id": "f42ab59db80af8b30493",
       "type": "article",
       "source": "Yahoo Sports",
@@ -1412,28 +1419,6 @@
       },
       "image_status": "available",
       "image_source": "source_feed"
-    },
-    {
-      "id": "c86973b6713570a8af17",
-      "type": "article",
-      "source": "Yahoo Sports",
-      "source_key": "yahoo_sports_nba",
-      "title": "Top 10 NBA moments of 2026: Knicks win NBA title, LeBron James chooses Philadelphia",
-      "summary": "Also, the Clippers get hammered for salary-cap circumvention, and Bam Adebayo scored 83 points.",
-      "author": null,
-      "published_at": "2026-12-30T20:14:21.000Z",
-      "url": "https://sports.yahoo.com/nba/articles/top-10-nba-moments-2026-201421520.html",
-      "image_url": "https://s.yimg.com/lo/mysterio/api/a0f2458e798b0903b4cd48d964fdd143258c7fdca9f9f426831cf77017ce9934/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnbcsports.com%2Ffa66d75291f395c2f8f82c196bb854bb.jpg",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://sports.yahoo.com/nba/articles/top-10-nba-moments-2026-201421520.html"
-      },
-      "image_status": "available",
-      "image_source": "og:image",
-      "image_checked_at": "2026-12-30T20:30:26.276Z"
     },
     {
       "id": "e9da88f671163b1a1f40",
@@ -2431,27 +2416,6 @@
         "embed_attempt": true,
         "fallback": "external_browser",
         "url": "https://www.espn.com/nba/story/_/id/50859868/knicks-biggest-questions-roster-trades"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
-    },
-    {
-      "id": "423b4fcfd6ef22bb1d10",
-      "type": "article",
-      "source": "ESPN",
-      "source_key": "espn",
-      "title": "Utah faces New York on 3-game home slide",
-      "summary": "New York Knicks (16-16, seventh in the Eastern Conference) vs. Utah Jazz (9-24, 12th in the Western Conference)",
-      "author": null,
-      "published_at": "2026-12-29T07:04:32.000Z",
-      "url": "http://www.espn.com/nba/preview?gameId=401910224",
-      "image_url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401910224.png?templateId=espn.applewatch.awayhome.1",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "http://www.espn.com/nba/preview?gameId=401910224"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -3461,6 +3425,27 @@
       "image_status": "available",
       "image_source": "og:image",
       "image_checked_at": "2026-12-31T06:00:51.142Z"
+    },
+    {
+      "id": "346ab9f3ad26c4aa9fd9",
+      "type": "article",
+      "source": "ESPN",
+      "source_key": "espn",
+      "title": "NBA on Christmas Day: Key storylines, bold predictions, fantasy stats and more",
+      "summary": "Here's everything you need to know about the five key NBA matchups on Christmas Day, starting with Spurs-Knicks and ending with Nuggets-Warriors.",
+      "author": "NBA Insiders",
+      "published_at": "2026-12-25T01:56:24.000Z",
+      "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
+      "image_url": "https://a.espncdn.com/photo/2026/1223/nba_christmas_day_preview_new_16x9_576x324.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
     }
   ],
   "clusters": [
