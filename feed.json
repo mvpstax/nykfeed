@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2027-01-01T07:45:15.689Z",
+  "generated_at": "2027-01-01T08:00:49.189Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 115,
+    "item_count": 116,
     "game_count": 0,
-    "refresh_duration_ms": 2781,
+    "refresh_duration_ms": 28225,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -50,7 +50,7 @@
       {
         "source_key": "yahoo_sports_nba",
         "ok": true,
-        "items": 6
+        "items": 7
       },
       {
         "source_key": "cbs_sports_nba",
@@ -59,8 +59,9 @@
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": true,
-        "items": 1
+        "ok": false,
+        "items": 0,
+        "error": "This operation was aborted"
       },
       {
         "source_key": "official_knicks_articles",
@@ -92,7 +93,7 @@
       }
     ],
     "images": {
-      "available": 95,
+      "available": 96,
       "missing": 20,
       "article_pages_checked": 0
     },
@@ -152,6 +153,27 @@
         "fallback": "external_browser",
         "url": "https://bsky.app/profile/did:plc:2e2ccgbatxsuj6tojncotybe/post/3n5zkrfyvpk22",
         "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
+    {
+      "id": "55223485cf0c5bd5926f",
+      "type": "article",
+      "source": "Yahoo Sports",
+      "source_key": "yahoo_sports_nba",
+      "title": "Game Recap: Suns don’t drop the ball, blow out the Knicks 121-102 on New Year’s Eve",
+      "summary": "Everyone pitches in for a convincing win over the defending champs",
+      "author": null,
+      "published_at": "2027-01-01T05:48:36.000Z",
+      "url": "https://sports.yahoo.com/nba/articles/game-recap-suns-don-t-054836582.html",
+      "image_url": "https://media.zenfs.com/en/sb_nation_articles_115/50172fadbca1f2c96381c7174c0b5667.jpg",
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": true,
+        "fallback": "external_browser",
+        "url": "https://sports.yahoo.com/nba/articles/game-recap-suns-don-t-054836582.html"
       },
       "image_status": "available",
       "image_source": "source_feed"
@@ -267,8 +289,8 @@
       "video_aspect_ratio": null,
       "engagement": {
         "replies": 3,
-        "reposts": 2,
-        "likes": 13
+        "reposts": 3,
+        "likes": 14
       },
       "team": "NYK",
       "presentation": {
