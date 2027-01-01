@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2027-01-01T15:15:35.760Z",
+  "generated_at": "2027-01-01T15:30:22.307Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -19,7 +19,7 @@
   "meta": {
     "item_count": 116,
     "game_count": 0,
-    "refresh_duration_ms": 3929,
+    "refresh_duration_ms": 3512,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -94,28 +94,47 @@
     "images": {
       "available": 96,
       "missing": 20,
-      "article_pages_checked": 1
+      "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2027-01-01T15:15:35.760Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
+    {
+      "id": "baf36e7dd9d37043879c",
+      "type": "social",
+      "source": "Bluesky",
+      "source_key": "bluesky_knicks_feed",
+      "source_feed": "Bluesky Knicks Feed",
+      "uri": "at://did:plc:6y3zulpfknfey5qemwhc4frl/app.bsky.feed.post/3n62iuinqk22k",
+      "author": "James L. Edwards III",
+      "handle": "jledwardsiii.bsky.social",
+      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:6y3zulpfknfey5qemwhc4frl/bafkreifhtnxhta5dy2tekna4lqrvlxjwyim4e2fvat5bxdfhr7o5qqjmze",
+      "text": "Handed out one New Year’s resolution for each player on the Knicks’ roster:\n\nwww.nytimes.com/athletic/789...",
+      "published_at": "2027-01-01T15:22:23.167Z",
+      "url": "https://bsky.app/profile/did:plc:6y3zulpfknfey5qemwhc4frl/post/3n62iuinqk22k",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6y3zulpfknfey5qemwhc4frl/bafkreihlenzb5owd6huexray5jdhiqqju2bvdwhd2hxswlxzp4f6nvoi2q",
+      "video_url": null,
+      "video_type": null,
+      "video_poster_url": null,
+      "video_alt": null,
+      "video_aspect_ratio": null,
+      "engagement": {
+        "replies": 0,
+        "reposts": 0,
+        "likes": 0
+      },
+      "team": "NYK",
+      "presentation": {
+        "open_mode": "drawer",
+        "embed_attempt": false,
+        "fallback": "external_browser",
+        "url": "https://bsky.app/profile/did:plc:6y3zulpfknfey5qemwhc4frl/post/3n62iuinqk22k",
+        "render_mode": "native_social_card"
+      },
+      "image_status": "available",
+      "image_source": "source_feed"
+    },
     {
       "id": "fbe4d58b908b4b35ecbd",
       "type": "social",
@@ -1100,7 +1119,7 @@
       "engagement": {
         "replies": 4,
         "reposts": 0,
-        "likes": 55
+        "likes": 56
       },
       "team": "NYK",
       "presentation": {
@@ -1248,41 +1267,6 @@
         "render_mode": "native_social_card"
       },
       "image_status": "not_provided"
-    },
-    {
-      "id": "ba61b9d5781e4a6d5bed",
-      "type": "social",
-      "source": "Bluesky",
-      "source_key": "bluesky_knicks_feed",
-      "source_feed": "Bluesky Knicks Feed",
-      "uri": "at://did:plc:rxyiusciuniq4bcggehjmxvg/app.bsky.feed.post/3n5zbjayon22o",
-      "author": "Omar Zahran",
-      "handle": "omarzahran.bsky.social",
-      "avatar_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:rxyiusciuniq4bcggehjmxvg/bafkreifch3thfls64d6coznlndbl5llwg43dzccfrm7v6654rz3767br4e",
-      "text": "Me seeing Karl-Anthony Towns and James Wiseman getting minutes together",
-      "published_at": "2027-01-01T03:38:10.109Z",
-      "url": "https://bsky.app/profile/did:plc:rxyiusciuniq4bcggehjmxvg/post/3n5zbjayon22o",
-      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:rxyiusciuniq4bcggehjmxvg/bafkreic6ra6fqgwkum44hmw3nwixbg55dit7f6bxtlymdvqi33xlrexnkm",
-      "video_url": null,
-      "video_type": null,
-      "video_poster_url": null,
-      "video_alt": null,
-      "video_aspect_ratio": null,
-      "engagement": {
-        "replies": 1,
-        "reposts": 0,
-        "likes": 6
-      },
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": false,
-        "fallback": "external_browser",
-        "url": "https://bsky.app/profile/did:plc:rxyiusciuniq4bcggehjmxvg/post/3n5zbjayon22o",
-        "render_mode": "native_social_card"
-      },
-      "image_status": "available",
-      "image_source": "source_feed"
     },
     {
       "id": "d356e5a43d89afc6267e",
@@ -2905,9 +2889,9 @@
         "url": "https://www.si.com/nba/knicks/onsi/knicks-adding-demar-derozan-would-hurt-more-than-it-helps-01mazf6fmjj2",
         "render_mode": "article_preview"
       },
-      "image_checked_at": "2027-01-01T15:15:17.778Z",
+      "image_status": "available",
       "image_source": "og:image",
-      "image_status": "available"
+      "image_checked_at": "2027-01-01T15:15:17.778Z"
     },
     {
       "id": "50915bed446de08ba21b",
