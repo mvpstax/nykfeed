@@ -1,35 +1,33 @@
 {
   "schema_version": 1,
   "status": "ready",
-  "generated_at": "2027-01-01T12:45:59.536Z",
+  "generated_at": "2027-01-01T15:45:35.417Z",
   "source": "ESPN; Highlightly when reported",
   "game": {
-    "id": "espn:401910234",
-    "date": "2027-01-01T02:00Z",
-    "status": "Finished",
+    "id": "espn:401910242",
+    "date": "2027-01-02T22:00Z",
+    "status": "Scheduled",
     "phase": "Regular season",
     "home": {
-      "name": "Phoenix Suns",
-      "abbreviation": "PHX",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
-      "score": 121
+      "name": "Denver Nuggets",
+      "abbreviation": "DEN",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
+      "score": null
     },
     "away": {
       "name": "New York Knicks",
       "abbreviation": "NYK",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
-      "score": 102
+      "score": null
     },
     "period": null,
     "clock": null,
-    "espn_id": "401910234"
+    "espn_id": "401910242"
   },
   "season": "2026–27",
   "phase": "Regular season",
-  "venue": "Mortgage Matchup Center",
-  "broadcasts": [
-    "Suns Live"
-  ],
+  "venue": "Ball Arena",
+  "broadcasts": [],
   "teams": {
     "away": {
       "id": "18",
@@ -38,61 +36,45 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
       "color": "#1d428a",
       "stats": {
-        "games": 33,
-        "boxes": 33,
+        "games": 34,
+        "boxes": 34,
         "wins": 17,
-        "losses": 16,
-        "points": 109,
-        "allowed": 106.9090909090909,
-        "fg": 45.01216545012166,
-        "three": 35.6330553449583,
-        "rebounds": 44.18181818181818,
-        "assists": 26.757575757575758,
-        "turnovers": 13.757575757575758,
+        "losses": 17,
+        "points": 108.79411764705883,
+        "allowed": 107.32352941176471,
+        "fg": 44.9898442789438,
+        "three": 35.629629629629626,
+        "rebounds": 43.911764705882355,
+        "assists": 26.5,
+        "turnovers": 13.735294117647058,
         "factors": {
-          "efg": 53.18039624608968,
-          "tov": 12.51378169790518,
-          "orb": 26.30098452883263,
-          "ftr": 18.665276329509908,
-          "three_rate": 45.84636774417796,
-          "fta_rate": 23.46193952033368,
-          "games": 33,
+          "efg": 53.13134732566012,
+          "tov": 12.51608061749571,
+          "orb": 26.31578947368421,
+          "ftr": 18.95734597156398,
+          "three_rate": 45.700744752877455,
+          "fta_rate": 23.865944482058225,
+          "games": 34,
           "samples": {
-            "efg": 33,
-            "tov": 33,
-            "orb": 33,
-            "ftr": 33
+            "efg": 34,
+            "tov": 34,
+            "orb": 34,
+            "ftr": 34
           },
           "definition_version": 1
         }
       },
       "lineup": {
-        "status": "reported",
-        "source": "ESPN",
-        "method": "Starters marked by the data provider. Check availability for late changes.",
+        "status": "estimated",
+        "source": "Estimate from ESPN game logs",
+        "method": "Estimated from starts and minutes in 3 recent games. Out and doubtful players excluded. Not a reported lineup.",
         "players": [
           {
-            "id": "5211983",
-            "name": "Pacome Dadiet",
-            "position": "F",
-            "jersey": "4",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/5211983.png",
-            "availability": null
-          },
-          {
-            "id": "3136195",
-            "name": "Karl-Anthony Towns",
-            "position": "C",
-            "jersey": "32",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3136195.png",
-            "availability": null
-          },
-          {
-            "id": "3062679",
-            "name": "Josh Hart",
+            "id": "3934672",
+            "name": "Jalen Brunson",
             "position": "G",
-            "jersey": "3",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3062679.png",
+            "jersey": "11",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3934672.png",
             "availability": null
           },
           {
@@ -104,12 +86,28 @@
             "availability": null
           },
           {
-            "id": "3934672",
-            "name": "Jalen Brunson",
+            "id": "3062679",
+            "name": "Josh Hart",
             "position": "G",
-            "jersey": "11",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3934672.png",
+            "jersey": "3",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3062679.png",
             "availability": null
+          },
+          {
+            "id": "3136195",
+            "name": "Karl-Anthony Towns",
+            "position": "C",
+            "jersey": "32",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3136195.png",
+            "availability": null
+          },
+          {
+            "id": "3934719",
+            "name": "OG Anunoby",
+            "position": "F",
+            "jersey": "8",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3934719.png",
+            "availability": "Day-To-Day"
           }
         ]
       },
@@ -168,8 +166,17 @@
           }
         ]
       },
-      "rest_days": 0,
+      "rest_days": 1,
       "recent": [
+        {
+          "id": "401910234",
+          "date": "2027-01-01T02:00Z",
+          "points": 102,
+          "allowed": 121,
+          "home": false,
+          "opponent": "PHX",
+          "result": "L"
+        },
         {
           "id": "401910224",
           "date": "2026-12-31T02:00Z",
@@ -205,98 +212,89 @@
           "home": true,
           "opponent": "UTAH",
           "result": "L"
-        },
-        {
-          "id": "401910160",
-          "date": "2026-12-22T00:00Z",
-          "points": 100,
-          "allowed": 107,
-          "home": false,
-          "opponent": "CLE",
-          "result": "L"
         }
       ],
       "home_record": "8–8",
-      "away_record": "9–8"
+      "away_record": "9–9"
     },
     "home": {
-      "id": "21",
-      "name": "Phoenix Suns",
-      "abbreviation": "PHX",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
-      "color": "#29127a",
+      "id": "7",
+      "name": "Denver Nuggets",
+      "abbreviation": "DEN",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
+      "color": "#0e2240",
       "stats": {
-        "games": 33,
-        "boxes": 33,
-        "wins": 17,
-        "losses": 16,
-        "points": 112.21212121212122,
-        "allowed": 113.60606060606061,
-        "fg": 47.02009702009702,
-        "three": 36.46649260226284,
-        "rebounds": 40.72727272727273,
-        "assists": 25,
-        "turnovers": 14.06060606060606,
+        "games": 32,
+        "boxes": 24,
+        "wins": 19,
+        "losses": 13,
+        "points": 116.125,
+        "allowed": 114.15625,
+        "fg": null,
+        "three": null,
+        "rebounds": null,
+        "assists": null,
+        "turnovers": null,
         "factors": {
-          "efg": 54.27927927927928,
-          "tov": 12.635890285614694,
-          "orb": 27.357811375089994,
-          "ftr": 19.75051975051975,
-          "three_rate": 39.812889812889814,
-          "fta_rate": 25.363825363825363,
-          "games": 33,
+          "efg": null,
+          "tov": null,
+          "orb": null,
+          "ftr": null,
+          "three_rate": null,
+          "fta_rate": null,
+          "games": 32,
           "samples": {
-            "efg": 33,
-            "tov": 33,
-            "orb": 33,
-            "ftr": 33
+            "efg": 24,
+            "tov": 24,
+            "orb": 24,
+            "ftr": 24
           },
           "definition_version": 1
         }
       },
       "lineup": {
-        "status": "reported",
-        "source": "ESPN",
-        "method": "Starters marked by the data provider. Check availability for late changes.",
+        "status": "estimated",
+        "source": "Estimate from ESPN game logs",
+        "method": "Estimated from starts and minutes in 3 recent games. Out and doubtful players excluded. Not a reported lineup.",
         "players": [
           {
-            "id": "4066383",
-            "name": "Miles Bridges",
-            "position": "F",
-            "jersey": "22",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4066383.png",
+            "id": "3936299",
+            "name": "Jamal Murray",
+            "position": "G",
+            "jersey": "27",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3936299.png",
             "availability": null
           },
           {
-            "id": "4888725",
-            "name": "Ryan Dunn",
-            "position": "F",
+            "id": "4431767",
+            "name": "Christian Braun",
+            "position": "G",
             "jersey": "0",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4888725.png",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4431767.png",
             "availability": null
           },
           {
-            "id": "5203685",
-            "name": "Khaman Maluach",
+            "id": "3112335",
+            "name": "Nikola Jokic",
             "position": "C",
-            "jersey": "10",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/5203685.png",
-            "availability": null
-          },
-          {
-            "id": "3136193",
-            "name": "Devin Booker",
-            "position": "G",
             "jersey": "15",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3136193.png",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3112335.png",
             "availability": null
           },
           {
-            "id": "4278585",
-            "name": "Collin Gillespie",
+            "id": "3138196",
+            "name": "Cameron Johnson",
+            "position": "F",
+            "jersey": "23",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3138196.png",
+            "availability": null
+          },
+          {
+            "id": "2991139",
+            "name": "Kris Dunn",
             "position": "G",
-            "jersey": "12",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4278585.png",
+            "jersey": "22",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/2991139.png",
             "availability": null
           }
         ]
@@ -305,97 +303,97 @@
         "reported": true,
         "players": [
           {
-            "id": "3907497",
-            "name": "Dejounte Murray",
-            "position": "G",
-            "jersey": "4",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3907497.png",
+            "id": "3936099",
+            "name": "Derrick Jones Jr.",
+            "position": "F",
+            "jersey": "24",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3936099.png",
             "status": "Day-To-Day",
+            "detail": "Groin · Groin",
+            "reported_at": "2027-01-01T05:22Z"
+          },
+          {
+            "id": "4066648",
+            "name": "Rui Hachimura",
+            "position": "F",
+            "jersey": "8",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4066648.png",
+            "status": "Out",
             "detail": "Illness",
-            "reported_at": "2027-01-01T05:25Z"
+            "reported_at": "2026-12-30T20:30Z"
           },
           {
-            "id": "5041953",
-            "name": "Koa Peat",
+            "id": "4698719",
+            "name": "Trevon Brazile",
             "position": "F",
-            "jersey": "18",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/5041953.png",
+            "jersey": "7",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4698719.png",
             "status": "Out",
-            "detail": "Ankle · Leg",
-            "reported_at": "2026-12-30T23:25Z"
+            "detail": "Thumb · Arm",
+            "reported_at": "2026-12-28T20:16Z"
           },
           {
-            "id": "3155526",
-            "name": "Dillon Brooks",
+            "id": "4592427",
+            "name": "Spencer Jones",
             "position": "F",
-            "jersey": "3",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/3155526.png",
+            "jersey": "21",
+            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4592427.png",
             "status": "Out",
-            "detail": "Knee · Leg",
-            "reported_at": "2026-12-30T23:21Z"
-          },
-          {
-            "id": "4701232",
-            "name": "Mark Williams",
-            "position": "C",
-            "jersey": "25",
-            "photo": "https://a.espncdn.com/i/headshots/nba/players/full/4701232.png",
-            "status": "Out",
-            "detail": "Shoulder · Arm",
-            "reported_at": "2026-09-11T16:03Z"
+            "detail": "Thumb · Arm",
+            "reported_at": "2026-12-28T20:11Z"
           }
         ]
       },
-      "rest_days": 0,
+      "rest_days": 1,
       "recent": [
         {
-          "id": "401910223",
-          "date": "2026-12-31T02:00Z",
+          "id": "401910230",
+          "date": "2026-12-31T21:00Z",
           "points": 123,
-          "allowed": 117,
-          "home": true,
-          "opponent": "PHI",
+          "allowed": 114,
+          "home": false,
+          "opponent": "MIN",
           "result": "W"
         },
         {
-          "id": "401910209",
-          "date": "2026-12-29T02:00Z",
-          "points": 110,
-          "allowed": 107,
+          "id": "401910210",
+          "date": "2026-12-29T03:30Z",
+          "points": 101,
+          "allowed": 113,
           "home": true,
+          "opponent": "MIN",
+          "result": "L"
+        },
+        {
+          "id": "401910203",
+          "date": "2026-12-28T01:00Z",
+          "points": 125,
+          "allowed": 102,
+          "home": true,
+          "opponent": "IND",
+          "result": "W"
+        },
+        {
+          "id": "401909101",
+          "date": "2026-12-26T03:30Z",
+          "points": 116,
+          "allowed": 108,
+          "home": false,
           "opponent": "GS",
           "result": "W"
         },
         {
-          "id": "401910193",
-          "date": "2026-12-27T01:00Z",
-          "points": 109,
-          "allowed": 117,
+          "id": "401910184",
+          "date": "2026-12-24T03:00Z",
+          "points": 132,
+          "allowed": 110,
           "home": false,
-          "opponent": "DAL",
-          "result": "L"
-        },
-        {
-          "id": "401910183",
-          "date": "2026-12-24T02:00Z",
-          "points": 82,
-          "allowed": 111,
-          "home": true,
-          "opponent": "IND",
-          "result": "L"
-        },
-        {
-          "id": "401910164",
-          "date": "2026-12-22T01:00Z",
-          "points": 119,
-          "allowed": 113,
-          "home": false,
-          "opponent": "MIN",
+          "opponent": "LAL",
           "result": "W"
         }
       ],
-      "home_record": "9–9",
-      "away_record": "8–7"
+      "home_record": "6–7",
+      "away_record": "13–6"
     }
   },
   "meta": {
