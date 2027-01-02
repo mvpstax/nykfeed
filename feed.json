@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2027-01-02T00:31:10.972Z",
+  "generated_at": "2027-01-02T00:45:22.842Z",
   "team": {
     "id": "NYK",
     "name": "New York Knicks",
@@ -17,9 +17,9 @@
     ]
   },
   "meta": {
-    "item_count": 106,
+    "item_count": 105,
     "game_count": 0,
-    "refresh_duration_ms": 29751,
+    "refresh_duration_ms": 6282,
     "source_status": [
       {
         "source_key": "sports_illustrated_knicks",
@@ -55,13 +55,12 @@
       {
         "source_key": "cbs_sports_nba",
         "ok": true,
-        "items": 5
+        "items": 4
       },
       {
         "source_key": "fox_sports_nba",
-        "ok": false,
-        "items": 0,
-        "error": "This operation was aborted"
+        "ok": true,
+        "items": 1
       },
       {
         "source_key": "official_knicks_articles",
@@ -93,27 +92,11 @@
       }
     ],
     "images": {
-      "available": 94,
+      "available": 93,
       "missing": 12,
       "article_pages_checked": 0
     },
-    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use.",
-    "sny_updated_at": "2027-01-02T00:31:10.972Z",
-    "sny_source_status": [
-      {
-        "source_key": "sny_ian_begley",
-        "ok": false,
-        "error": "HTTP 404"
-      },
-      {
-        "source_key": "sny_playlist_1",
-        "ok": true
-      },
-      {
-        "source_key": "sny_playlist_2",
-        "ok": true
-      }
-    ]
+    "disclaimer": "Links and excerpts belong to their publishers. Review each source's terms before commercial use."
   },
   "games": [],
   "items": [
@@ -139,7 +122,7 @@
       "engagement": {
         "replies": 1,
         "reposts": 0,
-        "likes": 4
+        "likes": 5
       },
       "team": "NYK",
       "presentation": {
@@ -3160,28 +3143,6 @@
       "image_checked_at": "2027-01-01T06:15:45.882Z"
     },
     {
-      "id": "50c342a779f7b5e4808b",
-      "type": "article",
-      "source": "CBS Sports",
-      "source_key": "cbs_sports_nba",
-      "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
-      "summary": "Despite trade rumors amid a disappointing season, this long-term deal looks like a rededication to the Knicks core",
-      "author": "Sam Quinn",
-      "published_at": "2026-12-26T18:26:48.000Z",
-      "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/",
-      "image_url": "https://sportshub.cbsistatic.com/i/2026/12/24/3f6c5cde-b37d-4cdc-9f5a-3c31c06e4e8b/kat-getty-1.png",
-      "team": "NYK",
-      "presentation": {
-        "open_mode": "drawer",
-        "embed_attempt": true,
-        "fallback": "external_browser",
-        "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/"
-      },
-      "image_status": "available",
-      "image_source": "source_feed",
-      "cluster_id": "cluster_697f7b0f27a1"
-    },
-    {
       "id": "c68ee9b1d4b062a52a6b",
       "type": "article",
       "source": "Hoops Rumors",
@@ -3222,8 +3183,7 @@
         "url": "https://www.hoopsrumors.com/2026/12/karl-anthony-towns-knicks-agree-to-four-year-extension.html"
       },
       "image_status": "available",
-      "image_source": "source_feed",
-      "cluster_id": "cluster_697f7b0f27a1"
+      "image_source": "source_feed"
     },
     {
       "id": "2ef6ceb24104d38f86aa",
@@ -3248,21 +3208,5 @@
       "image_checked_at": "2027-01-01T06:15:45.926Z"
     }
   ],
-  "clusters": [
-    {
-      "id": "cluster_697f7b0f27a1",
-      "lead_item_id": "50c342a779f7b5e4808b",
-      "item_ids": [
-        "50c342a779f7b5e4808b",
-        "04b4ee3c468dcfa1e30b"
-      ],
-      "source_count": 2,
-      "updated_at": "2026-12-26T18:26:48.000Z",
-      "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
-      "event_type": "extension",
-      "entities": [
-        "karl anthony towns"
-      ]
-    }
-  ]
+  "clusters": []
 }
